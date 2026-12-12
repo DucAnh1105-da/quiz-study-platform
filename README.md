@@ -20,11 +20,9 @@ React 18 + TypeScript + Vite, CSS thuần (biến chủ đề), Lucide icons, Vi
 
 ## Ngân hàng câu hỏi
 
-- Tổng: **265 câu** (254 trắc nghiệm, 11 tự luận).
-- Nguồn: `Tổng hợp các câu hỏi kiểm tra.docx` (195 câu, 10 bài kiểm tra) và `CK EN1003 4.pdf` (70 câu, mã đề 2211).
-- **Đáp án**: 0 câu đang có đáp án chính thức được kiểm chứng. Khóa đáp án trong `CK EN1003 4.pdf`/`8.pdf` không khớp nội dung câu (ví dụ câu 1 khóa D trong khi đáp án đúng là B), nên không dùng để tự động chấm. Xem `review_required.json` và `docs/extraction_report.md`.
-
-Đây là lựa chọn có chủ đích theo nguyên tắc không tự suy luận đáp án. Khi có đáp án chính thức, chỉ cần điền `correct_answer` vào `src/data/question_bank.json` (giá trị `A`–`E`), ứng dụng sẽ tự động chấm.
+- Tổng: **365 câu** (354 trắc nghiệm, 11 tự luận).
+- Nguồn: `Tổng hợp các câu hỏi kiểm tra.docx` (195 câu, 10 bài kiểm tra), `CK EN1003 4.pdf` (70 câu, mã đề 2211), `CK EN1003 1.pdf` và `7.pdf` (50 câu mỗi file, là báo cáo xem lại làm bài có đáp án).
+- **Đáp án:** 100 câu có đáp án chính thức (50 từ `CK EN1003 1.pdf` + 50 từ `CK EN1003 7.pdf`). 70 câu đề 2211 đang để trống vì khóa đáp án trong file không khớp nội dung câu (câu 1 khóa D trong khi đáp án đúng là B). 5 câu trùng nội dung được đánh dấu `duplicate_of` và giữ lại.
 
 ## Chạy dự án
 
@@ -54,8 +52,10 @@ review_required.json           danh sách cần kiểm tra thủ công
 
 GitHub Pages được cấu hình để phục vụ thư mục `docs/` (nhánh `main`, path `/docs`). `npm run build` xuất bản build vào `docs/`, nên sau khi thay đổi mã cần chạy lại `npm run build` và commit thư mục `docs/`.
 
+Khi có đáp án cho 70 câu còn lại, chỉ cần điền `correct_answer` (`A`–`E`) vào `src/data/question_bank.json`, chạy `npm run build` và commit `docs/`.
+
 ## Hạn chế
 
-- Chế độ chấm tự động hiện chưa có dữ liệu đáp án để chấm.
-- Một số tài liệu scan/`CK EN1003 1.pdf`, `7.pdf`, `9.pdf` chưa được tích hợp do lỗi văn bản/scan hoặc khung trích xuất không ổn định; chi tiết trong `review_required.json`.
-- Dữ liệu chỉ lưu trên trình duyệt; xoá cache sẽ mất lịch sử.
+- 70 câu đề 2211 chưa có đáp án hợp lệ; 100 câu còn lại được chấm tự động.
+- `CK EN1003 2.pdf`, `CK EN1004 3.pdf` (scan) và `9.pdf` (lỗi dấu) chưa được tích hợp; `5.pdf`/`6.pdf` không có đáp án. Chi tiết trong `review_required.json`.
+- 5 câu trùng nội dung được giữ lại và đánh dấu `duplicate_of`; nên lọc trùng trước khi dùng để thi.

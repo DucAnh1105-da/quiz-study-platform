@@ -19,14 +19,14 @@
 
 | Kịch bản | Kết quả |
 | --- | --- |
-| Mở trang tổng quan | Hiển thị 265 câu, 254 trắc nghiệm, 11 tự luận, 0 đáp án đã kiểm chứng |
-| Mở Ngân hàng câu hỏi | 265 thẻ câu hỏi, danh sách chủ đề, bộ lọc hoạt động |
-| Ôn tập: chọn đáp án | Với câu có đáp án: phản hồi đúng/sai và đáp án đúng; với câu không có đáp án: hiển thị “Chưa có đáp án chính thức” và không tự đánh giá |
-| Kiểm tra: tạo 10 câu, trả lời hết, nộp bài | Chuyển sang màn hình kết quả, điểm “—”, 10 câu “Chưa chấm được”, danh sách xem lại đầy đủ |
+| Mở trang tổng quan | Hiển thị 365 câu, 354 trắc nghiệm, 11 tự luận, 100 đáp án đã kiểm chứng |
+| Mở Ngân hàng câu hỏi | 365 thẻ câu hỏi, danh sách chủ đề, bộ lọc hoạt động |
+| Ôn tập câu có đáp án | Chọn đáp án đúng: “Chính xác — Đáp án đúng là C”; chọn sai: “Chưa đúng — Đáp án đúng là …” |
+| Kiểm tra: 10 câu của bộ LMS, trả lời hết, nộp bài | Kết quả 2/10 (2 đúng, 8 sai, 0 chưa trả lời), điểm 2/10, xem lại có đáp án đúng; danh sách không còn lỗi header/page |
 | Console/runtime | Không có lỗi (`window.onerror` rỗng) |
-| Site triển khai (GitHub Pages) | `https://ducanh1105-da.github.io/quiz-study-platform/` trả 200, hiển thị 265 câu |
+| Site triển khai (GitHub Pages) | `https://ducanh1105-da.github.io/quiz-study-platform/` trả 200, hiển thị 365 câu |
 
-Lưu ý: vì ngân hàng chưa có đáp án chính thức, kết quả kiểm tra không có điểm — đây là hành vi đúng theo nguyên tắc không tự suy luận đáp án, không phải lỗi.
+Lưu ý: 100 câu có đáp án được chấm tự động; 70 câu đề 2211 và 11 câu tự luận hiển thị “chưa chấm được” vì thiếu đáp án hợp lệ, không tự suy luận.
 
 ## 4. Kiểm thử thủ công còn thiếu
 

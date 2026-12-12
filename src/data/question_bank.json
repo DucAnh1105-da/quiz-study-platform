@@ -1,5 +1,865 @@
 [
  {
+  "id": "Q0266",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Biểu hiện nào rõ rệt nhất khi nói đến biến đổi khí hậu",
+  "options": {
+   "A": "Băng tan vùng cực",
+   "B": "Mưa nhiều",
+   "C": "Sự nóng lên toàn cầu",
+   "D": "Mực nước biển dâng"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0267",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các chất nào sau đây không gây ô nhiễm không khí từ hoạt động giao thông vận tải:",
+  "options": {
+   "A": "NO, NO2, N2O, SO2, CO, H2S",
+   "B": "Các loại khí halogen (clo, brom, iode)",
+   "C": "Các hợp chất flo, các chất tổng hợp (ête, benzen)",
+   "D": "Chất thải phóng xạ"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0268",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các hoạt động dùng quá liều phân bón sẽ gây ảnh hưởng gì cho môi trường đất?",
+  "options": {
+   "A": "Mặn hóa thứ sinh",
+   "B": "Bazơ hóa",
+   "C": "Tất cả các câu trên",
+   "D": "Tăng tính sinh học"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0269",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các vấn đề hiện nay trên đại dương là",
+  "options": {
+   "A": "Ô nhiễm và rác thải nhựa",
+   "B": "Nhiệt độ nóng lên",
+   "C": "Ô nhiễm và phù du biến mất",
+   "D": "Ô nhiễm trầm trọng; Nhiệt độ nóng lên; Rác thải nhựa"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0270",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Cái gì là cơ sở pháp lý cho việc xác định vi phạm, truy cứu trách nhiệm đối với hành vi phạm luật môi trường?",
+  "options": {
+   "A": "Pháp lệnh",
+   "B": "Luật Bảo vệ Môi trường",
+   "C": "Quy chuẩn môi trường",
+   "D": "Tiêu chuẩn môi trường"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0271",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Câu nào không đúng về Nguyên tắc chung trong khai thác hợp lý tài nguyên (TN) thiên nhiên",
+  "options": {
+   "A": "TN tái tạo và không tái tạo cần được khai thác triệt để, phục vụ con người tốt nhất",
+   "B": "TN không tái tạo → cần tiết kiệm trong khai thác, sử dụng để phát triển bền vững",
+   "C": "TN có khả năng tái tạo (TN sinh vật) → cần phải duy trì bảo vệ nguồn gen",
+   "D": "TN có khả năng tái tạo khác (đất, nước, khí quyển) → không được làm ô nhiễm và làm suy thoái"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0272",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Chỉ số nào sau đây đánh giá tổng hợp chất lượng môi trường không khí",
+  "options": {
+   "A": "EPA",
+   "B": "CO2 và SO2",
+   "C": "AQI",
+   "D": "BOD"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0273",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Chọn phát biểu đúng về sinh quyển:",
+  "options": {
+   "A": "Sinh quyển là nơi có sự sống tồn tại, có bề dày khoảng 16km và có phạm vi liên quan đến (nằm trong) các quyển khác",
+   "B": "Sinh quyển tồn tại có giới hạn rõ rệt trong các quyển vật lý",
+   "C": "Sinh quyển bao gồm các cộng đồng vi sinh vật khác nhau từ vùng xích đạo đến vùng cực",
+   "D": "Sinh quyển bao gồm các loài đồng vật khác nhau từ đơn giản đến phức tạp"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0274",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Chọn trình tự đúng trong việc thực hiện chính sách môi trường:",
+  "options": {
+   "A": "Chính sách – Chiến lược – Chương trình – Kế hoạch – Quy hoạch – Dự án",
+   "B": "Chính sách – Quy hoạch – Chiến lược – Chương trình – Kế hoạch – Dự án",
+   "C": "Chính sách – Chiến lược – Quy hoạch – Kế hoạch – Chương trình – Dự án",
+   "D": "Chính sách – Kế hoạch – Chiến lược – Quy hoạch – Chương trình – Dự án"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq",
+  "duplicate_of": "Q0225",
+  "note": "Trùng nội dung với Q0225 (giữ lại để không mất dữ liệu)."
+ },
+ {
+  "id": "Q0275",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Danh sách các loài động vật, thực vật ở Việt Nam thuộc loại quý hiếm, đang bị giảm sút số lượng hoặc đã có nguy cơ tuyệt chủng gọi là gì?",
+  "options": {
+   "A": "Danh sách xanh",
+   "B": "Danh mục động thực vật",
+   "C": "Sách đỏ Việt Nam",
+   "D": "Sách chuyên khảo"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0276",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hệ sinh thái là",
+  "options": {
+   "A": "Các mối quan hệ khác nhau giữa các sinh vật đó và các mối tác động tương hỗ giữa chúng với môi trường",
+   "B": "Hệ chức năng gồm có quần xã, các cơ thể sống và môi trường của nó dưới tác động của năng lượng mặt trời",
+   "C": "Một nhóm cá thể của cùng một loài sống trong cùng một khu vực",
+   "D": "Tập hợp các động thực vật và môi trường xung quanh"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0277",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hiện tượng axit hóa môi trường đất sẽ gây ra diễn biến gì?",
+  "options": {
+   "A": "Rửa trôi kim loại nặng",
+   "B": "Ức chế phân giải hữu cơ và cố định đạm",
+   "C": "Tất cả các câu trên",
+   "D": "Rửa trôi các nguyên tố dinh dưỡng"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0278",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hiện tượng phú dưỡng hóa xảy ra khi",
+  "options": {
+   "A": "Thủy vực kín và có ô nhiễm hữu cơ",
+   "B": "Thủy vực hở và có ô nhiễm hữu cơ",
+   "C": "Thủy vực kín và có ô nhiễm chất dinh dưỡng",
+   "D": "Thủy vực hở và có ô nhiễm chất dinh dưỡng"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0279",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hình thức xử lý rác thải chủ yếu ở nước ta hiện nay là:",
+  "options": {
+   "A": "Làm phân bón",
+   "B": "Đốt",
+   "C": "Tái chế tái sử dụng",
+   "D": "Chôn lấp"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0280",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hoạt động nào của con người tác động đến chu trình cacbon",
+  "options": {
+   "A": "Chất thải sinh hoạt, công nghiệp",
+   "B": "Tất cả câu trên đều đúng",
+   "C": "Khai thác và sử dụng nhiên liệu hóa thạch",
+   "D": "Chuyển đổi hệ sinh thái tự nhiên sang hệ sinh thái nông nghiệp"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0281",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hoạt động nào gây suy thoái đất tại Việt Nam hiện nay",
+  "options": {
+   "A": "Tất cả đều sai",
+   "B": "Sử dụng quá mức thuốc bảo vệ thực vật, phân bón, kim loại nặng",
+   "C": "Phát triển đô thị",
+   "D": "Trồng lúa nước"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0282",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Khả năng tự làm sạch trong môi trường nào là hiệu quả nhất?",
+  "options": {
+   "A": "Đất",
+   "B": "Không có môi trường nào",
+   "C": "Không khí",
+   "D": "Nước"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0283",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Incorrect Khai thác nước ngầm thiếu quy hoạch, không kiểm soát sẽ gây ra hiện tượng nào cho môi trường đất?",
+  "options": {
+   "A": "Tất cả cá hiện tượng trên",
+   "B": "Lún sụt đất",
+   "C": "Khô cằn lớp phủ",
+   "D": "Gây ô nhiễm các nguồn nước"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0284",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Khí Carbon monoxide CO gây hại đến người ra sao?",
+  "options": {
+   "A": "Gây đau lưng",
+   "B": "Gây chết đột ngột",
+   "C": "Gây đau đầu",
+   "D": "Nhức mỏi"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq",
+  "duplicate_of": "Q0201",
+  "note": "Trùng nội dung với Q0201 (giữ lại để không mất dữ liệu)."
+ },
+ {
+  "id": "Q0285",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Là một thước đo nhu cầu về các diện tích đất, nước có khả năng cho năng suất sinh học cần thiết để cung cấp thực phẩm, gỗ cho con người, bề mặt xây dựng cơ sở hạ tầng, diện tích hấp thụ cacbon điôxít, khả năng chứa đựng và đồng hóa chất thải”. Đây là khái niệm:",
+  "options": {
+   "A": "Sức tải sinh học",
+   "B": "Dự trữ sinh thái",
+   "C": "Dấu chân sinh thái",
+   "D": "Thâm hụt sinh thái"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0286",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Lượng nước mà con người có thể sử dụng và khai thác chiếm khoảng bao nhiêu lượng nước trên trái đất?",
+  "options": {
+   "A": "Dưới 1%",
+   "B": "Trên 10%",
+   "C": "100 %",
+   "D": "50%"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0287",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Lý do nào đúng nhất khi nói về Tuyệt chủng sinh vật",
+  "options": {
+   "A": "Săn bắt quá độ, mất nơi cư trú và bị giết chết hàng loạt vì hóa chất độc",
+   "B": "Ngăn chặn đường di cư",
+   "C": "Bị cạnh tranh bởi sinh vật ngoại lai",
+   "D": "Mất nguồn cung ứng thực phẩm"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0288",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Môi trường tự nhiên bao gồm:",
+  "options": {
+   "A": "Khí quyển, thủy quyển, sinh quyển",
+   "B": "Khí quyển, địa quyển, sinh quyển",
+   "C": "Thạch quyển, thủy quyển, sinh quyển",
+   "D": "Khí quyển, thạch quyển, thủy quyển, sinh quyển"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq",
+  "duplicate_of": "Q0030",
+  "note": "Trùng nội dung với Q0030 (giữ lại để không mất dữ liệu)."
+ },
+ {
+  "id": "Q0289",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nếu chu trình Carbon trong hệ sinh thái bị mất cân bằng thì điều gì sẽ xảy ra?",
+  "options": {
+   "A": "Thủng tầng ozone",
+   "B": "Mưa nhiều hơn",
+   "C": "Biến đổi khí hậu",
+   "D": "Nắng nóng nhiều hơn"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0290",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nguồn gây ô nhiễm không khí nào nguy hại trực tiếp nhất đến sức khỏe con người",
+  "options": {
+   "A": "Sinh hoạt",
+   "B": "Nông nghiệp",
+   "C": "Công nghiệp",
+   "D": "Giao thông"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0291",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nguồn nước ngầm ở đô thị bị suy giảm chủ yếu là do",
+  "options": {
+   "A": "Khai thác quá mức; bê tông hóa bề mặt",
+   "B": "Suy giảm diện tích mặt nước đô thị",
+   "C": "Nước bị nhiễm mặn; bê tông hóa bề mặt",
+   "D": "Nước bị nhiễm mặn và nắng nóng"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0292",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nguyên nhân dẫn đến sự gia tăng nhiệt độ của khí quyển trái đất?",
+  "options": {
+   "A": "Sự trao đổi cân bằng giữa năng lượng mặt trời và năng lượng bức xạ của trái đất",
+   "B": "Sự trao đổi không cân bằng về năng lượng giữa trái đất với không gian xung quanh",
+   "C": "Bức xạ của trái đất",
+   "D": "Bức xạ của mặt trời"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0293",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nhu cầu oxy hóa sinh học là lượng oxy cần thiết để oxy hóa các chất hữu cơ có trong nước bằng vi sinh vật hiếu khí. Đây là chỉ tiêu để đánh giá hàm lượng chất hữu cơ dễ phân hủy sinh học và được ký hiệu là:",
+  "options": {
+   "A": "BOD",
+   "B": "COD",
+   "C": "DO",
+   "D": "MPN"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0294",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nước thải sinh hoạt có hàm lượng chất hữu cơ cao sẽ gây ảnh hưởng như thế nào đến môi trường nước?",
+  "options": {
+   "A": "Làm động vật nước chết nhanh chóng",
+   "B": "Làm chết vi sinh vật phân hủy trong nước",
+   "C": "Làm thực vật nước chết nhanh chóng",
+   "D": "Làm giảm lượng oxy trong nước"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0295",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Incorrect Quá trình tiến hóa của loài người theo thứ tự thời gian từ cổ đại đến hiện đại là?",
+  "options": {
+   "A": "Người vượn, Người khéo léo, Người cận đại, Người hiện đại, Người thẳng đứng",
+   "B": "Người vượn, Người thẳng đứng, Người khéo léo, Người cận đại, Người hiện đại",
+   "C": "Người vượn, Người khéo léo, Người cận đại, Người thẳng đứng, Người hiện đại",
+   "D": "Người vượn, Người khéo léo, Người thẳng đứng, Người cận đại, Người hiện đại"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0296",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Sự phát triển có thể đáp ứng được những nhu cầu hiện tại mà không ảnh hưởng, tổn hại đến những khả năng đáp ứng nhu cầu của các thế hệ tương lai. Câu văn trên thuộc vào khái niệm:",
+  "options": {
+   "A": "Phát triển bền vững",
+   "B": "Xã hội bền vững",
+   "C": "Kinh tế bền vững",
+   "D": "Môi trường bền vững"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0297",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tác nhân ô nhiễm thứ cấp nào là chính xác?",
+  "options": {
+   "A": "MeSO4, NH3, CO, HF, HNO3",
+   "B": "NO, CO, SO3, H2SO4, MeSO4",
+   "C": "SO3, H2SO4, MeSO4, NO2, HNO3",
+   "D": "SO2 , NO, H2S, NH3, CO, HF, HNO3"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0298",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tài nguyên nào dưới đây không có thể tái tạo:",
+  "options": {
+   "A": "Than đá",
+   "B": "Năng lượng mặt trời",
+   "C": "Không khí trong lành",
+   "D": "Thủy triều"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0299",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tài nguyên nào là hệ sinh thái đa dạng, giàu tiềm năng nhất?",
+  "options": {
+   "A": "Tài nguyên rừng",
+   "B": "Tài nguyên đất",
+   "C": "Tài nguyên khí",
+   "D": "Tài nguyên nước"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0300",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tài nguyên nước bao gồm những thành phần nào?",
+  "options": {
+   "A": "Nước mặt, nước dưới dất, nước biển và đại dương",
+   "B": "Hơi nước từ đại dương và nước sông",
+   "C": "Hơi nước trong khí quyển, nước mặt, nước dưới dất, nước biển và đại dương",
+   "D": "Nước ngọt nội đồng và nước biển"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq",
+  "duplicate_of": "Q0248",
+  "note": "Trùng nội dung với Q0248 (giữ lại để không mất dữ liệu)."
+ },
+ {
+  "id": "Q0301",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tài nguyên rừng quan trọng như thế nào?",
+  "options": {
+   "A": "Là nơi cân bằng sinh thái tự nhiên, điều hòa dòng nước",
+   "B": "Là nơi điều hòa khí hậu và bảo vệ con người",
+   "C": "Là nơi cư trú của các loài động thực vật",
+   "D": "Là nơi cư trú cho các loài sinh vật, bảo vệ và làm giàu cho đất, điều chỉnh chu trình nước, điều hòa khí hậu"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0302",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tại sao Thủng tầng ozon lại là vấn đề môi trường cần quan tâm?",
+  "options": {
+   "A": "Vì tầng ozôn bảo vệ trái đất khỏi những ảnh hưởng độc hại của tia tử ngoại từ mặt trời chiếu xuống",
+   "B": "Tất cả đều sai",
+   "C": "Vì tầng ozon ngăn không làm biến đổi khí hậu",
+   "D": "Vì tầng ozon tạo nhiều khí O3 gây nguy hại cho con người"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0303",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Thành phần chính trong sương khói quang hóa bao gồm",
+  "options": {
+   "A": "Khói và hơi nước",
+   "B": "Khói, sương và H2O",
+   "C": "Khói, sương và chất gây ô nhiễm",
+   "D": "Khói và bụi"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0304",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Incorrect Thế nào là năng lượng sạch?",
+  "options": {
+   "A": "Nguồn năng lượng có sẵn trong thiên nhiên, không gây ô nhiễm, có khả năng tái tạo",
+   "B": "Nguồn năng lượng nhân tạo hoàn toàn không gây ô nhiễm",
+   "C": "Nguồn năng lượng hoàn toàn không gây ô nhiễm, không bị cạn kiệt",
+   "D": "Nguồn năng lượng từ mặt trời hoàn toàn không gây ô nhiễm"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0305",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Thực hiện phí bảo vệ môi trường đối với nước thải là dựa trên nguyên tắc nào?",
+  "options": {
+   "A": "Nguyên tắc phòng ngừa",
+   "B": "Nguyên tắc hợp tác",
+   "C": "Nguyên tắc người gây ô nhiễm phải trả tiền",
+   "D": "Nguyên tắc người sử dụng tài nguyên phải trả tiền"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq",
+  "duplicate_of": "Q0265",
+  "note": "Trùng nội dung với Q0265 (giữ lại để không mất dữ liệu)."
+ },
+ {
+  "id": "Q0306",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tiền phí phải trả được tính trong hóa đơn tiền nước hàng tháng là loại phí:",
+  "options": {
+   "A": "Phí sử dụng tài nguyên nước",
+   "B": "Không có đáp án nào đúng",
+   "C": "Phí cấp nước sinh hoạt",
+   "D": "Phí bảo vệ môi trường đối với nước thải sinh hoạt"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0307",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tiêu chí nào không đúng với thước đo bền vững về Môi trường?",
+  "options": {
+   "A": "Ứng dụng các công nghệ thân thiện với môi trường",
+   "B": "Khai thác các nguồn năng lượng sạch, có khả năng tái tạo",
+   "C": "Tăng lượng chất thải vào môi trường",
+   "D": "Sử dụng các nguyên liệu thân thiện với môi trường"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0308",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Trên thế giới, nước được sử dụng nhiều nhất cho mục đích",
+  "options": {
+   "A": "Sinh hoạt của con người",
+   "B": "Làm mát trong các nhà máy năng lượng",
+   "C": "Tưới tiêu nông nghiệp",
+   "D": "Hoạt đông công nghiệp"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0309",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Trong bộ phim “Home”, sự cân bằng sinh thái của đại dương phụ thuộc nhiều nhất vào loài nào trong các loài sau đây?",
+  "options": {
+   "A": "San Hô",
+   "B": "Tảo",
+   "C": "Vi Sinh Vật",
+   "D": "Vi Khuẩn Lam"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0310",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Trong các dạng năng lượng, năng lượng nào hiện đang có nguy cơ bị cạn kiệt?",
+  "options": {
+   "A": "Năng lượng địa nhiệt",
+   "B": "Năng lượng hóa thạch",
+   "C": "Năng lượng mặt trời",
+   "D": "Thủy điện"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0311",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Trong phim \"Một sự thật mất lòng\", cháy rừng chiếm khoảng bao nhiêu phần trăm lượng CO2 thải vào khí quyển hàng năm?",
+  "options": {
+   "A": "20",
+   "B": "30",
+   "C": "40",
+   "D": "45"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0312",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Trong số những hệ quả của biến đổi khí hậu, dự báo Việt Nam sẽ chịu ảnh hưởng nặng nề nhất bởi :",
+  "options": {
+   "A": "Hạn hán, sa mạc hóa trên diện rộng",
+   "B": "Sự dâng cao của nước biển",
+   "C": "Ô nhiễm môi trường trầm trọng",
+   "D": "Bão lớn, cuồng phong, sóng thần"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0313",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Vai trò của chu trình Sinh – Địa – Hóa là",
+  "options": {
+   "A": "Duy trì cân bằng vật chất trong sinh quyển",
+   "B": "Trao đổi chất trong môi trường tự nhiên",
+   "C": "Vận động chất vô cơ trong hệ sinh thái",
+   "D": "Chuyển hóa năng lượng qua các bậc dinh dưỡng"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0314",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Ý nào sau đây là đúng nhất trong lối sống ít thải Carbon",
+  "options": {
+   "A": "Giảm xả thải lượng khí CFC, giảm khai thác rừng, giảm tiêu dùng nguyên vật liệu",
+   "B": "Giảm xả thải lượng khí CO2, tiêu thụ ít năng lượng, sử dụng nguyên vật liệu cao cấp",
+   "C": "Tiết kiệm năng lượng và giảm tiêu dùng",
+   "D": "Giảm xả thải lượng khí CO2, tiêu thụ ít năng lượng, tiêu hao nguyên vật liệu thấp, chi phí thấp"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0315",
+  "source": "CK EN1003 1.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Yếu tố quan trọng nhất quyết định tới năng suất sơ cấp trong đại dương là",
+  "options": {
+   "A": "Oxy hòa tan",
+   "B": "Nhiệt độ",
+   "C": "Các chất dinh dưỡng",
+   "D": "Bức xạ mặt trời"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
   "id": "Q0196",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
@@ -148,7 +1008,7 @@
   "id": "Q0204",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "Quy chuẩn quy định giới hạn hàm lượng các chất trong đất áp dụng đối với các chất nào: ===== PAGE 2 =====",
+  "question": "Quy chuẩn quy định giới hạn hàm lượng các chất trong đất áp dụng đối với các chất nào:",
   "options": {
    "A": "Kim loại nặng: As, Cd, Cu, …",
    "C": "Hóa chất bảo vệ thực vật",
@@ -328,7 +1188,7 @@
   "id": "Q0214",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "Trong các chu trình sinh địa hóa dưới đây, chu trình nào là chu trình không hoàn hảo: ===== PAGE 3 =====",
+  "question": "Trong các chu trình sinh địa hóa dưới đây, chu trình nào là chu trình không hoàn hảo:",
   "options": {
    "A": "Chu trình Cac-bon",
    "C": "Chu trình Phot-pho",
@@ -491,7 +1351,7 @@
   "id": "Q0223",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "Bảo vệ môi trường là nhiệm vụ của ai? ===== PAGE 4 =====",
+  "question": "Bảo vệ môi trường là nhiệm vụ của ai?",
   "options": {
    "A": "Là sự nghiệp của toàn dân, các tổ chức, cá nhân đều phải có trách nhiệm bảo vệ môi trường.",
    "B": "Là nhiệm vụ của sinh viên, học sinh.",
@@ -652,7 +1512,7 @@
   "id": "Q0232",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "Thực hiện chính sách ưu đãi, hỗ trợ tài chính đối với doanh nghiệp sản xuất hàng hóa thân thiện môi trường là hình thức áp dụng công cụ nào? ===== PAGE 5 =====",
+  "question": "Thực hiện chính sách ưu đãi, hỗ trợ tài chính đối với doanh nghiệp sản xuất hàng hóa thân thiện môi trường là hình thức áp dụng công cụ nào?",
   "options": {
    "A": "Trợ cấp môi trường",
    "C": "Giao trách nhiệm",
@@ -814,7 +1674,7 @@
   "id": "Q0241",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "Tầng khí quyển nào nhiệt độ tăng theo độ cao, không khí loãng, nước bụi rất ít, không khí chuyển động theo chiều ngang? ===== PAGE 6 =====",
+  "question": "Tầng khí quyển nào nhiệt độ tăng theo độ cao, không khí loãng, nước bụi rất ít, không khí chuyển động theo chiều ngang?",
   "options": {
    "A": "Tầng đối lưu, trung lưu",
    "C": "Tầng nhiệt lưu",
@@ -994,7 +1854,7 @@
   "id": "Q0251",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "Tại sao nước biển rất nhiều nhưng một số quốc gia vẫn thiếu nước? ===== PAGE 7 =====",
+  "question": "Tại sao nước biển rất nhiều nhưng một số quốc gia vẫn thiếu nước?",
   "options": {
    "A": "Do nước biển không sử dụng trong sinh hoạt và công nghiệp được",
    "B": "Xử lý nước biển quá tốn kém và khả năng chỉ đáp ứng nhu cầu nhỏ",
@@ -1173,7 +2033,7 @@
   "id": "Q0261",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "“Xuất hiện khá muộn nhưng đã làm biến đổi sâu sắc giới tự nhiên trong thời gian vô cùng ngắn so với toàn bộ lịch sử tự nhiên” là nói đến thời kỳ: ===== PAGE 8 =====",
+  "question": "“Xuất hiện khá muộn nhưng đã làm biến đổi sâu sắc giới tự nhiên trong thời gian vô cùng ngắn so với toàn bộ lịch sử tự nhiên” là nói đến thời kỳ:",
   "options": {
    "A": "Nông nghiệp",
    "B": "Chăn thả",
@@ -1245,7 +2105,7 @@
   "id": "Q0265",
   "source": "CK EN1003 4.pdf",
   "topic": "Đề thi cuối kỳ - Mã đề 2211",
-  "question": "Thực hiện phí bảo vệ môi trường đối với nước thải là dựa trên nguyên tắc nào? --- HẾT--- ===== PAGE 9 ===== Giảng viên ra đề: (Ngày ra đề) Người phê duyệt: (Ngày duyệt đề) (Chữ ký và Họ tên) (Chữ ký, Chức vụ và Họ tên) (phần phía trên cần che đi khi in sao đề thi) TRƯỜNG ĐH BÁCH KHOA – ĐHQG-HCM KHOA MÔI TRƯỜNG VÀ TÀI NGUYÊN ĐÁP ÁN Học kỳ/năm học 1 2022- 2023 Ngày thi 24/12/2022 Môn học: Con người và Môi trường",
+  "question": "Thực hiện phí bảo vệ môi trường đối với nước thải là dựa trên nguyên tắc nào?",
   "options": {
    "A": "Nguyên tắc người sử dụng tài nguyên phải trả tiền",
    "C": "Nguyên tắc hợp tác",
@@ -1258,6 +2118,858 @@
   "verified": true,
   "type": "mcq",
   "note": "File kèm khóa đáp án nhưng đã kiểm tra và không khớp nội dung câu (ví dụ câu 1 khóa D trong khi đáp án đúng là B); không dùng để tự động chấm, cần đáp án chính thức từ giảng viên."
+ },
+ {
+  "id": "Q0316",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Những nguyên tắc của du lịch bền vững",
+  "options": {
+   "A": "Sử dụng nguồn lực (tài nguyên thiên nhiên, văn hóa và xã hội) đúng cách",
+   "B": "Giảm tiêu thụ quá mức và giảm chất thải để tránh chi phí tốn kém cho việc phục hồi tổn hại môi trường và đóng góp cho chất lượng du",
+   "C": "Tất cả đều đúng",
+   "D": "Duy trì và tăng cường tính đa dạng của thiên nhiên, văn hóa và xã hội làm chỗ dựa sinh tồn cho công nghiệp du lịch"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0317",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Sản xuất lúa gạo chiếm bao nhiêu % phát thải nhà kính ở Việt Nam",
+  "options": {
+   "A": "5%",
+   "B": "10%",
+   "C": "50%",
+   "D": "80%"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0318",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nguyên tắc chủ đạo của việc ban hành và thực thi chính sách môi trường của một quốc gia là",
+  "options": {
+   "A": "Hợp hiến, hợp pháp, hệ thống và thống nhất",
+   "B": "Tất cả đều đúng.",
+   "C": "Phòng bệnh hơn chữa bệnh; Hợp tác giữa các đối tác; Sự tham gia của cộng đồng",
+   "D": "Người gây ô nhiễm phải trả tiền"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0319",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Mục tiêu về phát triển bền vững của Liên hiệp Quốc đến năm 2030 có",
+  "options": {
+   "A": "10 mục tiêu",
+   "B": "21 mục tiêu",
+   "C": "18 mục tiêu",
+   "D": "17 mục tiêu"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0320",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Một só thực vật có khả năng ứng dụng tạo ra nhiên liệu nhằm giảm phụ thuộc vào nguồn nhiên liệu không tái tạo bao gồm",
+  "options": {
+   "A": "Bã mía, lúa",
+   "B": "Bã mía, bã cà phê",
+   "C": "Bã mía, vỏ trấu",
+   "D": "Bã mía, hạt điều"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0321",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Cấu trúc của một hệ sinh thái bao gồm",
+  "options": {
+   "A": "Sinh vật tự dưỡng, sinh vật kí sinh, các yếu tố vô sinh",
+   "B": "Vật dữ và con mồi hay các sinh vật cạnh tranh điều kiện sống",
+   "C": "Các sinh vật cộng sinh, hợp sinh, hội sinh",
+   "D": "Sinh vật sản xuất, sinh vật tiêu thụ, sinh vật phân hủy, môi trường"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0322",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Dựa theo đặc điểm nguồn gây ô nhiễm, ô nhiễm môi trường được phân loại thành",
+  "options": {
+   "A": "Ô nhiễm đất, ô nhiễm không khí, ô nhiễm nước",
+   "B": "Ô nhiễm sơ cấp, ô nhiễm thứ cấp",
+   "C": "Tất cả đều đúng",
+   "D": "Ô nhiễm lý học, ô nhiễm hóa học, ô nhiễm sinh học"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0323",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Điều nào sau đây KHÔNG PHẢI LÀ nguyên tắc mà nền nông nghiệp sinh thái cần tuân thủ",
+  "options": {
+   "A": "Không phá hoại môi trường",
+   "B": "Tạo ra những giống mới có năng suất cao và ổn định",
+   "C": "Ít lệ thuộc vào hàng nhập ngoại",
+   "D": "Đảm bảo khả năng thực thi, ít phụ thuộc vào bên ngoài"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0324",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Chọn câu có nhận định ĐÚNG",
+  "options": {
+   "A": "Xét về mối tương quan thì quốc gia có GDP cao sẽ có đóng góp liên quan ít đến phát thải khí nhà kinh",
+   "B": "Xét về mối tương quan thì quốc gia có GDP cao sẽ có đóng góp liên quan đến phát thải khí nhà kinh",
+   "C": "Xét về mối tương quan thì quốc gia có GDP cao sẽ có đóng góp liên quan nhiều đến phát thải khí nhà kinh",
+   "D": "Xét về mối tương quan thì quốc gia có GDP cao sẽ có không liên quan nhiều đến phát thải khí nhà kinh"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0325",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Phần trăm Lượng nước ngọt chiếm là",
+  "options": {
+   "A": "3%",
+   "B": "97%",
+   "C": "68,7%",
+   "D": "90%"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0326",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các sinh vật gây bệnh cho người, trong vòng đời cần có một thời gian sống trong môi trường đất là biểu hiện của ô nhiễm đất về mặt",
+  "options": {
+   "A": "Tất cả đều đúng",
+   "B": "Sinh học",
+   "C": "Hoá học",
+   "D": "Lý học"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0327",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Ô nhiễm dầu ảnh hưởng đến tính đệm, tính oxy hoá, độ dẫn điện, dẫn nhiệt và nhiều quá trình khác nhau xảy ra trong đất là biểu hiện của ô nhiễm đất về mặt",
+  "options": {
+   "A": "Hoá học",
+   "B": "Sinh học",
+   "C": "Môi trường",
+   "D": "Lý học"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0328",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Bộ tiêu chuẩn quốc tế về Hệ thống quản lý môi trường",
+  "options": {
+   "A": "ISO 22000",
+   "B": "WHO- GMP",
+   "C": "ISO 14000",
+   "D": "ISO 9001"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0329",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nguồn gây ô nhiễm nước có nguồn gốc tự nhiên là",
+  "options": {
+   "A": "Hoạt động của núi lửa, động đất, gió, nước sẽ hoà tan, rửa trôi, xói mòn và đưa các chất vào trong các thuỷ vực",
+   "B": "Nước thải mỏ, chứa nhiều khoáng chất và các vật chất không tan trong quá trình khai thác",
+   "C": "Nước thải sinh hoạt chứa nhiều vi sinh vật gây bệnh",
+   "D": "Nước thải công nghiệp"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0330",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Ảnh hưởng của nền nông nghiệp công nghiệp hoá đến môi trường",
+  "options": {
+   "A": "Tất cả đều đúng",
+   "B": "Làm thoái hoá đất",
+   "C": "Làm mất đi và lãng quên dần các giống cây trồng, vật nuôi truyền thống ở địa phương.",
+   "D": "Làm suy thoái môi trường, ô nhiễm nước, ô nhiễm không khí và ảnh hưởng đến sức khoẻ cộng đồng"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0331",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nội dung cơ bản của cuộc cách mạng xanh, Green Revolution năng suất cao của các giống mới",
+  "options": {
+   "A": "Áp dụng các giống mới",
+   "B": "Tất cả đều đúng",
+   "C": "Tạo ra nhiều giống mới có năng suất cao",
+   "D": "Sử dụng tổ hợp các biện pháp khoa học kỹ thuật, đặc biệt là phân bón, thuỷ lợi và thuốc bảo vệ thực vật để phát huy hết khả năng cho"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0332",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "COP26 các quốc gia cam kết",
+  "options": {
+   "A": "Tăng cao GDP",
+   "B": "Các nước không sử dụng điện than",
+   "C": "Nhiệt độ toàn cầu không tăng quá 4 độ C",
+   "D": "Giảm phát thải khí Metan <3% năm 2030"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0333",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tìm câu trả lời đúng cho nguyên nhân biến đổi khí hậu trái đất tạo điều kiện cho các bức xạ cực tím đến mặt đất nhiều hơn",
+  "options": {
+   "A": "Mưa axit: không khí bị ô nhiễm bởi khí SO2,NO2, CO2 làm giảm độ pH của nước mưa",
+   "B": "Các chất khí gây gia tăng hiệu ứng nhà kính: CO2- 50%, CFC-20%, CH4-16%, O3-8%, N2O-6%",
+   "C": "Sự suy giảm tầng ozon: Nồng độ clo tăng cao trong tầng bình lưu, xuất phát khi các khí CFC và các khí khác do loài người sản xuất ra",
+   "D": "Hiệp định Montreal giữa 28 quốc gia vào năm 1985 làm giảm rõ rệt tình trạng thủng tầng ozon ở Nam Cực"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0334",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Thủ phạm chính gây mưa axit và lắng đọng axit khô, làm tổn hại các hệ sinh thái",
+  "options": {
+   "A": "NO2 và SO2",
+   "B": "NO2",
+   "C": "CFC và SO2",
+   "D": "SO2"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0335",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Để hạn chế các hệ quả xấu của suy giảm tầng ozon, thế giới đã ký kết",
+  "options": {
+   "A": "Nghị định thư Kyoto 1997",
+   "B": "Công ước khung về biến đổi khí hậu toàn cầu 1992 (168 nước và Liên minh Châu u phê chuẩn).",
+   "C": "Chương trình hành động thế kỷ XXI (Agenda 21)",
+   "D": "Ký kết Công ước Viên về bảo vệ tầng ozon và Nghị định thư Montreal về các chất phá hoại tầng ozon."
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0336",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nước nào đã tiến hành cuộc cách mạng xanh thành công nhất",
+  "options": {
+   "A": "Philipine",
+   "B": "Ấn Độ",
+   "C": "Liên Xô",
+   "D": "Hoa Kì"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0337",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Mối quan hệ giữa con người và môi trường là mối quan hệ",
+  "options": {
+   "A": "Ký sinh",
+   "B": "Tương tác",
+   "C": "Cộng sinh",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0338",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Đây là 1 giải pháp quen thuộc của nhiều quốc gia trên thế giới để bảo vệ môi trường",
+  "options": {
+   "A": "4T: Tiết giảm - Tái sử dụng – Tái chế - Tiết kiệm",
+   "B": "3R: Reduce – Reuse - Recycle",
+   "C": "5S: Sàng lọc – Sắp xếp- Sạch sẽ- Săn sóc- Sẵn sàng",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0339",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các tác nhân sinh học gây ô nhiễm môi trường nước bao gồm",
+  "options": {
+   "A": "Kim loại nặng",
+   "B": "Chất tẩy rửa",
+   "C": "Vi khuẩn gây bệnh",
+   "D": "Thuốc trừ sâu"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0340",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Thứ tự các nền nông nghiệp bao gồm nông nghiệp sinh thái nghiệp sinh thái công nghiệp hoá.",
+  "options": {
+   "A": "Nền nông nghiệp săn bắt, hái lượm; Nền nông nghiệp trồng trọt, chăn nuôi truyền thống; nền nông nghiệp công nghiệp hoá; nền",
+   "B": "Nền nông nghiệp trồng trọt; Nền nông nghiệp săn bắt, hái lượm; chăn nuôi truyền thống; nền nông nghiệp công nghiệp hoá; nền nông",
+   "C": "Nền nông nghiệp săn bắt, hái lượm; nền nông nghiệp sinh thái; Nền nông nghiệp trồng trọt, chăn nuôi truyền thống; nền nông nghiệp",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0341",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "hoá; nền nông nghiệp sinh thái Ô nhiễm không khi do nguồn thiên nhiên bao gồm:",
+  "options": {
+   "A": "Bão cát, núi lửa phun, cháy rừng, xác sinh vật thối rửa",
+   "B": "Khi xả từ xe máy, ô tô",
+   "C": "Ống khói nhà máy nhiệt điện",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0342",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hiệp định Paris về biến đổi khí hậu có hiệu lực vào năm",
+  "options": {
+   "A": "2021",
+   "B": "2017",
+   "C": "2015",
+   "D": "2016"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0343",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các chức năng cơ bản của môi trường là",
+  "options": {
+   "A": "Ngăn chặn các tác động có hại của thiên nhiên tới con người và sinh vật",
+   "B": "Nơi chứa các nguồn tài nguyên, nơi chứa các chất thải, nơi chứa các tài sản do con người tích trữ",
+   "C": "Lưu trữ và dự đoán các thông tin về quá trình tiến hóa của sinh vật, sự biến đổi địa chất, sự phát triển văn hóa con người",
+   "D": "Không gian sinh sống, nơi chứa các nguồn tài nguyên, tạo dựng mối quan hệ giữa người và người"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0344",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Xét về bản chất, khí nào có khả năng mạnh nhất gây hiệu ứng nhà kính",
+  "options": {
+   "A": "Khí amoniac",
+   "B": "Khí metan",
+   "C": "Hơi nước",
+   "D": "Khí carbonic"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0345",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nhận định nào sau đây về sinh quyển là SAI",
+  "options": {
+   "A": "Nơi sự sống tồn tại",
+   "B": "Có các cộng đồng sinh vật khác nhau.",
+   "C": "Trải dài từ vùng xích đạo đến các vùng cực, trừ những miền khắc nghiệt",
+   "D": "Bao gồm toàn bộ thạch quyển, thủy quyển, và phần khí quyển tính đến tầng ozon"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0346",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Nghị định thư Kyoto là nghị định thư nói về ứng nhà kính",
+  "options": {
+   "A": "Bảo vệ đa dạng sinh học và tài nguyên nước",
+   "B": "Tất cả đều sai",
+   "C": "Gia tăng dân số",
+   "D": "Công ước khung Liên Hiệp Quốc về Biến đổi khí hậu tầm quốc tế của Liên hiệp quốc với mục tiêu cắt giảm lượng khí thải gây hiệu"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0347",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "gây hiệu ứng nhà kính Các tác nhân gây ô nhiễm nước về mặt sinh học bao gồm",
+  "options": {
+   "A": "Vi khuẩn E.coli, Photpho, động vật nguyên sinh, ký sinh trùng có khả năng sống trong môi trường nước",
+   "B": "Vi khuẩn E.coli, Photpho, Nitơ, lưu huỳnh",
+   "C": "Vi khuẩn, vi-rút, động vật nguyên sinh, ký sinh trùng có khả năng sống trong môi trường nước",
+   "D": "Vi-rút, động vật nguyên sinh, thuỷ ngân, lưu huỳnh"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0348",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Hội nghị lần thứ 26 các bên tham gia Công ước khung của Liên Hiệp Quốc về biến đổi khí hậu (COP26)thoả thuận những điều sau",
+  "options": {
+   "A": "Xây dựng nhiều mày máy phát triển năng lượng sạch",
+   "B": "Tăng cường các chính sách tái sử dụng",
+   "C": "Giảm sử dụng than, giảm một nữa lượng khí thải carbon vào năm 2030",
+   "D": "Chống xâm nhập mặn"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0349",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các tác nhân gây ô nhiễm không khí có thể ở các dạng sau",
+  "options": {
+   "A": "khí",
+   "B": "Dạng rắn (bụi)",
+   "C": "Giọt (sương mù)",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0350",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các nguồn tài nguyên đặc trưng và sản lượng dồi dào có ở Việt Nam",
+  "options": {
+   "A": "Mỏ kim cương",
+   "B": "Than đá",
+   "C": "Năng lượng từ sóng thuỷ triều",
+   "D": "Năng lượng hạt nhân"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0351",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Tái sử dụng khí CO2 nhằm giảm thiểu các tác động đến môi trường được nghiên cứu và đang phát triển nhờ vào các công nghệ sau",
+  "options": {
+   "A": "Công nghệ sản xuất sợi cotton",
+   "B": "Tất cả đều đúng",
+   "C": "Công nghệ sản xuất năng lượng hạt nhân",
+   "D": "Công nghệ nuôi tảo"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0352",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Cách mạng xanh có những hạn chế nào về vấn đề môi trường gây thoái hoá đất, hiệu quả của quá trình sản xuất giảm dần bỏ dần",
+  "options": {
+   "A": "Sử dụng nhiều phân bón hoá học và các loại thuốc bảo vệ thực vật, cơ giới hoá, thuỷ lợi hoá nên dẫn đến làm ô nhiễm môi trường và",
+   "B": "Giống cây trồng mới chỉ phát huy tác dụng khi đáp ứng đầy đủ các điều kiện cần thiết cho nó",
+   "C": "Các giống cây trồng địa phương với nguồn gen di truyền quý giá có chất lượng tốt và tính thích ứng cao với điều kiện tự nhiên bị loại",
+   "D": "Tất cả các ý trên đều đúng"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0353",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Một số chất cơ bản làm tăng cường quá trình phá huỷ tầng ozon là",
+  "options": {
+   "A": "Halon chống cháy",
+   "B": "Chất thải của máy bay siêu âm, chất tẩy rửa",
+   "C": "CFC",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0354",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Theo phim Home, khí quyển sơ khai có “đậm đặc” chất khí nào",
+  "options": {
+   "A": "Carbonic",
+   "B": "Hidro",
+   "C": "Oxy",
+   "D": "Nitơ"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0355",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Các quá trình tăng trưởng kinh tế thế giới được tổng hợp thành",
+  "options": {
+   "A": "5 mô hình cơ bản",
+   "B": "2 mô hình cơ bản",
+   "C": "3 mô hình cơ bản",
+   "D": "4 mô hình cơ bản"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0356",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Du lịch sinh thái địa hội tăng thu nhập chỗ",
+  "options": {
+   "A": "Tất cả đều đúng",
+   "B": "Là hoạt động du lịch về với thiên nhiên hoang dã mà không gây ô nhiễm môi trường, không làm tổn thương hệ tự nhiên và xã hội bản",
+   "C": "Hoạt động phục vụ du lịch có sự tham gia tích cực của người địa phương để khai thác tối ưu các giá trị văn hoá truyền thống và tạo cơ",
+   "D": "Lợi nhuận từ du lịch phải được sử dụng nhằm mục tiêu bảo tồn, phát huy các giá trị địa phương truyền thống và phục vụ cộng đồng tại"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0357",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "COP26, hội nghị lần thứ 26 các bên tham gia Công ước khung của Liên hợp quốc về biến đổi khí hậu đạt được thoả thuận sau",
+  "options": {
+   "A": "Tất cả đều đúng",
+   "B": "Giảm thiểu điện than, dầu mỏ và loại bỏ trợ cấp dành cho nhiên liệu hoá thạch có hiệu suất kém",
+   "C": "Giảm thiểu ô nhiễm môi trường nước",
+   "D": "Hạn chế mức tăng nhiệt độ toàn cầu ở ngưỡng 1,5 độ C theo hiệp định Paris"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0358",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Giống cây mở đầu cho cuộc cách mạng xanh",
+  "options": {
+   "A": "Ngô",
+   "B": "Lúa mì",
+   "C": "Sắn",
+   "D": "Lúa"
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0359",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Phát triển bền vững cần chú trọng đến các yếu tố:",
+  "options": {
+   "A": "Tiến bộ, công bằng xã hội, bảo vệ môi trường",
+   "B": "Bảo vệ môi trường, tăng trưởng kinh tế, chăm lo phúc lợi xã hội, đầu tư giáo dục",
+   "C": "Tăng trưởng kinh tế, tiến bộ, công bằng xã hội",
+   "D": "Tăng trưởng kinh tế, tiến bộ, công bằng xã hội, bảo vệ môi trường"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0360",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Mục tiêu cơ bản của nền nông nghiệp công nghiệp hoá",
+  "options": {
+   "A": "Chú trọng tạo ra một năng suất nông sản cao nhằm thõa mãn cầu lương thực cho dân số trên thế giới.",
+   "B": "Đạt tới sự phát triển bền vững, đáp ứng nhu cầu lương thực, thực phẩm cho hiện tại và tương lai.",
+   "C": "Chủ trương sử dụng các loại giống cây trồng, vật nuôi truyền thống của địa phương",
+   "D": "Tất cả đều đúng."
+  },
+  "correct_answer": "A",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0361",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Ngày môi trường thế giới là",
+  "options": {
+   "A": "15/6/1972",
+   "B": "16/5/1972",
+   "C": "5/6/1972",
+   "D": "6/5/1972"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0362",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Con người là yếu tố sinh thái đặc biệt là do",
+  "options": {
+   "A": "Cả ba câu đều đúng",
+   "B": "Lấy thức ăn, thải chất thải vào môi trường… nhiều hơn các động vật khác",
+   "C": "Phát triển dân số vượt trội so với các loài khác",
+   "D": "Phát triển trí tuệ cao, hoạt động đa dạng, tác động mạnh đến môi trường"
+  },
+  "correct_answer": "D",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0363",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "COP26 các quốc gia cam kết",
+  "options": {
+   "A": "Các nước không sử dụng điện than",
+   "B": "Giảm phát thải khí Metan <3% năm 2030",
+   "C": "Nhiệt độ toàn cầu không tăng quá 4 độ C",
+   "D": "Tăng cao GDP"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq",
+  "duplicate_of": "Q0332",
+  "note": "Trùng nội dung với Q0332 (giữ lại để không mất dữ liệu)."
+ },
+ {
+  "id": "Q0364",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Việt Nam hiện đang đứng vị trí nào trong các quốc gia ô nhiễm plastic (chất thải nhựa)",
+  "options": {
+   "A": "20",
+   "B": "9",
+   "C": "4",
+   "D": "15"
+  },
+  "correct_answer": "C",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0365",
+  "source": "CK EN1003 7.pdf",
+  "topic": "Kiểm tra LMS (xem lại làm bài)",
+  "question": "Xét về hàm lượng, khí nào là nguyên nhân chính gây hiệu ứng nhà kính",
+  "options": {
+   "A": "NH3",
+   "B": "CO2",
+   "C": "CH4",
+   "D": "H2O"
+  },
+  "correct_answer": "B",
+  "explanation": null,
+  "image": null,
+  "verified": true,
+  "type": "mcq"
  },
  {
   "id": "Q0001",
@@ -1388,7 +3100,9 @@
   "explanation": null,
   "image": null,
   "verified": true,
-  "type": "mcq"
+  "type": "mcq",
+  "duplicate_of": "Q0002",
+  "note": "Trùng nội dung với Q0002 (giữ lại để không mất dữ liệu)."
  },
  {
   "id": "Q0009",

@@ -5,9 +5,9 @@
   "action": "Giữ 70 câu nhưng để trống correct_answer; cần người giáo viên cung cấp đáp án chính thức."
  },
  {
-  "item": "CK EN1003 1.pdf và CK EN1003 7.pdf",
-  "issue": "File là báo cáo xem lại làm bài (summary table ở đầu, câu hỏi ở sau), khung trình bày không nhất quán.",
-  "action": "Chưa đưa vào ngân hàng tự động; cần trích tay nếu muốn dùng."
+  "item": "CK EN1003 1.pdf / CK EN1003 7.pdf",
+  "issue": "Đã trích 100 câu kèm đáp án; có 5 câu trùng nội dung với ngân hàng khác (được đánh dấu duplicate_of, không xóa).",
+  "action": "Kiểm tra ngữ nghĩa các câu trùng trước khi dùng để thi."
  },
  {
   "item": "CK EN1003 2.pdf (7 trang) và CK EN1004 3.pdf (10 trang)",

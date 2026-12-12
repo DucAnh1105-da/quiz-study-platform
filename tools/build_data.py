@@ -32,11 +32,15 @@ def main():
     def add(q, source, topic, note=None, correct=None):
         nonlocal idx
         idx += 1
+        question = re.sub(r"===== PAGE \d+ =====", " ", q["question"])
+        question = re.sub(r"--- HẾT---.*$", " ", question, flags=re.S)
+        question = re.sub(r"Giảng viên ra đề:.*$", " ", question, flags=re.S)
+        question = re.sub(r"\s+", " ", question).strip()
         item = {
             "id": f"Q{idx:04d}",
             "source": source,
             "topic": topic,
-            "question": q["question"].strip(),
+            "question": question,
             "options": q.get("options", {}),
             "correct_answer": correct if correct is not None else q.get("correct_answer"),
             "explanation": q.get("explanation"),
@@ -60,6 +64,25 @@ def main():
             "không dùng để tự động chấm, cần đáp án chính thức từ giảng viên.",
         )
 
+    for q in load("reviews_parsed.json"):
+        q = dict(q)
+        if q["question"].endswith("lịch") and any(str(v).endswith("du") for v in q["options"].values()):
+            q["question"] = q["question"][:-4].strip()
+        add(q, q["source"], "Kiểm tra LMS (xem lại làm bài)")
+
+    # flag exact duplicates instead of deleting them
+    def normq(s):
+        return re.sub(r"\s+", " ", s.lower()).strip()
+
+    seen = {}
+    for q in bank:
+        key = normq(q["question"])
+        if key in seen:
+            q["duplicate_of"] = seen[key]
+            q["note"] = (q.get("note", "") + f" Trùng nội dung với {seen[key]} (giữ lại để không mất dữ liệu).").strip()
+        else:
+            seen[key] = q["id"]
+
     # stable ordering: by source then original number
     bank.sort(key=lambda q: (q["source"], q["id"]))
 
@@ -80,9 +103,9 @@ def main():
         "action": "Giữ 70 câu nhưng để trống correct_answer; cần người giáo viên cung cấp đáp án chính thức.",
     })
     review.append({
-        "item": "CK EN1003 1.pdf và CK EN1003 7.pdf",
-        "issue": "File là báo cáo xem lại làm bài (summary table ở đầu, câu hỏi ở sau), khung trình bày không nhất quán.",
-        "action": "Chưa đưa vào ngân hàng tự động; cần trích tay nếu muốn dùng.",
+        "item": "CK EN1003 1.pdf / CK EN1003 7.pdf",
+        "issue": "Đã trích 100 câu kèm đáp án; có 5 câu trùng nội dung với ngân hàng khác (được đánh dấu duplicate_of, không xóa).",
+        "action": "Kiểm tra ngữ nghĩa các câu trùng trước khi dùng để thi.",
     })
     review.append({
         "item": "CK EN1003 2.pdf (7 trang) và CK EN1004 3.pdf (10 trang)",
@@ -113,8 +136,8 @@ def main():
 | CK EN1003 10.pdf | 55 KB văn bản | Trùng nội dung với DOCX, dùng làm nguồn đối chiếu |
 | CK EN1003 4.pdf | 21 KB văn bản | Trích 70 câu (mã đề 2211) |
 | CK EN1003 8.pdf | 21 KB văn bản | Cùng mã đề 2211, khóa đáp án khác nhau, văn bản lỗi -> không dùng |
-| CK EN1003 1.pdf / 7.pdf | - | Báo cáo xem lại làm bài, khung không ổn định -> để review |
-| CK EN1003 2.pdf / CK EN1004 3.pdf | - | Scan toàn trang, không có text -> cần OCR |
+| CK EN1003 1.pdf / 7.pdf | 17/50 KB | Báo cáo xem lại làm bài, 50 câu mỗi file kèm đáp án; đã trích 100 câu, có đáp án |
+| CK EN1003 2.pdf / CK EN1004 3.pdf | - | Scan toàn trang; đã thử OCR nhưng lỗi dấu tiếng Việt, nội dung không đủ tin cậy -> để review |
 | CK EN1003 9.pdf | - | Text lỗi dấu, không có đáp án -> cần review |
 | CK EN1003 5.pdf / 6.pdf | - | Bộ ôn tập, không có đáp án -> chưa tích hợp |
 
