@@ -1,0 +1,32 @@
+# Báo cáo trích xuất ngân hàng câu hỏi
+
+## 1. Tài liệu đã xử lý
+
+| Tài liệu | Kích thước | Kết quả |
+| --- | --- | --- |
+| Tổng hợp các câu hỏi kiểm tra.docx | 803 KB | Trích 195 câu (184 MCQ + 11 tự luận) từ 10 bài kiểm tra |
+| CK EN1003 10.pdf | 55 KB văn bản | Trùng nội dung với DOCX, dùng làm nguồn đối chiếu |
+| CK EN1003 4.pdf | 21 KB văn bản | Trích 70 câu (mã đề 2211) |
+| CK EN1003 8.pdf | 21 KB văn bản | Cùng mã đề 2211, khóa đáp án khác nhau, văn bản lỗi -> không dùng |
+| CK EN1003 1.pdf / 7.pdf | - | Báo cáo xem lại làm bài, khung không ổn định -> để review |
+| CK EN1003 2.pdf / CK EN1004 3.pdf | - | Scan toàn trang, không có text -> cần OCR |
+| CK EN1003 9.pdf | - | Text lỗi dấu, không có đáp án -> cần review |
+| CK EN1003 5.pdf / 6.pdf | - | Bộ ôn tập, không có đáp án -> chưa tích hợp |
+
+## 2. Kết quả ngân hàng
+
+- Tổng câu hỏi: **265**
+- Trắc nghiệm: **254**
+- Tự luận: **11**
+- Có đáp án chính thức: **0**
+
+## 3. Nguyên tắc bảo toàn nội dung
+
+- Câu hỏi và phương án được giữ nguyên văn từ tài liệu; chỉ chuẩn hoá khoảng trắng.
+- Không tự viết lại, tóm tắt, sửa lỗi chính tả hoặc sáng tạo câu hỏi.
+- Không tự suy luận đáp án. `correct_answer` chỉ có giá trị khi tài liệu cung cấp.
+- Câu hỏi không xác định được được ghi vào `review_required.json`.
+
+## 4. Cần kiểm tra thủ công
+
+Xem `review_required.json`.

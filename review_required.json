@@ -1,0 +1,27 @@
+[
+ {
+  "item": "CK EN1003 4.pdf / CK EN1003 8.pdf",
+  "issue": "Cùng mã đề 2211 nhưng khóa đáp án của hai file khác nhau; kiểm tra nhanh cho thấy khóa không khớp nội dung câu (câu 1 khóa D, đáp án đúng là B).",
+  "action": "Giữ 70 câu nhưng để trống correct_answer; cần người giáo viên cung cấp đáp án chính thức."
+ },
+ {
+  "item": "CK EN1003 1.pdf và CK EN1003 7.pdf",
+  "issue": "File là báo cáo xem lại làm bài (summary table ở đầu, câu hỏi ở sau), khung trình bày không nhất quán.",
+  "action": "Chưa đưa vào ngân hàng tự động; cần trích tay nếu muốn dùng."
+ },
+ {
+  "item": "CK EN1003 2.pdf (7 trang) và CK EN1004 3.pdf (10 trang)",
+  "issue": "Tài liệu scan toàn trang (chỉ có ảnh, không có text layer).",
+  "action": "Cần OCR và kiểm chứng từng câu trước khi đưa vào ngân hàng."
+ },
+ {
+  "item": "CK EN1003 9.pdf",
+  "issue": "Có text layer nhưng dấu tiếng Việt bị lỗi mã hoá và không có đáp án.",
+  "action": "Cần chuẩn hoá lại văn bản hoặc trích tay."
+ },
+ {
+  "item": "CK EN1003 5.pdf, 6.pdf, 10.pdf",
+  "issue": "5/6 là bộ câu hỏi ôn tập không có đáp án; 10 trùng nội dung với file DOCX.",
+  "action": "10 đã dùng làm nguồn cho DOCX; 5/6 chưa tích hợp để tránh trùng lặp/nội dung không xác định."
+ }
+]
