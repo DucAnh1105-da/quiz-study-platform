@@ -5,7 +5,8 @@ export default defineConfig({
   plugins: [react()],
   base: "./",
   build: {
-    outDir: "dist",
+    outDir: "docs",
+    emptyOutDir: false,
     sourcemap: false,
   },
   test: {

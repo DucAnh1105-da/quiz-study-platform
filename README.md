@@ -28,8 +28,8 @@ React 18 + TypeScript + Vite, CSS thuần (biến chủ đề), Lucide icons, Vi
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # build ra dist/
-npm run preview  # xem bản build
+npm run build    # build ra docs/ (dùng cho GitHub Pages)
+npm run preview  # xem bản build (dùng thư mục docs/)
 npm test         # unit tests
 ```
 
@@ -42,13 +42,14 @@ src/
   components/               Layout, QuestionView
   utils/                    quiz.ts (build/grading), storage.ts
   types.ts
-docs/extraction_report.md   báo cáo trích xuất
-review_required.json        danh sách cần kiểm tra thủ công
+reports/extraction_report.md   báo cáo trích xuất
+reports/TEST_REPORT.md         báo cáo kiểm thử
+review_required.json           danh sách cần kiểm tra thủ công
 ```
 
-## Đặt tên/deploy
+## Triển khai
 
-Repository `quiz-study-platform`, trang GitHub Pages hoạt động với `base: "./"` nên không cần cấu hình thêm.
+GitHub Pages được cấu hình để phục vụ thư mục `docs/` (nhánh `main`, path `/docs`). `npm run build` xuất bản build vào `docs/`, nên sau khi thay đổi mã cần chạy lại `npm run build` và commit thư mục `docs/`.
 
 ## Hạn chế
 

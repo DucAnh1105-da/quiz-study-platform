@@ -11,7 +11,7 @@
 
 ## 2. Build
 
-`npm run build` (TypeScript + Vite) — thành công, output `dist/`.
+`npm run build` (TypeScript + Vite) — thành công, output `docs/`.
 
 ## 3. Kiểm thử giao diện (E2E trình duyệt)
 
