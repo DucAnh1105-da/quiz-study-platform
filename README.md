@@ -2,6 +2,9 @@
 
 Website ôn tập trắc nghiệm được xây dựng từ các tài liệu đề thi/bộ câu hỏi môn **Con người và Môi trường (EN1003)**.
 
+- Repository: https://github.com/DucAnh1105-da/quiz-study-platform
+- Website (GitHub Pages): https://ducanh1105-da.github.io/quiz-study-platform/
+
 ## Tính năng
 
 - **Tổng quan**: tổng số câu, số đã làm, tỷ lệ đúng, tiến độ, theo dõi theo chủ đề và lịch sử bài làm.

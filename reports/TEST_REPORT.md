@@ -21,9 +21,10 @@
 | --- | --- |
 | Mở trang tổng quan | Hiển thị 265 câu, 254 trắc nghiệm, 11 tự luận, 0 đáp án đã kiểm chứng |
 | Mở Ngân hàng câu hỏi | 265 thẻ câu hỏi, danh sách chủ đề, bộ lọc hoạt động |
-| Ôn tập: chọn đáp án | Hiển thị phản hồi “Chưa đúng/Đáp án đúng là B” với câu có đáp án; câu không có đáp án hiển thị “Chưa có đáp án chính thức” |
+| Ôn tập: chọn đáp án | Với câu có đáp án: phản hồi đúng/sai và đáp án đúng; với câu không có đáp án: hiển thị “Chưa có đáp án chính thức” và không tự đánh giá |
 | Kiểm tra: tạo 10 câu, trả lời hết, nộp bài | Chuyển sang màn hình kết quả, điểm “—”, 10 câu “Chưa chấm được”, danh sách xem lại đầy đủ |
 | Console/runtime | Không có lỗi (`window.onerror` rỗng) |
+| Site triển khai (GitHub Pages) | `https://ducanh1105-da.github.io/quiz-study-platform/` trả 200, hiển thị 265 câu |
 
 Lưu ý: vì ngân hàng chưa có đáp án chính thức, kết quả kiểm tra không có điểm — đây là hành vi đúng theo nguyên tắc không tự suy luận đáp án, không phải lỗi.
 
