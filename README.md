@@ -59,3 +59,8 @@ Khi có đáp án cho 70 câu còn lại, chỉ cần điền `correct_answer` (
 - 70 câu đề 2211 có đáp án tham khảo nhưng chưa được xác nhận bằng khóa chính thức; cần đối chiếu với giảng viên/tài liệu đáp án trước khi dùng làm đề thi.
 - `CK EN1003 2.pdf`, `CK EN1004 3.pdf` (scan) và `9.pdf` (lỗi dấu) chưa được tích hợp; `5.pdf`/`6.pdf` không có đáp án. Chi tiết trong `review_required.json`.
 - 5 câu trùng nội dung được giữ lại và đánh dấu `duplicate_of`; nên lọc trùng trước khi dùng để thi.
+
+
+### Quy tắc chấm điểm
+
+Website chỉ tự động chấm các câu trắc nghiệm có `verified: true`. Những câu có `correct_answer` nhưng chưa được xác minh vẫn hiển thị dưới dạng đáp án tham khảo, không được tính đúng/sai và không ảnh hưởng điểm số.
