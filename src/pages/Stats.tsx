@@ -8,7 +8,7 @@ interface Props {
 }
 
 export function Stats({ questions, records, attempts }: Props) {
-  const total = questions.length;
+  const total = questions.filter((q) => q.type === "mcq").length;
   const answered = Object.keys(records).length;
   const correct = Object.values(records).filter((r) => r.correct).length;
   const accuracy = answered ? Math.round((correct / answered) * 1000) / 100 : 0;
@@ -38,7 +38,7 @@ export function Stats({ questions, records, attempts }: Props) {
     <div className="grid">
       <div className="cols-4">
         <div className="card stat">
-          <span className="stat-label">Tổng câu hỏi đã làm</span>
+          <span className="stat-label">Câu trắc nghiệm đã làm</span>
           <span className="stat-value">{answered}</span>
           <span className="chip"><Target size={14} /> / {total}</span>
         </div>
