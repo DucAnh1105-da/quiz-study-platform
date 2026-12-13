@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { ArrowLeft, ArrowRight, Flag, FlagOff, RotateCcw, X } from "lucide-react";
 import type { Question } from "../types";
 import { QuestionView } from "../components/QuestionView";
@@ -22,7 +21,6 @@ interface Props {
 }
 
 export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag, onExit, onFinish }: Props) {
-  const [essayText, setEssayText] = useState("");
   const q = questions.find((x) => x.id === session.ids[session.index]);
   if (!q) {
     return (
@@ -35,7 +33,7 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
     );
   }
 
-  const selected = q.type === "essay" ? essayText : session.answers[q.id] ?? null;
+  const selected = session.answers[q.id] ?? null;
   const total = session.ids.length;
   const isLast = session.index === total - 1;
   const isEssay = q.type === "essay";
@@ -85,16 +83,21 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
               className="input"
               rows={6}
               placeholder="Viết câu trả lời của bạn..."
-              value={essayText}
-              onChange={(e) => {
-                setEssayText(e.target.value);
-                onAnswer(q.id, e.target.value || null);
-              }}
+              value={typeof selected === "string" ? selected : ""}
+              onChange={(e) => onAnswer(q.id, e.target.value || null)}
               style={{ width: "100%", font: "inherit", padding: 12, borderRadius: 12, border: "1px solid var(--border)", background: "var(--bg-elevated)", color: "var(--foreground)" }}
             />
             <p className="small muted" style={{ marginTop: 8 }}>
               Câu tự luận không có phương án và không được tự động chấm.
             </p>
+            {q.correct_answer && (
+              <details style={{ marginTop: 12 }}>
+                <summary style={{ cursor: "pointer" }}>Xem nội dung trả lời tham khảo</summary>
+                <div className="feedback neutral" style={{ marginTop: 10, whiteSpace: "pre-wrap" }}>
+                  {q.correct_answer}
+                </div>
+              </details>
+            )}
           </div>
         ) : (
           <QuestionView
