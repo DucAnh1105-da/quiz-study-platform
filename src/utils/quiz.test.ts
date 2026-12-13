@@ -30,6 +30,20 @@ describe("buildExam", () => {
     }
   });
 
+  it("preserves question order when shuffling is disabled", () => {
+    const questions = [q({ id: "1" }), q({ id: "2" }), q({ id: "3" })];
+    expect(buildExam(questions, 2, false, false).map((x) => x.question.id)).toEqual(["1", "2"]);
+  });
+
+  it("keeps essay questions out of MCQ scoring", () => {
+    const essay = q({ id: "essay", type: "essay", options: {}, correct_answer: "Sample answer" as never });
+    const items = buildExam([essay], 1, false);
+    expect(items[0].correctIndex).toBe(-1);
+    const result = gradeExam(items, { 0: 0 });
+    expect(result.ungraded).toBe(1);
+    expect(result.graded).toBe(0);
+  });
+
   it("limits the number of questions", () => {
     const questions = [q({ id: "1" }), q({ id: "2" }), q({ id: "3" })];
     expect(buildExam(questions, 2, false)).toHaveLength(2);
