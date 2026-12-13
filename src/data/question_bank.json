@@ -3143,7 +3143,7 @@
     "explanation": "Lời giải chi tiết:\n1. Công thức dự báo dân số theo phương pháp tốc độ tăng giảm dần: P(t) = P_bh - (P_bh - P_0) * e^(-k * t).\n2. Xác định hệ số k từ giai đoạn 2000–2011 (t1 = 2011 - 2000 = 11 năm):\n   10.134.693 = 12.950.000 - (12.950.000 - 8.563.902) * e^(-11k)\n   => 2.815.307 = 4.386.098 * e^(-11k)\n   => e^(-11k) = 2.815.307 / 4.386.098 ≈ 0,64187052\n   => k = -ln(0,64187052) / 11 ≈ 0,040306 / năm.\n3. Dự báo dân số sau t2 = 30 năm kể từ năm 2011 (năm 2041):\n   P(2041) = 12.950.000 - (12.950.000 - 10.134.693) * e^(-0,040306 * 30)\n   = 12.950.000 - 2.815.307 * e^(-1,209187)\n   = 12.950.000 - 2.815.307 * 0,2984398 ≈ 12.109.801 người.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0186",
@@ -3155,7 +3155,7 @@
     "explanation": "Đáp án chuẩn theo đề cương EN1003:\n1. Khái niệm (Khoản 1 Điều 3 Luật BVMT 2020): Môi trường bao gồm các yếu tố vật chất tự nhiên và nhân tạo quan hệ mật thiết với nhau, bao quanh con người, có ảnh hưởng đến đời sống, kinh tế, xã hội, sự tồn tại, phát triển của con người, sinh vật và tự nhiên.\n2. Năm chức năng cơ bản của môi trường:\n   - Không gian sống của con người và các loài sinh vật (nhà ở, sản xuất, giao thông, nghỉ ngơi).\n   - Nơi cung cấp tài nguyên cần thiết cho cuộc sống và hoạt động sản xuất của con người (rừng, đất, nước, khoáng sản, năng lượng).\n   - Nơi chứa đựng và đồng hóa các chất thải do con người tạo ra trong sinh hoạt và sản xuất (thông qua phân hủy sinh học, pha loãng, hấp phụ – có giới hạn bởi sức chịu tải).\n   - Giảm nhẹ các tác động có hại của thiên nhiên tới con người và sinh vật (tầng ozone chắn tia UV, rừng chắn bão lũ, khí quyển điều hòa nhiệt độ).\n   - Lưu trữ và cung cấp thông tin cho con người (lịch sử địa chất, tiến hóa sinh vật, chỉ thị báo động sớm thiên tai, giá trị thẩm mỹ – văn hóa).",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0187",
@@ -3167,7 +3167,7 @@
     "explanation": "Gợi ý trình bày chuẩn EN1003:\n1. Phương trình IPAT (I = P × A × T): Tác động môi trường (I) phụ thuộc vào Quy mô dân số (P), Mức tiêu thụ bình quân đầu người (A) và Công nghệ (T).\n2. Tác động của gia tăng dân số và đô thị hóa lên môi trường:\n   - Khai thác quá mức tài nguyên (phá rừng lấy đất ở/canh tác, cạn kiệt nước ngầm, khoáng sản).\n   - Gia tăng lượng chất thải sinh hoạt, nước thải, khí thải giao thông và công nghiệp vượt quá khả năng tự làm sạch của môi trường.\n   - Đô thị hóa tự phát gây bê tông hóa bề mặt (ngập úng, đảo nhiệt đô thị), quá tải hạ tầng và hình thành khu ổ chuột.\n3. Tác động phản hồi của môi trường lên dân số: Ô nhiễm môi trường và thiên tai làm gia tăng bệnh tật, giảm tuổi thọ, gây di cư môi trường và kìm hãm phát triển kinh tế – xã hội.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0188",
@@ -3179,7 +3179,7 @@
     "explanation": "So sánh theo 3 tiêu chí chính:\n1. Hướng vận động: Dòng năng lượng đi một chiều từ bức xạ Mặt Trời qua sinh vật sản xuất và các bậc sinh vật tiêu thụ rồi tỏa ra dưới dạng nhiệt; chu trình vật chất luân chuyển tuần hoàn giữa môi trường vô sinh và quần xã sinh vật nhờ sinh vật phân hủy.\n2. Tính bảo toàn / tái sử dụng: Năng lượng không được tái sử dụng (phải liên tục bổ sung từ Mặt Trời), hiệu suất chuyển hóa giữa các bậc chỉ đạt ~10%; vật chất (C, N, P, H2O...) được tái sử dụng liên tục trong sinh quyển.\n3. Ý nghĩa sinh thái: Dòng năng lượng cung cấp động lực cho mọi hoạt động sống, còn chu trình sinh địa hóa duy trì cân bằng vật chất và dinh dưỡng cho hệ sinh thái.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0189",
@@ -3191,7 +3191,7 @@
     "explanation": "Nội dung trọng tâm:\n1. Nguyên nhân: Nguồn nước tiếp nhận lượng lớn hợp chất Nitơ (NH4+, NO3-) và Phốt pho (PO4^3-) từ nước thải sinh hoạt, nước thải chăn nuôi, rửa trôi phân bón nông nghiệp.\n2. Cơ chế diễn biến:\n   - Giai đoạn 1: Dinh dưỡng dư thừa kích thích thực vật phù du và tảo sinh sôi bùng nổ ('tảo nở hoa'), làm đục nước và che khuất ánh sáng tầng đáy.\n   - Giai đoạn 2: Khi tảo chết hàng loạt lắng xuống đáy, vi sinh vật hiếu khí phân hủy xác tảo tiêu thụ cạn kiệt oxy hòa tan (DO giảm về gần 0), chuyển sang phân hủy yếm khí sinh khí độc H2S, NH3, CH4.\n3. Tác hại: Cá và thủy sinh vật chết ngạt hàng loạt, mất đa dạng sinh học thủy vực, phát sinh độc tố tảo (như Microcystin) gây hại sức khỏe và làm mất giá trị cấp nước, du lịch.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0190",
@@ -3203,7 +3203,7 @@
     "explanation": "Đáp án chuẩn:\n1. Phân biệt:\n   - Hiệu ứng nhà kính tự nhiên: Cơ chế khí quyển cho bức xạ sóng ngắn Mặt Trời đi qua nhưng giữ lại một phần bức xạ hồng ngoại từ mặt đất, giúp nhiệt độ trung bình Trái Đất đạt +15°C (nếu không có sẽ là -18°C).\n   - Hiệu ứng nhà kính gia tăng: Do đốt nhiên liệu hóa thạch, phá rừng, sản xuất công – nông nghiệp làm nồng độ khí nhà kính tăng vọt, giữ lại quá nhiều nhiệt gây nóng lên toàn cầu và biến đổi khí hậu.\n2. Các khí nhà kính chủ yếu: CO2 (đốt nhiên liệu hóa thạch, phá rừng), CH4 (trồng lúa nước, chăn nuôi, bãi chôn lấp), N2O (phân bón đạm, công nghiệp), và nhóm khí flo hóa (CFC, HFC, PFC, SF6).\n3. Giải pháp giảm thiểu: Chuyển đổi sang năng lượng tái tạo (mặt trời, gió), tiết kiệm năng lượng, bảo vệ và trồng rừng tăng bể hấp thụ carbon, phát triển giao thông xanh và nông nghiệp phát thải thấp.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0191",
@@ -3215,7 +3215,7 @@
     "explanation": "Lưu ý: Đề gốc trong file .docx khuyết hình minh họa chu trình mưa axit.\n1. Khái niệm: Nước mưa có độ pH < 5,6.\n2. Nguyên nhân & Cơ chế: Khí SO2 (từ nhiệt điện than, luyện kim) và NOx (từ giao thông, công nghiệp) bị oxy hóa trong khí quyển và hòa tan vào hạt mây tạo thành axit mạnh:\n   - SO2 + OH• / O2 + H2O → H2SO4\n   - NO2 + OH• → HNO3\n3. Tác hại: Rửa trôi dinh dưỡng và giải phóng ion độc Al3+ trong đất làm chết rừng; làm giảm pH ao hồ gây chết cá và thủy sinh; ăn mòn công trình xây dựng, di tích đá vôi, kết cấu kim loại; gây bệnh hô hấp cho con người.",
     "image": null,
     "verified": true,
-    "type": "open",
+    "type": "essay",
     "note": "Bổ sung khôi phục nội dung câu hỏi chuẩn EN1003 do file .docx gốc bị khuyết đoạn hình ảnh."
   },
   {
@@ -3228,7 +3228,7 @@
     "explanation": "Nội dung trình bày:\n1. Định nghĩa (WCED, 1987): 'Phát triển bền vững là sự phát triển có thể đáp ứng được những nhu cầu hiện tại mà không ảnh hưởng, tổn hại đến những khả năng đáp ứng nhu cầu của các thế hệ tương lai.'\n2. Ba trụ cột tương tác:\n   - Kinh tế bền vững: Tăng trưởng kinh tế ổn định, hiệu quả, chuyển đổi sang kinh tế xanh và kinh tế tuần hoàn.\n   - Xã hội bền vững: Công bằng xã hội, xóa đói giảm nghèo, nâng cao chất lượng giáo dục, y tế và bình đẳng giới.\n   - Môi trường bền vững: Khai thác tài nguyên trong giới hạn phục hồi, bảo tồn đa dạng sinh học và kiểm soát ô nhiễm trong sức chịu tải của môi trường.\n3. Mối quan hệ: Ba trụ cột phụ thuộc lẫn nhau như kiềng ba chân; nếu chỉ chạy theo kinh tế mà hy sinh môi trường hoặc bất công xã hội thì sự phát triển sẽ sớm sụp đổ.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0193",
@@ -3240,7 +3240,7 @@
     "explanation": "Nội dung trình bày:\n1. Bốn nhóm công cụ quản lý môi trường:\n   - Công cụ luật pháp – chính sách (Mệnh lệnh – kiểm soát): Luật BVMT, QCVN, giấy phép môi trường, thanh tra và xử phạt.\n   - Công cụ kinh tế: Thuế BVMT, phí BVMT, ký quỹ phục hồi môi trường, giấy phép xả thải chuyển nhượng (côta), đặt cọc – hoàn trả, trợ cấp xanh.\n   - Công cụ kỹ thuật: Quan trắc môi trường, ĐTM, kiểm toán môi trường, công nghệ xử lý chất thải, sản xuất sạch hơn.\n   - Công cụ giáo dục – truyền thông: Giáo dục môi trường học đường, truyền thông cộng đồng, nhãn sinh thái.\n2. Ưu và nhược điểm của công cụ kinh tế:\n   - Ưu điểm: Tạo động lực tài chính linh hoạt thúc đẩy doanh nghiệp đổi mới công nghệ giảm thải; tạo nguồn thu ngân sách tái đầu tư cho môi trường; chi phí tuân thủ xã hội thấp hơn mệnh lệnh cứng nhắc.\n   - Nhược điểm: Khó xác định mức thuế/phí tối ưu; nếu mức phí quá thấp sẽ dẫn đến tâm lý 'nộp tiền để được xả thải'; cần hệ thống đo đạc và giám sát phát thải minh bạch.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0194",
@@ -3252,7 +3252,7 @@
     "explanation": "Lưu ý: Đề gốc trong file .docx khuyết hình tháp 3R.\n1. Ý nghĩa của 3R theo thứ tự ưu tiên:\n   - Reduce (Tiết giảm): Hạn chế tối đa việc phát sinh chất thải ngay từ khâu sản xuất và tiêu dùng (từ chối túi ni lông, đồ nhựa dùng một lần).\n   - Reuse (Tái sử dụng): Dùng lại sản phẩm nhiều lần với cùng chức năng hoặc chức năng mới mà không cần qua chế biến công nghiệp (chai thủy tinh, túi vải).\n   - Recycle (Tái chế): Thu gom và chế biến vật liệu phế thải (giấy, nhựa, kim loại, thủy tinh) thành nguyên liệu/sản phẩm mới.\n2. Liên hệ Luật BVMT 2020: Phân loại rác tại nguồn thành 3 nhóm giúp tách riêng rác thực phẩm để làm phân compost/biogas, thu hồi tối đa phế liệu tái chế và giảm tỷ lệ chôn lấp xuống dưới 30%.",
     "image": null,
     "verified": true,
-    "type": "open",
+    "type": "essay",
     "note": "Bổ sung khôi phục nội dung câu hỏi chuẩn EN1003 do file .docx gốc bị khuyết đoạn hình ảnh."
   },
   {
@@ -3265,7 +3265,7 @@
     "explanation": "Gợi ý triển khai 2 khía cạnh trọng tâm:\n1. Trong học tập và chuyên môn kỹ thuật:\n   - Tích hợp tiêu chí bền vững và đánh giá vòng đời (LCA) ngay từ khâu thiết kế cơ khí, vật liệu, năng lượng và quy trình sản xuất (giảm tiêu hao nguyên liệu, tối ưu hiệu suất năng lượng, dễ tháo rời tái chế).\n   - Tuân thủ các quy chuẩn kỹ thuật môi trường (QCVN) và tiêu chuẩn quản lý môi trường (ISO 14001) khi triển khai dự án công nghiệp.\n2. Trong đời sống sinh viên hằng ngày:\n   - Thực hành phân loại rác tại nguồn theo 3 nhóm, áp dụng nguyên tắc 3R, hạn chế rác thải nhựa dùng một lần.\n   - Tiết kiệm điện, nước tại ký túc xá/nhà ở và ưu tiên phương tiện giao thông công cộng (xe buýt, metro) để giảm phát thải khí nhà kính và bụi mịn đô thị.",
     "image": null,
     "verified": true,
-    "type": "open"
+    "type": "essay"
   },
   {
     "id": "Q0196",
