@@ -25,7 +25,8 @@ export function buildExam(
   return pool.map((question) => {
     const keys = optionKeys(question);
     const order = shuffleOptions ? shuffle(keys) : keys;
-    const correctIndex = question.type === "mcq" && question.correct_answer && question.verified ? order.indexOf(question.correct_answer) : -1;
+    const answer = question.correct_answer as OptionKey | null;
+    const correctIndex = question.type === "mcq" && answer && question.verified && order.includes(answer) ? order.indexOf(answer) : -1;
     return { question, order, correctIndex };
   });
 }
@@ -52,7 +53,7 @@ export function gradeExam(items: ExamItem[], answers: Record<number, number | nu
       ungraded += 1;
       return;
     }
-    if (!item.question.correct_answer || !item.question.verified) {
+    if (!item.question.correct_answer || !item.question.verified || item.correctIndex < 0) {
       ungraded += 1;
       return;
     }
