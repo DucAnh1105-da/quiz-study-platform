@@ -69,15 +69,16 @@ export default function App() {
 
   const finishPractice = () => {
     if (!practice) return;
+    const byId = new Map(QUESTIONS.map((q) => [q.id, q]));
     const gradedIds = new Set(QUESTIONS.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).map((q) => q.id));
-    const answered = practice.ids.filter((id) => practice.answers[id] !== null && practice.answers[id] !== undefined);
-    const results = answered.filter((id) => gradedIds.has(id)).map((id) => {
-      const q = QUESTIONS.find((x) => x.id === id);
+    const mcqIds = practice.ids.filter((id) => byId.get(id)?.type === "mcq");
+    const answeredMcq = mcqIds.filter((id) => practice.answers[id] !== null && practice.answers[id] !== undefined);
+    const results = answeredMcq.filter((id) => gradedIds.has(id)).map((id) => {
+      const q = byId.get(id);
       return { id, correct: !!q?.correct_answer && practice.answers[id] === q.correct_answer };
     });
-    const graded = results.filter((r) => gradedIds.has(r.id));
-    const correct = graded.filter((r) => r.correct).length;
-    const wrong = graded.filter((r) => !r.correct).length;
+    const correct = results.filter((r) => r.correct).length;
+    const wrong = results.length - correct;
     const ungraded = practice.ids.filter((id) => !gradedIds.has(id)).length;
     const attempt: Attempt = {
       id: `${Date.now()}-practice`,
@@ -86,7 +87,7 @@ export default function App() {
       total: practice.ids.length,
       correct,
       wrong,
-      unanswered: practice.ids.length - answered.length,
+      unanswered: mcqIds.length - answeredMcq.length,
       ungraded,
       score: graded.length ? Math.round((correct / graded.length) * 1000) / 100 : null,
       date: new Date().toISOString(),
