@@ -178,7 +178,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
           <div className="stat-box"><div className="v">{result.correct}</div><div className="k">Đúng</div></div>
           <div className="stat-box"><div className="v">{result.wrong}</div><div className="k">Sai</div></div>
           <div className="stat-box"><div className="v">{result.unanswered}</div><div className="k">Chưa trả lời</div></div>
-          <div className="stat-box"><div className="v">{result.ungraded}</div><div className="k">Chưa có đáp án</div></div>
+          <div className="stat-box"><div className="v">{result.ungraded}</div><div className="k">Chưa xác minh / không chấm</div></div>
         </div>
 
         <div className="card">
