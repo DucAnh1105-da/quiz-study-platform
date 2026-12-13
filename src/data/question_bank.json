@@ -3281,7 +3281,7 @@
     "correct_answer": "B",
     "explanation": "Theo giáo trình EN1003 (Chương 2 - Các quyển của Trái Đất), cấu trúc bên trong Trái Đất gồm 3 lớp đồng tâm chính: Vỏ Trái Đất, Lớp Manti (quyển Manti) và Nhân Trái Đất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3298,7 +3298,7 @@
     "correct_answer": "D",
     "explanation": "Thạch quyển bao gồm toàn bộ phần vỏ Trái Đất và phần trên cùng của lớp Manti (tầng đá cứng), trong đó lớp đất (thổ nhưỡng) nằm ở bề mặt ngoài cùng của vỏ Trái Đất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3315,7 +3315,7 @@
     "correct_answer": "A",
     "explanation": "Đất nhiễm mặn là loại đất tích tụ hàm lượng cao các muối hòa tan trung tính như NaCl, Na2SO4, CaCl2, MgCl2... (thường từ 1 – 1,5% trở lên).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3333,7 +3333,7 @@
     "correct_answer": "E",
     "explanation": "Đất là một hệ đa pha phức tạp bao gồm 4 thành phần cơ bản: phần khoáng vô cơ (~45%), chất hữu cơ (~5%), nước (~25%) và không khí (~25%) cùng hệ sinh vật đất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3350,7 +3350,7 @@
     "correct_answer": "D",
     "explanation": "Tất cả các hoạt động lạm dụng hóa chất nông nghiệp, chôn lấp chất thải công nghiệp và phá rừng (gây xói mòn, rửa trôi, mất cân bằng sinh thái đất) đều dẫn đến suy thoái và ô nhiễm môi trường đất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3367,7 +3367,7 @@
     "correct_answer": "C",
     "explanation": "Khí CO có ái lực với Hemoglobin trong hồng cầu cao gấp ~200–250 lần so với O2, tạo thành Carboxyhemoglobin làm máu mất khả năng vận chuyển oxy, dẫn đến đau đầu, khó thở, mất ý thức và có thể tử vong.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3384,7 +3384,7 @@
     "correct_answer": "D",
     "explanation": "Thoái hóa đất bao gồm các quá trình suy giảm chất lượng lý, hóa, sinh học của đất như nhiễm mặn, nhiễm phèn, xói mòn, bạc màu, hoang mạc hóa và ô nhiễm đất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3401,7 +3401,7 @@
     "correct_answer": "D",
     "explanation": "Chu trình Sinh – Địa – Hóa đảm bảo sự luân chuyển và tái sử dụng liên tục các nguyên tố hóa học giữa sinh vật và môi trường vô sinh, giúp duy trì cân bằng vật chất trong sinh quyển.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3418,7 +3418,7 @@
     "correct_answer": "D",
     "explanation": "Quy chuẩn kỹ thuật quốc gia về chất lượng đất (QCVN 03:2023/BTNMT và các quy chuẩn liên quan) quy định giới hạn đối với các kim loại nặng (As, Cd, Cu, Pb, Zn...), dư lượng hóa chất bảo vệ thực vật và chất độc hữu cơ khó phân hủy (như Dioxin).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3435,7 +3435,7 @@
     "correct_answer": "D",
     "explanation": "Cải tạo đất nhiễm mặn cần phối hợp đồng bộ cả 3 nhóm biện pháp: thủy lợi (thau chua rửa mặn bằng nước ngọt/nước mưa, hệ thống đê ngăn mặn), canh tác và sinh học (chọn tạo giống cây chịu mặn).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3452,7 +3452,7 @@
     "correct_answer": "D",
     "explanation": "Đất phèn có độ pH rất thấp làm giải phóng các ion độc hại như Al3+, Fe2+, H2S gây ngộ độc rễ cây, cố định lân khiến cây khó hấp thụ dinh dưỡng và tạo điều kiện cho nấm bệnh phát triển.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3469,7 +3469,7 @@
     "correct_answer": "D",
     "explanation": "Biến đổi khí hậu làm thay đổi chế độ nhiệt, ẩm và thời tiết cực đoan, gây suy giảm năng suất sinh học, làm mất sinh cảnh dẫn đến giảm đa dạng hệ sinh thái, đa dạng loài và đa dạng nguồn gen.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3486,7 +3486,7 @@
     "correct_answer": "C",
     "explanation": "Lạm dụng phân bón hóa học vừa làm thay đổi độ pH/độ mặn khiến hệ vi sinh vật đất suy giảm đa dạng (A), vừa bị rửa trôi xuống thủy vực gây phú dưỡng hóa làm tảo và sinh vật phù du bùng phát mạnh mẽ (B).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3503,7 +3503,7 @@
     "correct_answer": "C",
     "explanation": "Theo số liệu thống kê trong giáo trình EN1003, độ che phủ rừng chung của Việt Nam tăng dần từ năm 2000 đến nay (từ ~33% lên >42%) chủ yếu nhờ trồng rừng mới, nhưng diễn biến không đồng đều tùy theo từng khu vực (rừng tự nhiên ở Tây Nguyên, Đông Nam Bộ vẫn bị suy giảm).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3520,7 +3520,7 @@
     "correct_answer": "B",
     "explanation": "Khoáng sản là tài nguyên không tái tạo; nguyên nhân trực tiếp và chủ yếu nhất làm cạn kiệt trữ lượng các mỏ khoáng sản là hoạt động khai thác quá mức, thiếu tiết kiệm.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3537,7 +3537,7 @@
     "correct_answer": "D",
     "explanation": "Phương án D khái quát đầy đủ và chính xác nhất nguyên nhân gốc rễ của suy thoái đất: mọi hoạt động can thiệp thiếu kiểm soát của con người vào đất (canh tác quá mức, hóa chất, phá rừng, khai khoáng, đô thị hóa...).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3554,7 +3554,7 @@
     "correct_answer": "B",
     "explanation": "Đất phèn (acid sulfate soil) hình thành do quá trình oxy hóa khoáng vật pyrit (FeS2) tạo ra axit sunfuric (H2SO4) và các muối sunfat hòa tan (SO4^2-), làm độ pH của đất giảm mạnh xuống dưới 5,5.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3571,7 +3571,7 @@
     "correct_answer": "B",
     "explanation": "Định nghĩa về Phát triển bền vững theo Báo cáo Brundtland (Ủy ban Môi trường và Phát triển Thế giới - WCED, 1987).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3588,7 +3588,7 @@
     "correct_answer": "C",
     "explanation": "Chu trình Phốt-pho (và Lưu huỳnh) là chu trình trầm tích (chu trình không hoàn hảo) vì kho dự trữ chính nằm trong vỏ Trái Đất/đá trầm tích và một lượng lớn bị lắng đọng dưới đáy biển sâu, mất khỏi vòng tuần hoàn trong thời gian dài.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3605,7 +3605,7 @@
     "correct_answer": "B",
     "explanation": "Khai thác khoáng sản lộ thiên đòi hỏi bóc toàn bộ lớp phủ thực vật và đất đá bề mặt trên diện rộng, làm phá hủy hoàn toàn hệ sinh thái tại chỗ và gây xói mòn, bụi nghiêm trọng hơn khai thác hầm lò.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq",
     "note": "Đã ghép lại các mảnh chữ cuối dòng bị nhảy lên câu hỏi trong bản OCR gốc."
   },
@@ -3623,7 +3623,7 @@
     "correct_answer": "C",
     "explanation": "Các phương án A, B, D mô tả trực tiếp các giá trị/dịch vụ hệ sinh thái (cung cấp vật chất, điều hòa/ổn định sinh thái, dịch vụ cơ bản cho sự sống). Phương án C ('Thúc đẩy sự phát triển của xã hội loài người') mang tính gián tiếp và rộng nhất nên là lựa chọn ít chính xác nhất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3640,7 +3640,7 @@
     "correct_answer": "D",
     "explanation": "Ký quỹ cải tạo, phục hồi môi trường (Ký quỹ – hoàn chi) là công cụ kinh tế bắt buộc doanh nghiệp khai khoáng nộp trước một khoản tiền đảm bảo; số tiền này sẽ được hoàn trả kèm lãi khi doanh nghiệp hoàn thành nghĩa vụ phục hồi môi trường sau khai thác.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3657,7 +3657,7 @@
     "correct_answer": "C",
     "explanation": "Rác thải gây ô nhiễm môi trường sống, đầu độc sinh vật, làm suy giảm khả năng sinh sản và số lượng cá thể của nhiều loài (B), từ đó làm giảm tính đa dạng của hệ sinh thái (A).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3674,7 +3674,7 @@
     "correct_answer": "C",
     "explanation": "Trong sinh thái học định lượng, để đo lường và so sánh mức độ đa dạng sinh học giữa các khu vực/sinh cảnh, người ta sử dụng bộ ba chỉ số đa dạng không gian: đa dạng Alpha (α - nội vùng), Beta (β - giữa các sinh cảnh) và Gamma (γ - tổng thể vùng lớn).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3691,7 +3691,7 @@
     "correct_answer": "B",
     "explanation": "Tài nguyên nước (chu trình thủy văn) là lĩnh vực chịu tác động trực tiếp, sớm nhất và nặng nề nhất từ biến đổi khí hậu (thay đổi lượng mưa, băng tan, hạn hán, lũ lụt, xâm nhập mặn), từ đó kéo theo tác động lên đất và rừng.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3709,7 +3709,7 @@
     "correct_answer": "D",
     "explanation": "Sự thiếu hụt hoặc dư thừa các nguyên tố vi lượng trong đất và nguồn nước địa phương (như thiếu Iốt gây bướu cổ, thiếu/thừa Fluor gây sâu răng/hỏng men răng, nhiễm Asen...) là tác động điển hình của môi trường địa hóa.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3726,7 +3726,7 @@
     "correct_answer": "A",
     "explanation": "Khoản tiền hộ gia đình chi trả định kỳ cho đơn vị vệ sinh môi trường để thu gom, vận chuyển rác sinh hoạt là phí/giá dịch vụ thu gom rác thải (thuộc nhóm công cụ kinh tế - lệ phí/phí dịch vụ môi trường).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3743,7 +3743,7 @@
     "correct_answer": "A",
     "explanation": "Theo Luật Bảo vệ Môi trường Việt Nam (Điều 4), bảo vệ môi trường là quyền, nghĩa vụ và trách nhiệm của mọi cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3760,7 +3760,7 @@
     "correct_answer": "A",
     "explanation": "Cơ cấu 'Dân số vàng' xuất hiện khi tỷ lệ dân số phụ thuộc thấp: nhóm trẻ em (0–14 tuổi) dưới 30% và nhóm người cao tuổi (từ 65 tuổi trở lên) dưới 15% tổng dân số (tức người trong độ tuổi lao động chiếm trên 55%).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3777,7 +3777,7 @@
     "correct_answer": "C",
     "explanation": "Trình tự triển khai chính sách môi trường từ định hướng chung đến dự án cụ thể là: Chính sách – Chiến lược – Quy hoạch – Kế hoạch – Chương trình – Dự án.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3794,7 +3794,7 @@
     "correct_answer": "A",
     "explanation": "Côta ô nhiễm (giấy phép xả thải có thể mua bán/chuyển nhượng) là công cụ kinh tế xác định tổng lượng phát thải tối đa và phân bổ quyền xả thải cho các cơ sở sản xuất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3811,7 +3811,7 @@
     "correct_answer": "D",
     "explanation": "Hệ thống Đặt cọc – Hoàn trả (Deposit–Refund System) yêu cầu người tiêu dùng trả thêm một khoản tiền đặt cọc khi mua sản phẩm có khả năng tái chế/tái sử dụng (vỏ chai, lon, pin) và hoàn trả lại tiền khi mang vỏ đến điểm thu gom.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3828,7 +3828,7 @@
     "correct_answer": "D",
     "explanation": "Luật Bảo vệ môi trường hiện hành được Quốc hội khóa XIV thông qua ngày 17/11/2020 (Luật số 72/2020/QH14) và có hiệu lực thi hành từ ngày 01/01/2022.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3845,7 +3845,7 @@
     "correct_answer": "C",
     "explanation": "Nông nghiệp (tưới tiêu cây trồng) là lĩnh vực tiêu thụ lượng nước ngọt lớn nhất trên thế giới cũng như tại Việt Nam (chiếm khoảng 70–80% tổng lượng nước sử dụng).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq",
     "note": "Đã tách phương án B ('Sản xuất công nghiệp') bị dính chung với A trong file gốc."
   },
@@ -3863,7 +3863,7 @@
     "correct_answer": "B",
     "explanation": "Khoản phí bảo vệ môi trường thu kèm trong hóa đơn tiền nước sạch hàng tháng của các hộ gia đình là Phí bảo vệ môi trường đối với nước thải sinh hoạt.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3880,7 +3880,7 @@
     "correct_answer": "D",
     "explanation": "Công cụ mệnh lệnh – kiểm soát (Command and Control - CAC) sử dụng hệ thống luật pháp, quy chuẩn, giấy phép và các biện pháp cưỡng chế, xử phạt hành chính/hình sự đối với hành vi vi phạm.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3897,7 +3897,7 @@
     "correct_answer": "A",
     "explanation": "Trợ cấp môi trường (ưu đãi thuế, tín dụng xanh, hỗ trợ tài chính trực tiếp) là công cụ kinh tế nhằm khuyến khích doanh nghiệp đầu tư công nghệ sạch và sản xuất sản phẩm thân thiện môi trường.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3914,7 +3914,7 @@
     "correct_answer": "B",
     "explanation": "Theo giáo trình EN1003, việc gia tăng các hoạt động sản xuất nông nghiệp (lạm dụng phân bón, thuốc trừ sâu) và công nghiệp (xả thải chưa qua xử lý) là nguyên nhân trực tiếp và chủ yếu nhất gây ô nhiễm, suy thoái chất lượng nguồn nước.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3931,7 +3931,7 @@
     "correct_answer": "A",
     "explanation": "Theo Luật Bảo vệ môi trường và Luật Tiêu chuẩn và Quy chuẩn kỹ thuật, Quy chuẩn kỹ thuật môi trường (QCVN) do cơ quan nhà nước có thẩm quyền ban hành và bắt buộc áp dụng (khác với Tiêu chuẩn môi trường - TCVN áp dụng tự nguyện).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3948,7 +3948,7 @@
     "correct_answer": "C",
     "explanation": "FSC (Forest Stewardship Council - Hội đồng Quản lý Rừng) là nhãn sinh thái chứng nhận nguyên liệu gỗ/giấy làm bao bì được khai thác từ nguồn rừng quản lý có trách nhiệm và bền vững.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -3965,7 +3965,7 @@
     "correct_answer": "C",
     "explanation": "Xử phạt vi phạm hành chính bằng tiền thuộc nhóm Công cụ pháp lý / Mệnh lệnh – kiểm soát (chế tài cưỡng chế khi vi phạm luật), không phải công cụ kinh tế (vốn tác động vào chi phí – lợi ích để định hướng hành vi hợp pháp).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq",
     "note": "Đã ghép lại cụm từ 'trường, cho cộng đồng' bị nhảy dòng về đúng cuối phương án D."
   },
@@ -3983,7 +3983,7 @@
     "correct_answer": "B",
     "explanation": "Tác nhân ô nhiễm sơ cấp là các chất phát thải trực tiếp từ nguồn thải (ống khói, động cơ, tự nhiên) vào khí quyển như SO2, NO, H2S, NH3, CO, HF... (còn H2SO4, SO3, HNO3 là tác nhân thứ cấp).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4000,7 +4000,7 @@
     "correct_answer": "A",
     "explanation": "Đốt nhiên liệu hóa thạch (than đá, dầu mỏ, khí tự nhiên) cho sản xuất năng lượng, công nghiệp và giao thông là nguồn phát thải khí nhà kính lớn nhất toàn cầu (chiếm hơn 65–70% tổng phát thải).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4017,7 +4017,7 @@
     "correct_answer": "C",
     "explanation": "Mưa axit hình thành chủ yếu khi khí SO2 và các oxit nitơ (NOx) hòa tan và oxy hóa trong hơi nước khí quyển tạo thành axit sunfuric (H2SO4) và axit nitric (HNO3), làm nước mưa có pH < 5,6.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4034,7 +4034,7 @@
     "correct_answer": "A",
     "explanation": "Tầng ozone trong tầng bình lưu đóng vai trò như tấm lá chắn hấp thụ phần lớn bức xạ tử ngoại (UV) độc hại từ Mặt Trời trước khi chúng chiếu tới bề mặt Trái Đất.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4051,7 +4051,7 @@
     "correct_answer": "D",
     "explanation": "Tầng bình lưu (10–50 km) có nhiệt độ tăng theo độ cao (nhờ ozone hấp thụ tia UV), không khí khô, ít hơi nước và bụi, dòng khí chuyển động ổn định theo phương ngang (thuận lợi cho hàng không).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4062,13 +4062,13 @@
     "options": {
       "A": "Màu đỏ",
       "C": "Màu cam",
-      "B": "Màu nâu",
+      "B": "Nâu sẫm (maroon)",
       "D": "Màu tím"
     },
     "correct_answer": "B",
-    "explanation": "Theo thang chỉ số AQI của US EPA (và VN_AQI), mức cao nhất (301–500: Nguy hại / Hazardous – gây độc hại nghiêm trọng cho toàn bộ dân số) được biểu thị bằng màu nâu (Maroon); màu tím là Rất xấu (201–300), màu đỏ là Xấu (151–200).",
+    "explanation": "Theo thang AQI của US EPA, mức Hazardous (301–500) được biểu thị bằng màu maroon (nâu đỏ/nâu sẫm); mức Very Unhealthy (201–300) là màu tím. Vì vậy phương án B được diễn đạt chính xác hơn là nâu sẫm (maroon).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4085,7 +4085,7 @@
     "correct_answer": "C",
     "explanation": "Sương khói quang hóa bao gồm khói, sương mù và các chất gây ô nhiễm không khí (NOx, VOCs, O3 tầng mặt đất, PAN...) phản ứng dưới tác dụng của bức xạ mặt trời.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4102,7 +4102,7 @@
     "correct_answer": "B",
     "explanation": "Xét trên mỗi phân tử (hoặc mỗi mol/đơn vị khối lượng), các khí CFC có tiềm năng nóng lên toàn cầu (GWP) cao gấp hàng nghìn đến hơn 10.000 lần CO2 (cao hơn nhiều so với CH4 và N2O).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4119,7 +4119,7 @@
     "correct_answer": "C",
     "explanation": "Vi khuẩn Escherichia coli (E. coli) là vi khuẩn chỉ thị ô nhiễm phân trong nước và thực phẩm, các chủng gây bệnh của E. coli gây tiêu chảy, rối loạn và viêm đường tiêu hóa.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4136,7 +4136,7 @@
     "correct_answer": "B",
     "explanation": "Nước ngọt chỉ chiếm ~3% tổng lượng nước trên Trái Đất, và phần nước ngọt dễ tiếp cận (sông, hồ, nước ngầm nông) cho con người khai thác sử dụng chỉ chiếm dưới 1% tổng lượng nước.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4153,7 +4153,7 @@
     "correct_answer": "D",
     "explanation": "Theo giáo trình EN1003 (Chương Dân số), các yếu tố chính tác động trực tiếp đến mức sinh bao gồm: trình độ dân trí (giáo dục), tuổi kết hôn trung bình, điều kiện sống (thu nhập, y tế), phong tục tập quán và chính sách dân số (còn đói kém, dịch bệnh tác động chủ yếu đến mức tử).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4170,7 +4170,7 @@
     "correct_answer": "D",
     "explanation": "Tài nguyên nước bao gồm toàn bộ các dạng tồn tại của nước trong thủy quyển: hơi nước trong khí quyển (nước mưa), nước mặt, nước dưới đất (nước ngầm), nước biển và đại dương.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4187,7 +4187,7 @@
     "correct_answer": "B",
     "explanation": "Đây là định nghĩa chuẩn của 'Môi trường tự nhiên' trong giáo trình EN1003 (phân biệt với môi trường nhân tạo và môi trường xã hội).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4198,11 +4198,11 @@
     "options": {
       "A": "Là nước có nhiều muối khoáng hòa tan, đặc biệt là sắt",
       "B": "Là nước có vị ngọt thanh, dễ uống",
-      "C": "Là nước không màu, không mùi, không vị, không có các chất hòa tan, không chứa các mầm bệnh gây hại cho con người trước mắt cũng như lâu dài",
+      "C": "Là nước không có màu, mùi, vị lạ; không chứa vi sinh vật gây bệnh và các chất hóa học độc hại vượt giới hạn cho phép theo quy chuẩn chất lượng nước uống.",
       "D": "Câu A và B đúng"
     },
     "correct_answer": "C",
-    "explanation": "Nước uống sạch đạt chuẩn vệ sinh phải đảm bảo tính chất cảm quan (không màu, không mùi, không vị lạ), không chứa hóa chất độc hại và không chứa vi sinh vật gây bệnh cho con người.",
+    "explanation": "Nước uống an toàn phải đáp ứng các chỉ tiêu vi sinh, hóa học và cảm quan theo quy chuẩn. Không thể định nghĩa nước sạch là nước không chứa bất kỳ chất hòa tan nào: nước tự nhiên thường có các ion và khoáng chất hòa tan, miễn là nồng độ không gây hại và đáp ứng giới hạn chất lượng.",
     "image": null,
     "verified": true,
     "type": "mcq",
@@ -4222,7 +4222,7 @@
     "correct_answer": "D",
     "explanation": "Nước biển có độ mặn cao (~35‰) nên không thể dùng trực tiếp cho ăn uống, tưới tiêu và phần lớn quy trình công nghiệp (A); đồng thời công nghệ khử mặn tiêu tốn rất nhiều năng lượng và chi phí cao, chỉ đáp ứng được một phần nhỏ nhu cầu (B).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4239,7 +4239,7 @@
     "correct_answer": "C",
     "explanation": "Nước bị coi là ô nhiễm khi thành phần và tính chất của nước bị biến đổi theo chiều hướng xấu, chứa các chất ô nhiễm có nồng độ vượt quá tiêu chuẩn/quy chuẩn kỹ thuật cho phép, gây hại cho con người và sinh vật.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4256,7 +4256,7 @@
     "correct_answer": "C",
     "explanation": "Các khí nhà kính chủ yếu trong khí quyển bao gồm cả khí tự nhiên lẫn nhân tạo: hơi nước (H2O), CO2, CH4, N2O, O3 tầng đối lưu và các khí halocarbon (CFC, HFC, PFC, SF6).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4273,7 +4273,7 @@
     "correct_answer": "A",
     "explanation": "Nước lục địa là phần nước phân bố trên các lục địa, bao gồm nước mặt (sông, suối, ao, hồ, đầm lầy, băng tuyết trên lục địa) và nước ngầm (nước dưới đất).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4290,7 +4290,7 @@
     "correct_answer": "A",
     "explanation": "Bản chất của công cụ kinh tế là tác động trực tiếp vào chi phí và lợi ích tài chính của các chủ thể kinh tế, từ đó tạo động lực tự giác điều chỉnh hành vi theo hướng có lợi cho môi trường.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4307,7 +4307,7 @@
     "correct_answer": "D",
     "explanation": "Ô nhiễm môi trường nước có thể phân loại theo nhiều tiêu chí: theo nguồn gốc phát sinh (tự nhiên/nhân tạo; sinh hoạt/công nghiệp/nông nghiệp), theo dạng nguồn thải (nguồn điểm/nguồn diện) và theo nguồn tiếp nhận (nước sông, hồ, nước ngầm, nước biển).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4324,7 +4324,7 @@
     "correct_answer": "D",
     "explanation": "Tài nguyên thiên nhiên là hữu hạn (không phải vô hạn/không giới hạn); việc coi tài nguyên là vô tận là quan điểm sai lầm dẫn đến khai thác cạn kiệt.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4341,7 +4341,7 @@
     "correct_answer": "D",
     "explanation": "Phú dưỡng hóa (Eutrophication) là hiện tượng ao hồ dư thừa chất dinh dưỡng (N, P) làm rong tảo sinh sôi bùng nổ ('nở hoa'), sau đó chết đi phân hủy làm cạn kiệt oxy hòa tan và suy thoái nguồn nước.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq",
     "note": "Đã tách phương án B ('Ô nhiễm nước') bị dính chung với A trong file gốc."
   },
@@ -4359,7 +4359,7 @@
     "correct_answer": "C",
     "explanation": "Thomas Malthus cho rằng dân số tăng theo cấp số nhân còn lương thực tăng theo cấp số cộng, nên nếu không kiểm soát sinh đẻ thì các 'biện pháp kiềm chế tích cực/mạnh' như nạn đói, dịch bệnh, thiên tai, chiến tranh sẽ xảy ra để kéo giảm dân số.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4376,7 +4376,7 @@
     "correct_answer": "B",
     "explanation": "Đề bài nhấn mạnh 'ở các khu vực không giáp biển' (nên loại trừ xâm nhập mặn từ biển ở phương án A); khai thác nước ngầm quá mức ở vùng nội địa gây hạ thấp mực nước ngầm, sụt giảm áp lực địa tầng dẫn đến lún, sụt bề mặt đất (và cạn kiệt nguồn nước).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4393,7 +4393,7 @@
     "correct_answer": "D",
     "explanation": "Thời kỳ Công nghiệp (từ Cách mạng công nghiệp lần thứ nhất cuối thế kỷ XVIII) tuy chỉ chiếm khoảng 200–300 năm – rất ngắn ngủi so với lịch sử tự nhiên – nhưng nhờ động cơ và máy móc đã khai thác tài nguyên và làm biến đổi sâu sắc tự nhiên.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4410,7 +4410,7 @@
     "correct_answer": "A",
     "explanation": "Trong phim tài liệu 'HOME' (2009), New York được giới thiệu là siêu đô thị (megalopolis) đầu tiên trên thế giới vào đầu thế kỷ XX (biểu tượng của kỷ nguyên năng lượng dầu mỏ giá rẻ).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4427,7 +4427,7 @@
     "correct_answer": "A",
     "explanation": "Trong phim 'HOME', thành phố Los Angeles (Mỹ) được nhắc tới với hình ảnh những xa lộ khổng lồ và thực tế số lượng xe ô tô gần như bằng với số dân.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
@@ -4444,7 +4444,7 @@
     "correct_answer": "D",
     "explanation": "Chu trình sinh – địa – hóa vừa mô tả con đường luân chuyển vật chất từ môi trường vô sinh qua sinh vật rồi trả lại môi trường (A), tuân theo định luật bảo toàn vật chất (B - lưu ý năng lượng đi một chiều không tuần hoàn, còn vật chất được bảo toàn), và là cơ chế duy trì cân bằng sinh quyển (C).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq",
     "note": "Đã ghép lại cụm từ bị nhảy dòng về đúng cuối phương án A."
   },
@@ -4462,7 +4462,7 @@
     "correct_answer": "B",
     "explanation": "Thu phí bảo vệ môi trường đối với nước thải dựa trên nguyên tắc 'Người gây ô nhiễm phải trả tiền' (Polluter Pays Principle - PPP).",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq"
   },
   {
