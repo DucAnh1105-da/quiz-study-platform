@@ -101,7 +101,7 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
             question={q}
             selected={selected}
             onSelect={(key) => onAnswer(q.id, key)}
-            showFeedback={!!selected}
+            showFeedback={!!selected && !!q.verified}
           />
         )}
       </div>
