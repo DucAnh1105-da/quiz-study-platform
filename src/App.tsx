@@ -69,16 +69,16 @@ export default function App() {
 
   const finishPractice = () => {
     if (!practice) return;
-    const gradedIds = new Set(QUESTIONS.filter((q) => q.correct_answer).map((q) => q.id));
+    const gradedIds = new Set(QUESTIONS.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).map((q) => q.id));
     const answered = practice.ids.filter((id) => practice.answers[id] !== null && practice.answers[id] !== undefined);
-    const results = answered.map((id) => {
+    const results = answered.filter((id) => gradedIds.has(id)).map((id) => {
       const q = QUESTIONS.find((x) => x.id === id);
       return { id, correct: !!q?.correct_answer && practice.answers[id] === q.correct_answer };
     });
     const graded = results.filter((r) => gradedIds.has(r.id));
     const correct = graded.filter((r) => r.correct).length;
     const wrong = graded.filter((r) => !r.correct).length;
-    const ungraded = results.length - graded.length;
+    const ungraded = answered.length - graded.length;
     const attempt: Attempt = {
       id: `${Date.now()}-practice`,
       mode: "practice",
