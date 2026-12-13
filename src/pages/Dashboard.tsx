@@ -12,10 +12,11 @@ interface Props {
 
 export function Dashboard({ questions, records, attempts, onNavigate, onQuickPractice }: Props) {
   const total = questions.length;
+  const gradableTotal = questions.filter((q) => q.type === "mcq").length;
   const answered = Object.keys(records).length;
   const correct = Object.values(records).filter((r) => r.correct).length;
   const accuracy = answered ? Math.round((correct / answered) * 1000) / 100 : 0;
-  const progress = total ? (answered / total) * 100 : 0;
+  const progress = gradableTotal ? (answered / gradableTotal) * 100 : 0;
   const topics = topicStats(questions);
   const graded = questions.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).length;
   const provisional = questions.filter((q) => q.type === "mcq" && q.correct_answer && !q.verified).length;
@@ -31,7 +32,7 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
         <div className="card stat">
           <span className="stat-label">Đã trả lời</span>
           <span className="stat-value">{answered}</span>
-          <span className="chip"><Target size={14} /> {Math.round(progress)}% ngân hàng</span>
+          <span className="chip"><Target size={14} /> {Math.round(progress)}% câu trắc nghiệm</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Tỷ lệ đúng</span>
@@ -48,7 +49,7 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
       <div className="card">
         <div className="between">
           <h2>Tiến độ ôn tập</h2>
-          <span className="chip accent">{answered}/{total} câu</span>
+          <span className="chip accent">{answered}/{gradableTotal} câu trắc nghiệm</span>
         </div>
         <div className="progress" style={{ marginTop: 12 }}>
           <span style={{ width: `${progress}%` }} />
