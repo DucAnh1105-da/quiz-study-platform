@@ -1,43 +1,41 @@
 # Báo cáo kiểm thử
 
-## 1. Kiểm thử đơn vị (Vitest)
+## 1. Kiểm thử tự động
 
-`npm test` — 4/4 test pass:
+Quy trình CI chạy `npm test` trước khi build và xuất bản website.
 
-- Giữ đúng liên kết phương án–đáp án sau khi trộn (40 lần lặp).
-- Giới hạn số câu hỏi trong bài kiểm tra (count = 0 là lấy toàn bộ).
-- Chấm đúng/sai/chưa trả lời/chưa có đáp án; tính điểm trên thang 10.
-- Xử lý câu tự luận như “chưa chấm được”.
+Các nhóm kiểm thử:
+- Giữ đúng liên kết phương án – đáp án khi trộn phương án.
+- Tôn trọng tùy chọn bật/tắt trộn thứ tự câu hỏi.
+- Giới hạn số câu trong đề.
+- Chấm đúng, sai, bỏ trống và câu không đủ điều kiện chấm.
+- Không đưa câu tự luận vào phép chấm trắc nghiệm.
+- Kiểm tra tính toàn vẹn ngân hàng: 365 ID duy nhất, 354 trắc nghiệm, 11 tự luận, đáp án MCQ tồn tại trong danh sách phương án.
+- Kiểm tra 70 câu từ `CK EN1003 4.pdf` đều có đáp án và trạng thái được chấp nhận theo xác nhận của người dùng.
 
-## 2. Build
+## 2. Build và triển khai
 
-`npm run build` (TypeScript + Vite) — thành công, output `docs/`.
+- `npm run build` chạy TypeScript (`tsc -b`) và Vite.
+- GitHub Actions chạy unit tests rồi build thư mục `docs/`.
+- GitHub Pages sử dụng `docs/` trên nhánh `main`.
 
-## 3. Kiểm thử giao diện (E2E trình duyệt)
+## 3. Rà soát dữ liệu hiện tại
 
-Áp dụng tại `http://127.0.0.1:5173` (dev server):
+| Hạng mục | Kết quả |
+| --- | ---: |
+| Tổng câu hỏi | 365 |
+| Trắc nghiệm | 354 |
+| Tự luận | 11 |
+| MCQ thiếu đáp án | 0 |
+| MCQ có đáp án không thuộc phương án | 0 |
+| ID trùng | 0 |
+| Câu hỏi rỗng | 0 |
+| Câu được đánh dấu đã xác minh/chấp nhận | 365 |
 
-| Kịch bản | Kết quả |
-| --- | --- |
-| Mở trang tổng quan | Hiển thị 365 câu, 354 trắc nghiệm, 11 tự luận, 100 đáp án đã kiểm chứng |
-| Mở Ngân hàng câu hỏi | 365 thẻ câu hỏi, danh sách chủ đề, bộ lọc hoạt động |
-| Ôn tập câu có đáp án | Chọn đáp án đúng: “Chính xác — Đáp án đúng là C”; chọn sai: “Chưa đúng — Đáp án đúng là …” |
-| Kiểm tra: 10 câu của bộ LMS, trả lời hết, nộp bài | Kết quả 2/10 (2 đúng, 8 sai, 0 chưa trả lời), điểm 2/10, xem lại có đáp án đúng; danh sách không còn lỗi header/page |
-| Console/runtime | Không có lỗi (`window.onerror` rỗng) |
-| Site triển khai (GitHub Pages) | `https://ducanh1105-da.github.io/quiz-study-platform/` trả 200, hiển thị 365 câu |
+Lưu ý: kiểm tra tự động xác nhận tính nhất quán nội bộ của JSON; việc đối chiếu từng chữ cái trong 70 câu mã đề 2211 với bản PDF gốc cần có lại bản PDF nguồn trong phiên làm việc. Không xem kiểm tra cấu trúc JSON là bằng chứng thay thế cho đối chiếu trực tiếp tài liệu.
 
-Lưu ý: 100 câu có đáp án được chấm tự động; 70 câu đề 2211 và 11 câu tự luận hiển thị “chưa chấm được” vì thiếu đáp án hợp lệ, không tự suy luận.
+## 4. Các kiểm tra giao diện cần thực hiện thực tế
 
-## 4. Kiểm thử thủ công còn thiếu
-
-- Responsive thực tế trên điện thoại/tablet (chưa thu thập mật độ điểm từng kích thước).
-- Luồng “làm lại các câu sai” khi có ít nhất một câu có đáp án (chưa thử vì hiện 0 câu chấm được).
-- Đồng bộ đồng thời nhiều tab (chưa triển khai).
-
-## 5. Vấn đề dữ liệu đã ghi nhận
-
-- `CK EN1003 4.pdf` và `8.pdf`: cùng mã đề 2211 nhưng khóa đáp án xung đột và không khớp nội dung → không dùng để chấm.
-- `CK EN1003 1.pdf`, `7.pdf`: báo cáo xem lại làm bài, khung trích xuất không ổn định → chưa đưa vào ngân hàng.
-- `CK EN1003 2.pdf`, `CK EN1004 3.pdf`: scan toàn trang, không có text → cần OCR.
-- `CK EN1003 9.pdf`: text lỗi dấu, không có đáp án.
-- `CK EN1003 5.pdf`, `6.pdf`: bộ ôn tập không có đáp án, chưa tích hợp để tránh trùng lặp.
+- Kiểm tra responsive trên điện thoại và tablet.
+- Kiểm tra luồng làm lại câu sai trên trình duyệt thật.
+- Kiểm tra lưu dữ liệu `localStorage` qua nhiều phiên và nhiều tab.
