@@ -37,7 +37,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
         ? questions
         : questions.filter((q) => q.topic === topic);
     const n = retryIds?.length ?? (count > 0 && count < pool.length ? count : pool.length);
-    const built = buildExam(pool, n, shuffleOptions);
+    const built = buildExam(pool, n, shuffleOptions, retryIds?.length ? true : shuffleQuestions);
     setItems(built);
     setAnswers({});
     setIndex(0);
@@ -48,7 +48,8 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
   };
 
   const submit = () => {
-    if (mode === "result") return;
+    if (mode !== "exam" || submitted) return;
+    setSubmitted(true);
     const graded = gradeExam(items, answers);
     setResult(graded);
     setMode("result");
@@ -66,7 +67,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
       wrongIds: graded.wrongIds,
     };
     const results = items.flatMap((item, i) => {
-      if (item.question.type === "essay" || !item.question.correct_answer || !item.question.verified) return [];
+      if (item.question.type !== "mcq" || !item.question.correct_answer || !item.question.verified) return [];
       const selected = answers[i];
       if (selected === null || selected === undefined) return [];
       return [{ id: item.question.id, correct: selected === item.correctIndex }];
@@ -74,15 +75,19 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
     onFinish(attempt, results);
   };
 
-  useEffect(() => {
-    if (mode !== "exam" || !endsAt || submitted) return;
-    const id = window.setInterval(() => {
-      if (Date.now() >= endsAt) submit();
-    }, 1000);
-    return () => window.clearInterval(id);
-  }, [mode, endsAt, submitted]);
+  const [now, setNow] = useState(Date.now());
 
-  const remaining = endsAt ? Math.max(0, Math.ceil((endsAt - Date.now()) / 1000)) : 0;
+  useEffect(() => {
+    if (mode !== "exam") return;
+    const id = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => window.clearInterval(id);
+  }, [mode]);
+
+  useEffect(() => {
+    if (mode === "exam" && endsAt && now >= endsAt && !submitted) submit();
+  }, [mode, endsAt, now, submitted, answers, items]);
+
+  const remaining = endsAt ? Math.max(0, Math.ceil((endsAt - now) / 1000)) : 0;
   const answeredCount = useMemo(
     () => Object.values(answers).filter((v) => v !== null && v !== undefined).length,
     [answers],
@@ -97,7 +102,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
         </p>
         <div className="feedback neutral" style={{ marginTop: 12 }}>
           <strong>Lưu ý về dữ liệu</strong>
-          Hiện có {verifiedCount} câu đã xác minh được chấm tự động và {provisionalCount} câu có đáp án tham khảo nhưng chưa xác minh. Các câu chưa xác minh vẫn có thể xuất hiện trong đề, nhưng sẽ được xếp vào mục “Chưa chấm được” và không ảnh hưởng điểm số.
+          Hiện có {verifiedCount} câu trắc nghiệm đã xác minh được chấm tự động và {provisionalCount} câu có đáp án tham khảo chưa xác minh. Câu tự luận vẫn xuất hiện trong đề nhưng không tính vào điểm trắc nghiệm.
         </div>
 
         <div className="grid" style={{ marginTop: 18 }}>
@@ -131,11 +136,11 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
 
         <div className="flex" style={{ marginTop: 16, gap: 18 }}>
           <label className="small flex">
-            <input type="checkbox" defaultChecked onChange={(e) => setShuffleQuestions(e.target.checked)} />
+            <input type="checkbox" checked={shuffleQuestions} onChange={(e) => setShuffleQuestions(e.target.checked)} />
             Trộn thứ tự câu hỏi
           </label>
           <label className="small flex">
-            <input type="checkbox" defaultChecked onChange={(e) => setShuffleOptions(e.target.checked)} />
+            <input type="checkbox" checked={shuffleOptions} onChange={(e) => setShuffleOptions(e.target.checked)} />
             Trộn thứ tự phương án
           </label>
         </div>
@@ -189,7 +194,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
             const selectedKey = selected !== null && selected !== undefined ? item.order[selected] : null;
             const isWrong = result.wrongIds.includes(item.question.id);
             const isUnanswered = selected === null || selected === undefined;
-            const isUngraded = !item.question.correct_answer || !item.question.verified || item.question.type === "essay";
+            const isUngraded = item.question.type !== "mcq" || !item.question.correct_answer || !item.question.verified;
             return (
               <div className="review-item" key={item.question.id}>
                 <div className="flex between small">
@@ -205,13 +210,20 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
                   )}
                 </div>
                 <p className="q-text">{item.question.question}</p>
-                <QuestionView
-                  question={item.question}
-                  order={item.order}
-                  selected={selectedKey}
-                  showFeedback={!isUngraded}
-                  review={!isUngraded}
-                />
+                {item.question.type === "mcq" ? (
+                  <QuestionView
+                    question={item.question}
+                    order={item.order}
+                    selected={selectedKey}
+                    showFeedback={!isUngraded}
+                    review={!isUngraded}
+                  />
+                ) : (
+                  <div className="feedback neutral">
+                    <strong>Đáp án tham khảo</strong>
+                    {item.question.correct_answer ?? "Chưa có nội dung trả lời tham khảo."}
+                  </div>
+                )}
                 {item.question.correct_answer && !item.question.verified && (
                   <div className="feedback neutral">
                     <strong>Đáp án tham khảo: {item.question.correct_answer} — chưa xác minh</strong>
