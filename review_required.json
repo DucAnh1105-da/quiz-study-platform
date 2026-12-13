@@ -1,8 +1,8 @@
 [
   {
     "item": "CK EN1003 4.pdf / CK EN1003 8.pdf",
-    "issue": "Hai bản cùng mã đề 2211 có khóa đáp án xung đột; khóa hiện có không đáng tin cậy. Ngân hàng đã được điền 70 đáp án tham khảo kèm giải thích nhưng chưa có đáp án chính thức để xác nhận.",
-    "action": "Giữ đáp án ở trạng thái tham khảo (verified=false); đối chiếu từng câu với giảng viên hoặc khóa đáp án chuẩn trước khi bật xác nhận chính thức."
+    "issue": "Hai bản cùng mã đề 2211 có một số khác biệt trong cách trình bày/khóa đáp án; theo xác nhận của người dùng, đáp án được trích từ file nguồn được xem là đáp án đúng và đã bật verified=true trong ngân hàng.",
+    "action": "Giữ đáp án nguồn và lời giải hiện có; chỉ rà soát lại nếu phát hiện lỗi cụ thể ở một câu, không hạ trạng thái xác minh toàn bộ nhóm."
   },
   {
     "item": "CK EN1003 1.pdf / CK EN1003 7.pdf",
