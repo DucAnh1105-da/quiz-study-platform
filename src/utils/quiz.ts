@@ -18,12 +18,14 @@ export function buildExam(
   questions: Question[],
   count: number,
   shuffleOptions: boolean,
+  shuffleQuestions = true,
 ): ExamItem[] {
-  const pool = count > 0 && count < questions.length ? shuffle(questions).slice(0, count) : questions;
+  const source = shuffleQuestions ? shuffle(questions) : [...questions];
+  const pool = count > 0 && count < source.length ? source.slice(0, count) : source;
   return pool.map((question) => {
     const keys = optionKeys(question);
     const order = shuffleOptions ? shuffle(keys) : keys;
-    const correctIndex = question.correct_answer && question.verified ? order.indexOf(question.correct_answer) : -1;
+    const correctIndex = question.type === "mcq" && question.correct_answer && question.verified ? order.indexOf(question.correct_answer) : -1;
     return { question, order, correctIndex };
   });
 }
@@ -46,7 +48,7 @@ export function gradeExam(items: ExamItem[], answers: Record<number, number | nu
   const wrongIds: string[] = [];
 
   items.forEach((item, index) => {
-    if (item.question.type === "essay") {
+    if (item.question.type !== "mcq") {
       ungraded += 1;
       return;
     }
