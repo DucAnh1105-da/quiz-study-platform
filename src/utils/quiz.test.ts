@@ -62,6 +62,7 @@ describe("gradeExam", () => {
       ],
       4,
       false,
+      false,
     );
     const result = gradeExam(items, { 0: 0, 1: 0, 2: null, 3: 0 });
     expect(result.correct).toBe(1);
