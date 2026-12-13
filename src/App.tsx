@@ -78,7 +78,7 @@ export default function App() {
     const graded = results.filter((r) => gradedIds.has(r.id));
     const correct = graded.filter((r) => r.correct).length;
     const wrong = graded.filter((r) => !r.correct).length;
-    const ungraded = answered.length - graded.length;
+    const ungraded = practice.ids.filter((id) => !gradedIds.has(id)).length;
     const attempt: Attempt = {
       id: `${Date.now()}-practice`,
       mode: "practice",
