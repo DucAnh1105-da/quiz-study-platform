@@ -23,7 +23,7 @@ export function buildExam(
   return pool.map((question) => {
     const keys = optionKeys(question);
     const order = shuffleOptions ? shuffle(keys) : keys;
-    const correctIndex = question.correct_answer ? order.indexOf(question.correct_answer) : -1;
+    const correctIndex = question.correct_answer && question.verified ? order.indexOf(question.correct_answer) : -1;
     return { question, order, correctIndex };
   });
 }
@@ -50,7 +50,7 @@ export function gradeExam(items: ExamItem[], answers: Record<number, number | nu
       ungraded += 1;
       return;
     }
-    if (!item.question.correct_answer) {
+    if (!item.question.correct_answer || !item.question.verified) {
       ungraded += 1;
       return;
     }
@@ -83,7 +83,7 @@ export function topicStats(questions: Question[]) {
   for (const q of questions) {
     const cur = map.get(q.topic) ?? { total: 0, graded: 0 };
     cur.total += 1;
-    if (q.correct_answer) cur.graded += 1;
+    if (q.type === "mcq" && q.correct_answer && q.verified) cur.graded += 1;
     map.set(q.topic, cur);
   }
   return [...map.entries()]
