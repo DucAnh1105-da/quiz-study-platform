@@ -63,4 +63,4 @@ Khi có đáp án cho 70 câu còn lại, chỉ cần điền `correct_answer` (
 
 ### Quy tắc chấm điểm
 
-Website chỉ tự động chấm các câu trắc nghiệm có `verified: true`. Những câu có `correct_answer` nhưng chưa được xác minh vẫn hiển thị dưới dạng đáp án tham khảo, không được tính đúng/sai và không ảnh hưởng điểm số.
+Website chỉ tự động chấm câu trắc nghiệm (`type: mcq`) có `correct_answer` hợp lệ và `verified: true`. Câu tự luận (`type: essay`) hiển thị câu trả lời tham khảo, lưu nội dung người học nhập trong phiên ôn tập và không tính vào điểm trắc nghiệm.
