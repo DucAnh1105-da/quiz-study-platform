@@ -14,6 +14,8 @@ interface Props {
 
 export function Exam({ questions, onFinish, onCancel }: Props) {
   const topics = useMemo(() => ["all", ...Array.from(new Set(questions.map((q) => q.topic)))], [questions]);
+  const verifiedCount = questions.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).length;
+  const provisionalCount = questions.filter((q) => q.type === "mcq" && q.correct_answer && !q.verified).length;
   const [mode, setMode] = useState<Mode>("setup");
   const [topic, setTopic] = useState("all");
   const [count, setCount] = useState(10);
@@ -64,7 +66,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
       wrongIds: graded.wrongIds,
     };
     const results = items.flatMap((item, i) => {
-      if (item.question.type === "essay" || !item.question.correct_answer) return [];
+      if (item.question.type === "essay" || !item.question.correct_answer || !item.question.verified) return [];
       const selected = answers[i];
       if (selected === null || selected === undefined) return [];
       return [{ id: item.question.id, correct: selected === item.correctIndex }];
@@ -91,12 +93,11 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
       <div className="card" style={{ maxWidth: 720 }}>
         <h2>Tạo bài kiểm tra</h2>
         <p className="small muted">
-          Chọn chủ đề, số lượng câu hỏi và cài đặt trộn. Hệ thống chỉ chấm các câu có đáp án chính thức trong tài liệu.
+          Chọn chủ đề, số lượng câu hỏi và cài đặt trộn. Hệ thống chỉ tính điểm với đáp án đã được xác minh.
         </p>
         <div className="feedback neutral" style={{ marginTop: 12 }}>
           <strong>Lưu ý về dữ liệu</strong>
-          Hiện ngân hàng chưa có đáp án chính thức được kiểm chứng, nên bài kiểm tra sẽ hiển thị “chưa chấm được”
-          thay vì tự suy luận đáp án. Có thể bổ sung `correct_answer` trong <code>src/data/question_bank.json</code>.
+          Hiện có {verifiedCount} câu đã xác minh được chấm tự động và {provisionalCount} câu có đáp án tham khảo nhưng chưa xác minh. Các câu chưa xác minh vẫn có thể xuất hiện trong đề, nhưng sẽ được xếp vào mục “Chưa chấm được” và không ảnh hưởng điểm số.
         </div>
 
         <div className="grid" style={{ marginTop: 18 }}>
@@ -157,8 +158,8 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
           <div className="result-score">{result.score !== null ? `${result.score}/10` : "—"}</div>
           <p className="muted">
             {result.graded > 0
-              ? `${result.correct} đúng · ${result.wrong} sai · ${result.unanswered} chưa trả lời · ${result.ungraded} chưa có đáp án`
-              : "Bài này không có câu nào có đáp án chính thức để chấm."}
+              ? `${result.correct} đúng · ${result.wrong} sai · ${result.unanswered} chưa trả lời · ${result.ungraded} chưa được xác minh/không chấm`
+              : "Bài này không có câu nào có đáp án đã xác minh để chấm."}
           </p>
           <div className="flex" style={{ justifyContent: "center", marginTop: 16 }}>
             <button type="button" className="btn secondary" onClick={() => onCancel()}>Quay lại</button>
@@ -188,7 +189,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
             const selectedKey = selected !== null && selected !== undefined ? item.order[selected] : null;
             const isWrong = result.wrongIds.includes(item.question.id);
             const isUnanswered = selected === null || selected === undefined;
-            const isUngraded = !item.question.correct_answer || item.question.type === "essay";
+            const isUngraded = !item.question.correct_answer || !item.question.verified || item.question.type === "essay";
             return (
               <div className="review-item" key={item.question.id}>
                 <div className="flex between small">
@@ -209,8 +210,14 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
                   order={item.order}
                   selected={selectedKey}
                   showFeedback={!isUngraded}
-                  review
+                  review={!isUngraded}
                 />
+                {item.question.correct_answer && !item.question.verified && (
+                  <div className="feedback neutral">
+                    <strong>Đáp án tham khảo: {item.question.correct_answer} — chưa xác minh</strong>
+                    {item.question.explanation ?? "Không tính câu này vào điểm số."}
+                  </div>
+                )}
               </div>
             );
           })}
