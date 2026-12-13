@@ -89,7 +89,7 @@ export default function App() {
       wrong,
       unanswered: mcqIds.length - answeredMcq.length,
       ungraded,
-      score: graded.length ? Math.round((correct / graded.length) * 1000) / 100 : null,
+      score: results.length ? Math.round((correct / results.length) * 1000) / 100 : null,
       date: new Date().toISOString(),
       wrongIds: results.filter((r) => !r.correct && gradedIds.has(r.id)).map((r) => r.id),
     };
