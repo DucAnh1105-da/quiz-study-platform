@@ -4204,7 +4204,7 @@
     "correct_answer": "C",
     "explanation": "Nước uống an toàn phải đáp ứng các chỉ tiêu vi sinh, hóa học và cảm quan theo quy chuẩn. Không thể định nghĩa nước sạch là nước không chứa bất kỳ chất hòa tan nào: nước tự nhiên thường có các ion và khoáng chất hòa tan, miễn là nồng độ không gây hại và đáp ứng giới hạn chất lượng.",
     "image": null,
-    "verified": true,
+    "verified": false,
     "type": "mcq",
     "note": "Đã ghép lại cụm từ bị nhảy dòng về đúng cuối phương án C."
   },
