@@ -54,8 +54,8 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
                   <Flag size={14} /> Đánh dấu xem lại
                 </span>
               )}
-              {!q.correct_answer && q.type === "mcq" && (
-                <span className="chip warning">Chưa có đáp án</span>
+              {q.type === "mcq" && (!q.correct_answer || !q.verified) && (
+                <span className="chip warning">{q.correct_answer ? "Đáp án tham khảo — chưa xác minh" : "Chưa có đáp án"}</span>
               )}
             </span>
           </div>
@@ -103,6 +103,12 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
             onSelect={(key) => onAnswer(q.id, key)}
             showFeedback={!!selected && !!q.verified}
           />
+        )}
+        {q.type === "mcq" && selected && q.correct_answer && !q.verified && (
+          <div className="feedback neutral">
+            <strong>Đáp án tham khảo: {q.correct_answer} — chưa xác minh</strong>
+            {q.explanation ?? "Câu này không được tính điểm vì đáp án chưa được xác minh."}
+          </div>
         )}
       </div>
 
