@@ -42,9 +42,27 @@ export default function App() {
   };
 
   const startPractice = (ids: string[]) => {
-    if (!ids.length) return;
+    if (!ids.length) {
+      setPractice(null);
+      setView("bank");
+      return;
+    }
     setPractice({ ids, index: 0, answers: {}, flagged: [] });
     setView("practice");
+  };
+
+  const navigate = (next: View) => {
+    if (next === "practice") {
+      // Opening the Practice tab must create a session, not render an empty screen.
+      startPractice(QUESTIONS.slice(0, 10).map((q) => q.id));
+      return;
+    }
+    setView(next);
+  };
+
+  const exitPractice = () => {
+    setPractice(null);
+    setView("bank");
   };
 
   const answerPractice = (id: string, value: string | null) => {
@@ -105,7 +123,7 @@ export default function App() {
   return (
     <Layout
       view={view}
-      onNavigate={setView}
+      onNavigate={navigate}
       theme={theme}
       onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
     >
@@ -135,7 +153,7 @@ export default function App() {
           onNext={() => move(1)}
           onPrev={() => move(-1)}
           onFlag={toggleFlag}
-          onExit={() => setPractice(null)}
+          onExit={exitPractice}
           onFinish={finishPractice}
         />
       )}
