@@ -17,7 +17,8 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
   const accuracy = answered ? Math.round((correct / answered) * 1000) / 100 : 0;
   const progress = total ? (answered / total) * 100 : 0;
   const topics = topicStats(questions);
-  const graded = questions.filter((q) => q.correct_answer).length;
+  const graded = questions.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).length;
+  const provisional = questions.filter((q) => q.type === "mcq" && q.correct_answer && !q.verified).length;
 
   return (
     <div className="grid">
@@ -38,9 +39,9 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
           <span className="chip"><CheckCircle2 size={14} /> {correct} câu đúng</span>
         </div>
         <div className="card stat">
-          <span className="stat-label">Có đáp án để chấm</span>
+          <span className="stat-label">Đã xác minh, có thể chấm</span>
           <span className="stat-value">{graded}</span>
-          <span className="chip"><Clock3 size={14} /> {total - graded} câu chưa có đáp án</span>
+          <span className="chip"><Clock3 size={14} /> {provisional} đáp án tham khảo chưa xác minh</span>
         </div>
       </div>
 
