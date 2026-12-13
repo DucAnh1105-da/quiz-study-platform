@@ -22,7 +22,7 @@ React 18 + TypeScript + Vite, CSS thuần (biến chủ đề), Lucide icons, Vi
 
 - Tổng: **365 câu** (354 trắc nghiệm, 11 tự luận).
 - Nguồn: `Tổng hợp các câu hỏi kiểm tra.docx` (195 câu, 10 bài kiểm tra), `CK EN1003 4.pdf` (70 câu, mã đề 2211), `CK EN1003 1.pdf` và `7.pdf` (50 câu mỗi file, là báo cáo xem lại làm bài có đáp án).
-- **Đáp án:** 100 câu từ `CK EN1003 1.pdf` và `CK EN1003 7.pdf` có đáp án trong báo cáo xem lại LMS. 70 câu từ đề 2211 (`CK EN1003 4.pdf`) hiện đã được điền đáp án tham khảo và lời giải, nhưng chưa có khóa chính thức đáng tin cậy để xác nhận; các câu này được đánh dấu `verified: false`, không nên xem là đáp án đã được giảng viên xác nhận. 5 câu trùng nội dung được đánh dấu `duplicate_of` và giữ lại.
+- **Đáp án:** 100 câu từ `CK EN1003 1.pdf` và `CK EN1003 7.pdf` có đáp án trong báo cáo xem lại LMS. 70 câu từ đề 2211 (`CK EN1003 4.pdf`) đã có đáp án và lời giải trích từ file nguồn; theo xác nhận của người dùng, các đáp án trong file gốc được chấp nhận là đúng và đã bật `verified: true`. 5 câu trùng nội dung được đánh dấu `duplicate_of` và giữ lại.
 
 ## Chạy dự án
 
@@ -56,7 +56,7 @@ Khi có đáp án cho 70 câu còn lại, chỉ cần điền `correct_answer` (
 
 ## Hạn chế
 
-- 70 câu đề 2211 có đáp án tham khảo nhưng chưa được xác nhận bằng khóa chính thức; cần đối chiếu với giảng viên/tài liệu đáp án trước khi dùng làm đề thi.
+- 70 câu đề 2211 được đánh dấu đã xác minh theo đáp án trong file nguồn và xác nhận của người dùng.
 - `CK EN1003 2.pdf`, `CK EN1004 3.pdf` (scan) và `9.pdf` (lỗi dấu) chưa được tích hợp; `5.pdf`/`6.pdf` không có đáp án. Chi tiết trong `review_required.json`.
 - 5 câu trùng nội dung được giữ lại và đánh dấu `duplicate_of`; nên lọc trùng trước khi dùng để thi.
 
