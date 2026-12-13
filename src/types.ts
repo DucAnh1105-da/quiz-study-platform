@@ -6,7 +6,7 @@ export interface Question {
   topic: string;
   question: string;
   options: Partial<Record<OptionKey, string>>;
-  correct_answer: OptionKey | null;
+  correct_answer: string | null;
   explanation: string | null;
   image: string | null;
   verified: boolean;
