@@ -36,7 +36,7 @@ describe("buildExam", () => {
   });
 
   it("keeps essay questions out of MCQ scoring", () => {
-    const essay = q({ id: "essay", type: "essay", options: {}, correct_answer: "Sample answer" as never });
+    const essay = q({ id: "essay", type: "essay", options: {}, correct_answer: "Sample answer" });
     const items = buildExam([essay], 1, false);
     expect(items[0].correctIndex).toBe(-1);
     const result = gradeExam(items, { 0: 0 });
