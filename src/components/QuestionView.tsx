@@ -94,7 +94,7 @@ export function QuestionView({
                 <MinusCircle size={16} style={{ verticalAlign: -3, marginRight: 6 }} />
                 Chưa có đáp án chính thức
               </strong>
-              Tài liệu chưa cung cấp đáp án cho câu này, nên hệ thống không tự đánh giá.
+              Câu này chưa có đáp án đã xác minh, nên hệ thống không tự đánh giá.
             </div>
           )}
         </div>
