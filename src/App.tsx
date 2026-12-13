@@ -145,6 +145,20 @@ export default function App() {
           onPractice={startPractice}
         />
       )}
+      {view === "practice" && !practice && (
+        <div className="card empty">
+          <div className="big">Sẵn sàng ôn tập?</div>
+          <p>Chọn bắt đầu để tạo phiên ôn tập 10 câu, hoặc mở ngân hàng để lọc câu hỏi theo chủ đề.</p>
+          <div className="flex" style={{ justifyContent: "center", flexWrap: "wrap" }}>
+            <button type="button" className="btn primary" onClick={() => startPractice(QUESTIONS.slice(0, 10).map((q) => q.id))}>
+              Bắt đầu ôn 10 câu
+            </button>
+            <button type="button" className="btn secondary" onClick={() => setView("bank")}>
+              Mở ngân hàng câu hỏi
+            </button>
+          </div>
+        </div>
+      )}
       {view === "practice" && practice && (
         <Practice
           session={practice}
