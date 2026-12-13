@@ -38,8 +38,7 @@ export function Bank({ questions, records, favorites, onToggleFavorite, onPracti
   }, [questions, query, topic, status, onlyFavorites, favorites, records]);
 
   const practiceIds = useMemo(() => {
-    const pool = filtered.length ? filtered : questions;
-    return pool.slice(0, Math.max(1, Math.min(count, pool.length))).map((q) => q.id);
+    return filtered.slice(0, count).map((q) => q.id);
   }, [filtered, questions, count]);
 
   return (
@@ -155,7 +154,7 @@ export function Bank({ questions, records, favorites, onToggleFavorite, onPracti
         <span className="small muted">
           Ôn nhanh {practiceIds.length} câu đầu tiên trong danh sách đã lọc (có thể thay đổi bằng ô số lượng).
         </span>
-        <button type="button" className="btn small primary" onClick={() => onPractice(practiceIds)}>
+        <button type="button" className="btn small primary" onClick={() => onPractice(practiceIds)} disabled={practiceIds.length === 0}>
           Bắt đầu ôn tập
         </button>
       </div>
