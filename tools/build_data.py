@@ -36,17 +36,19 @@ def main():
         question = re.sub(r"--- HẾT---.*$", " ", question, flags=re.S)
         question = re.sub(r"Giảng viên ra đề:.*$", " ", question, flags=re.S)
         question = re.sub(r"\s+", " ", question).strip()
+        options = q.get("options") or {}
+        answer = correct if correct is not None else q.get("correct_answer")
         item = {
             "id": f"Q{idx:04d}",
             "source": source,
             "topic": topic,
             "question": question,
-            "options": q.get("options", {}),
-            "correct_answer": correct if correct is not None else q.get("correct_answer"),
+            "options": options,
+            "correct_answer": answer,
             "explanation": q.get("explanation"),
             "image": None,
-            "verified": True,
-            "type": "mcq" if q.get("options") else "essay",
+            "verified": bool(answer),
+            "type": "mcq" if options else "essay",
         }
         if note:
             item["note"] = note
@@ -60,8 +62,7 @@ def main():
             q,
             "CK EN1003 4.pdf",
             "Đề thi cuối kỳ - Mã đề 2211",
-            "File kèm khóa đáp án nhưng đã kiểm tra và không khớp nội dung câu (ví dụ câu 1 khóa D trong khi đáp án đúng là B); "
-            "không dùng để tự động chấm, cần đáp án chính thức từ giảng viên.",
+            "Đáp án được trích từ file nguồn; theo xác nhận của người dùng, khóa đáp án trong tài liệu gốc được xem là đáp án đúng.",
         )
 
     for q in load("reviews_parsed.json"):
@@ -99,8 +100,8 @@ def main():
 
     review.append({
         "item": "CK EN1003 4.pdf / CK EN1003 8.pdf",
-        "issue": "Cùng mã đề 2211 nhưng khóa đáp án của hai file khác nhau; kiểm tra nhanh cho thấy khóa không khớp nội dung câu (câu 1 khóa D, đáp án đúng là B).",
-        "action": "Giữ 70 câu nhưng để trống correct_answer; cần người giáo viên cung cấp đáp án chính thức.",
+        "issue": "Các bản tài liệu cùng mã đề 2211 có khác biệt về khóa đáp án; theo xác nhận của người dùng, đáp án trong file nguồn được ưu tiên.",
+        "action": "Giữ nguyên 70 đáp án trích từ file nguồn và cho phép hệ thống chấm tự động; chỉ rà soát câu cụ thể nếu có bằng chứng sai sót.",
     })
     review.append({
         "item": "CK EN1003 1.pdf / CK EN1003 7.pdf",
