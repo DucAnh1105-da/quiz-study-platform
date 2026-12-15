@@ -26,7 +26,7 @@ export function buildExam(
     const keys = optionKeys(question);
     const order = shuffleOptions ? shuffle(keys) : keys;
     const answer = question.correct_answer as OptionKey | null;
-    const correctIndex = question.type === "mcq" && answer && question.verified && order.includes(answer) ? order.indexOf(answer) : -1;
+    const correctIndex = question.type === "mcq" && answer && order.includes(answer) ? order.indexOf(answer) : -1;
     return { question, order, correctIndex };
   });
 }
@@ -53,7 +53,7 @@ export function gradeExam(items: ExamItem[], answers: Record<number, number | nu
       ungraded += 1;
       return;
     }
-    if (!item.question.correct_answer || !item.question.verified || item.correctIndex < 0) {
+    if (!item.question.correct_answer || item.correctIndex < 0) {
       ungraded += 1;
       return;
     }
@@ -86,7 +86,7 @@ export function topicStats(questions: Question[]) {
   for (const q of questions) {
     const cur = map.get(q.topic) ?? { total: 0, graded: 0 };
     cur.total += 1;
-    if (q.type === "mcq" && q.correct_answer && q.verified) cur.graded += 1;
+    if (q.type === "mcq" && q.correct_answer && Object.prototype.hasOwnProperty.call(q.options, q.correct_answer)) cur.graded += 1;
     map.set(q.topic, cur);
   }
   return [...map.entries()]
