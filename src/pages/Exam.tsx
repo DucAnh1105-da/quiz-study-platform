@@ -67,7 +67,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
       wrongIds: graded.wrongIds,
     };
     const results = items.flatMap((item, i) => {
-      if (item.question.type !== "mcq" || !item.question.correct_answer || !item.question.verified || item.correctIndex < 0) return [];
+      if (item.question.type !== "mcq" || !item.question.correct_answer || item.correctIndex < 0) return [];
       const selected = answers[i];
       if (selected === null || selected === undefined) return [];
       return [{ id: item.question.id, correct: selected === item.correctIndex }];
