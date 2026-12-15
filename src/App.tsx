@@ -31,6 +31,7 @@ export default function App() {
   const [favorites, setFavorites] = useLocalStorage<string[]>("favorites", []);
   const [attempts, setAttempts] = useLocalStorage<Attempt[]>("attempts", []);
   const [records, setRecords] = useLocalStorage<Record<string, { correct: boolean; date: string }>>("records", {});
+  const [practiceHistory, setPracticeHistory] = useLocalStorage<Record<string, string>>("practiceHistory", {});
   const [practice, setPractice] = useState<PracticeSession | null>(null);
 
   useEffect(() => {
@@ -53,10 +54,40 @@ export default function App() {
 
   const navigate = (next: View) => {
     if (next === "practice") {
-      // The Practice tab is dedicated to questions the learner most recently answered incorrectly.
-      const wrongIds = QUESTIONS
-        .filter((q) => q.type === "mcq" && q.correct_answer && q.verified && records[q.id]?.correct === false)
-        .map((q) => q.id);
+      // Rank repeated mistakes, balance chapters, and avoid recently reviewed questions.
+      const candidates = QUESTIONS.filter((q) => q.type === "mcq" && q.correct_answer && Object.prototype.hasOwnProperty.call(q.options, q.correct_answer));
+      const mistakeCount = new Map<string, number>();
+      const lastWrong = new Map<string, number>();
+      for (const attempt of attempts) {
+        const time = new Date(attempt.date).getTime() || 0;
+        for (const id of attempt.wrongIds ?? []) {
+          mistakeCount.set(id, (mistakeCount.get(id) ?? 0) + 1);
+          lastWrong.set(id, Math.max(lastWrong.get(id) ?? 0, time));
+        }
+      }
+      for (const [id, record] of Object.entries(records)) {
+        if (!record.correct) {
+          mistakeCount.set(id, Math.max(1, mistakeCount.get(id) ?? 0));
+          lastWrong.set(id, Math.max(lastWrong.get(id) ?? 0, new Date(record.date).getTime() || 0));
+        }
+      }
+      const now = Date.now();
+      const cooldown = 7 * 24 * 60 * 60 * 1000;
+      const rank = (q: Question) => (mistakeCount.get(q.id) ?? 0) * 100 + (lastWrong.get(q.id) ?? 0) / 1e13;
+      const eligible = candidates.filter((q) => now - (new Date(practiceHistory[q.id] ?? 0).getTime() || 0) >= cooldown);
+      const pool = (eligible.length ? eligible : candidates).filter((q) => (mistakeCount.get(q.id) ?? 0) > 0);
+      const sorted = [...pool].sort((a, b) => rank(b) - rank(a) || (new Date(practiceHistory[a.id] ?? 0).getTime() || 0) - (new Date(practiceHistory[b.id] ?? 0).getTime() || 0));
+      const buckets = new Map<string, Question[]>();
+      for (const q of sorted) buckets.set(q.topic, [...(buckets.get(q.topic) ?? []), q]);
+      const topicBuckets = [...buckets.entries()].sort((a, b) => rank(b[1][0]) - rank(a[1][0]));
+      const wrongIds: string[] = [];
+      while (wrongIds.length < 20 && topicBuckets.some(([, bucket]) => bucket.length)) {
+        for (const [, bucket] of topicBuckets) {
+          const q = bucket.shift();
+          if (q) wrongIds.push(q.id);
+          if (wrongIds.length === 20) break;
+        }
+      }
       startPractice(wrongIds);
       return;
     }
@@ -91,7 +122,7 @@ export default function App() {
   const finishPractice = () => {
     if (!practice) return;
     const byId = new Map(QUESTIONS.map((q) => [q.id, q]));
-    const gradedIds = new Set(QUESTIONS.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).map((q) => q.id));
+    const gradedIds = new Set(QUESTIONS.filter((q) => q.type === "mcq" && q.correct_answer && Object.prototype.hasOwnProperty.call(q.options, q.correct_answer)).map((q) => q.id));
     const mcqIds = practice.ids.filter((id) => byId.get(id)?.type === "mcq");
     const answeredMcq = mcqIds.filter((id) => practice.answers[id] !== null && practice.answers[id] !== undefined);
     const results = answeredMcq.filter((id) => gradedIds.has(id)).map((id) => {
@@ -115,6 +146,7 @@ export default function App() {
       wrongIds: results.filter((r) => !r.correct && gradedIds.has(r.id)).map((r) => r.id),
     };
     commit(setAttempts, setRecords, attempt, results);
+    setPracticeHistory((prev) => ({ ...prev, ...Object.fromEntries(practice.ids.map((id) => [id, attempt.date])) }));
     setPractice(null);
     setView("dashboard");
   };
@@ -151,7 +183,7 @@ export default function App() {
       {view === "practice" && !practice && (
         <div className="card empty">
           <div className="big">Bạn chưa có câu trả lời sai cần ôn lại</div>
-          <p>Tab Ôn tập chỉ hiển thị các câu trắc nghiệm đã được xác minh mà bạn trả lời sai gần nhất. Hãy làm bài trong Ngân hàng câu hỏi hoặc bài Kiểm tra để ghi nhận kết quả.</p>
+          <p>Chưa có câu trắc nghiệm nào được ghi nhận trả lời sai. Hãy làm bài trong Ngân hàng câu hỏi hoặc bài Kiểm tra; hệ thống sẽ ưu tiên câu sai nhiều lần, phân bổ giữa các chương và hạn chế lặp câu vừa ôn trong 7 ngày.</p>
           <div className="flex" style={{ justifyContent: "center", flexWrap: "wrap" }}>
             <button type="button" className="btn secondary" onClick={() => setView("bank")}>
               Mở ngân hàng câu hỏi
