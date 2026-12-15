@@ -19,7 +19,7 @@ export function Dashboard({ questions, records, questionPerformance, attempts, o
   const correct = Object.values(questionPerformance).reduce((sum, p) => sum + p.correct, 0) + legacyIds.filter((id) => records[id]?.correct).length;
   const wrong = Object.values(questionPerformance).reduce((sum, p) => sum + p.wrong, 0) + legacyIds.filter((id) => !records[id]?.correct).length;
   const answered = new Set([...Object.keys(records), ...Object.keys(questionPerformance)]).size;
-  const accuracy = responseCount ? Math.round((correct / responseCount) * 1000) / 100 : 0;
+  const accuracy = responseCount ? Math.round((correct / responseCount) * 10000) / 100 : 0;
   const progress = gradableTotal ? (answered / gradableTotal) * 100 : 0;
   const topics = topicStats(questions);
   const graded = questions.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).length;
@@ -39,9 +39,9 @@ export function Dashboard({ questions, records, questionPerformance, attempts, o
           <span className="chip"><Target size={14} /> {Math.round(progress)}% câu trắc nghiệm</span>
         </div>
         <div className="card stat">
-          <span className="stat-label">Tỷ lệ đúng (mọi lượt)</span>
+          <span className="stat-label">Tỷ lệ trả lời đúng</span>
           <span className="stat-value">{accuracy}%</span>
-          <span className="chip"><CheckCircle2 size={14} /> {correct}/{responseCount} lượt đúng</span>
+          <span className="chip"><CheckCircle2 size={14} /> {correct}/{responseCount} câu trả lời đúng</span><span className="small muted">Tính trên tất cả lượt đã được chấm</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Đã xác minh, có thể chấm</span>
@@ -85,7 +85,7 @@ export function Dashboard({ questions, records, questionPerformance, attempts, o
                 const legacy = records[q.id];
                 return legacy ? { attempts: sum.attempts + 1, correct: sum.correct + (legacy.correct ? 1 : 0) } : sum;
               }, { attempts: 0, correct: 0 });
-              const acc = topicStats.attempts ? Math.round((topicStats.correct / topicStats.attempts) * 1000) / 100 : 0;
+              const acc = topicStats.attempts ? Math.round((topicStats.correct / topicStats.attempts) * 10000) / 100 : 0;
               const topicAnswered = topicQuestions.filter((q) => questionPerformance[q.id] || records[q.id]).length;
               return (
                 <div key={t.topic} className="stat-box" style={{ textAlign: "left" }}>
