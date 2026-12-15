@@ -44,7 +44,7 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
         <div className="grow">
           <div className="between small muted" style={{ marginBottom: 6 }}>
             <span>
-              Câu {session.index + 1}/{total} · {q.topic}
+              Ôn câu đã sai · Câu {session.index + 1}/{total} · {q.topic}
             </span>
             <span>
               {session.flagged.includes(q.id) && (
