@@ -44,7 +44,7 @@ export default function App() {
   const startPractice = (ids: string[]) => {
     if (!ids.length) {
       setPractice(null);
-      setView("bank");
+      setView("practice");
       return;
     }
     setPractice({ ids, index: 0, answers: {}, flagged: [] });
@@ -53,8 +53,11 @@ export default function App() {
 
   const navigate = (next: View) => {
     if (next === "practice") {
-      // Opening the Practice tab must create a session, not render an empty screen.
-      startPractice(QUESTIONS.slice(0, 10).map((q) => q.id));
+      // The Practice tab is dedicated to questions the learner most recently answered incorrectly.
+      const wrongIds = QUESTIONS
+        .filter((q) => q.type === "mcq" && q.correct_answer && q.verified && records[q.id]?.correct === false)
+        .map((q) => q.id);
+      startPractice(wrongIds);
       return;
     }
     setView(next);
@@ -147,12 +150,9 @@ export default function App() {
       )}
       {view === "practice" && !practice && (
         <div className="card empty">
-          <div className="big">Sẵn sàng ôn tập?</div>
-          <p>Chọn bắt đầu để tạo phiên ôn tập 10 câu, hoặc mở ngân hàng để lọc câu hỏi theo chủ đề.</p>
+          <div className="big">Bạn chưa có câu trả lời sai cần ôn lại</div>
+          <p>Tab Ôn tập chỉ hiển thị các câu trắc nghiệm đã được xác minh mà bạn trả lời sai gần nhất. Hãy làm bài trong Ngân hàng câu hỏi hoặc bài Kiểm tra để ghi nhận kết quả.</p>
           <div className="flex" style={{ justifyContent: "center", flexWrap: "wrap" }}>
-            <button type="button" className="btn primary" onClick={() => startPractice(QUESTIONS.slice(0, 10).map((q) => q.id))}>
-              Bắt đầu ôn 10 câu
-            </button>
             <button type="button" className="btn secondary" onClick={() => setView("bank")}>
               Mở ngân hàng câu hỏi
             </button>
