@@ -55,12 +55,12 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
         <div className="card stat">
           <span className="stat-label">Câu trắc nghiệm đã làm</span>
           <span className="stat-value">{answered}</span>
-          <span className="chip"><Target size={14} /> / {total}</span>
+          <span className="chip"><Target size={14} /> {answered}/{total} câu · {responseCount} lượt</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Tỷ lệ đúng (mọi lượt)</span>
           <span className="stat-value">{accuracy}%</span>
-          <span className="chip"><Award size={14} /> {correct}/{responseCount} lượt đúng</span>
+          <span className="chip"><Award size={14} /> {correct} đúng · {wrong} sai / {responseCount} lượt</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Số bài kiểm tra</span>
