@@ -43,6 +43,10 @@ export default function App() {
   };
 
   const startPractice = (ids: string[]) => {
+    if (ids.length) {
+      const reviewedAt = new Date().toISOString();
+      setPracticeHistory((prev) => ({ ...prev, ...Object.fromEntries(ids.map((id) => [id, reviewedAt])) }));
+    }
     if (!ids.length) {
       setPractice(null);
       setView("practice");
@@ -151,7 +155,6 @@ export default function App() {
       wrongIds: results.filter((r) => !r.correct && gradedIds.has(r.id)).map((r) => r.id),
     };
     commit(setAttempts, setRecords, attempt, results);
-    setPracticeHistory((prev) => ({ ...prev, ...Object.fromEntries(practice.ids.map((id) => [id, attempt.date])) }));
     setPractice(null);
     setView("dashboard");
   };
