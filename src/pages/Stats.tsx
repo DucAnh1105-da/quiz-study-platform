@@ -1,37 +1,52 @@
 import { Award, Target, TrendingDown, XCircle } from "lucide-react";
-import type { Attempt, Question } from "../types";
+import type { Attempt, Question, QuestionPerformance } from "../types";
 
 interface Props {
   questions: Question[];
   records: Record<string, { correct: boolean; date: string }>;
+  questionPerformance: Record<string, QuestionPerformance>;
   attempts: Attempt[];
 }
 
-export function Stats({ questions, records, attempts }: Props) {
+export function Stats({ questions, records, questionPerformance, attempts }: Props) {
   const total = questions.filter((q) => q.type === "mcq").length;
-  const answered = Object.keys(records).length;
-  const correct = Object.values(records).filter((r) => r.correct).length;
-  const accuracy = answered ? Math.round((correct / answered) * 1000) / 100 : 0;
+  const legacyIds = Object.keys(records).filter((id) => !questionPerformance[id]);
+  const responseCount = Object.values(questionPerformance).reduce((sum, p) => sum + p.attempts, 0) + legacyIds.length;
+  const correct = Object.values(questionPerformance).reduce((sum, p) => sum + p.correct, 0) + legacyIds.filter((id) => records[id]?.correct).length;
+  const wrong = Object.values(questionPerformance).reduce((sum, p) => sum + p.wrong, 0) + legacyIds.filter((id) => !records[id]?.correct).length;
+  const answered = new Set([...Object.keys(records), ...Object.keys(questionPerformance)]).size;
+  const accuracy = responseCount ? Math.round((correct / responseCount) * 1000) / 100 : 0;
 
   const topics = Array.from(new Set(questions.map((q) => q.topic)))
     .map((topic) => {
       const qs = questions.filter((q) => q.topic === topic);
-      const recs = qs.filter((q) => records[q.id]);
-      const ok = recs.filter((q) => records[q.id]?.correct).length;
+      const totals = qs.reduce((sum, q) => {
+        const p = questionPerformance[q.id];
+        if (p) return { attempts: sum.attempts + p.attempts, correct: sum.correct + p.correct };
+        const legacy = records[q.id];
+        return legacy ? { attempts: sum.attempts + 1, correct: sum.correct + (legacy.correct ? 1 : 0) } : sum;
+      }, { attempts: 0, correct: 0 });
       return {
         topic,
         total: qs.length,
-        answered: recs.length,
-        correct: ok,
-        accuracy: recs.length ? Math.round((ok / recs.length) * 1000) / 100 : 0,
+        answered: qs.filter((q) => questionPerformance[q.id] || records[q.id]).length,
+        correct: totals.correct,
+        attempts: totals.attempts,
+        accuracy: totals.attempts ? Math.round((totals.correct / totals.attempts) * 1000) / 100 : 0,
       };
     })
     .sort((a, b) => b.total - a.total);
 
-  const missed = Object.entries(records)
-    .filter(([, r]) => !r.correct)
-    .map(([id]) => questions.find((q) => q.id === id))
-    .filter((q): q is Question => Boolean(q))
+  const missed = questions
+    .map((q) => {
+      const p = questionPerformance[q.id];
+      const legacy = records[q.id];
+      const attempts = p?.attempts ?? (legacy ? 1 : 0);
+      const wrongAttempts = p?.wrong ?? (legacy && !legacy.correct ? 1 : 0);
+      return { question: q, attempts, wrongAttempts, accuracy: attempts ? (attempts - wrongAttempts) / attempts : 0 };
+    })
+    .filter((item) => item.wrongAttempts > 0)
+    .sort((a, b) => b.wrongAttempts - a.wrongAttempts || a.accuracy - b.accuracy)
     .slice(0, 10);
 
   return (
