@@ -76,7 +76,7 @@ export function gradeExam(items: ExamItem[], answers: Record<number, number | nu
     unanswered,
     ungraded,
     graded,
-    score: graded > 0 ? Math.round((correct / graded) * 1000) / 100 : null,
+    score: graded > 0 ? Math.round((correct / graded) * 10000) / 100 : null,
     wrongIds,
   };
 }
