@@ -35,7 +35,7 @@ describe("buildExam", () => {
     expect(buildExam(questions, 2, false, false).map((x) => x.question.id)).toEqual(["1", "2"]);
   });
 
-  it("keeps essay questions out of MCQ scoring", () => {
+  it("grades an available LMS answer key even when verified is false", () => {\n    const item = buildExam([q({ id: "lms", correct_answer: "B", verified: false })], 1, false, false);\n    expect(item[0].correctIndex).toBe(1);\n    const result = gradeExam(item, { 0: 1 });\n    expect(result.correct).toBe(1);\n    expect(result.ungraded).toBe(0);\n  });\n\n  it("keeps essay questions out of MCQ scoring", () => {
     const essay = q({ id: "essay", type: "essay", options: {}, correct_answer: "Sample answer" });
     const items = buildExam([essay], 1, false);
     expect(items[0].correctIndex).toBe(-1);
