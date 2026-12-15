@@ -15,7 +15,7 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
   const correct = Object.values(questionPerformance).reduce((sum, p) => sum + p.correct, 0) + legacyIds.filter((id) => records[id]?.correct).length;
   const wrong = Object.values(questionPerformance).reduce((sum, p) => sum + p.wrong, 0) + legacyIds.filter((id) => !records[id]?.correct).length;
   const answered = new Set([...Object.keys(records), ...Object.keys(questionPerformance)]).size;
-  const accuracy = responseCount ? Math.round((correct / responseCount) * 1000) / 100 : 0;
+  const accuracy = responseCount ? Math.round((correct / responseCount) * 10000) / 100 : 0;
 
   const topics = Array.from(new Set(questions.map((q) => q.topic)))
     .map((topic) => {
@@ -32,7 +32,7 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
         answered: qs.filter((q) => questionPerformance[q.id] || records[q.id]).length,
         correct: totals.correct,
         attempts: totals.attempts,
-        accuracy: totals.attempts ? Math.round((totals.correct / totals.attempts) * 1000) / 100 : 0,
+        accuracy: totals.attempts ? Math.round((totals.correct / totals.attempts) * 10000) / 100 : 0,
       };
     })
     .sort((a, b) => b.total - a.total);
@@ -58,9 +58,9 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
           <span className="chip"><Target size={14} /> {answered}/{total} câu · {responseCount} lượt</span>
         </div>
         <div className="card stat">
-          <span className="stat-label">Tỷ lệ đúng (mọi lượt)</span>
+          <span className="stat-label">Tỷ lệ trả lời đúng</span>
           <span className="stat-value">{accuracy}%</span>
-          <span className="chip"><Award size={14} /> {correct} đúng · {wrong} sai / {responseCount} lượt</span>
+          <span className="chip"><Award size={14} /> {correct} đúng · {wrong} sai / {responseCount} lượt trả lời</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Số bài kiểm tra</span>
