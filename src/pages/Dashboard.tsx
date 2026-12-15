@@ -1,21 +1,25 @@
 import { ArrowRight, BookOpenCheck, CheckCircle2, Clock3, Flame, Target } from "lucide-react";
-import type { Attempt, Question } from "../types";
+import type { Attempt, Question, QuestionPerformance } from "../types";
 import { topicStats } from "../utils/quiz";
 
 interface Props {
   questions: Question[];
   records: Record<string, { correct: boolean; date: string }>;
+  questionPerformance: Record<string, QuestionPerformance>;
   attempts: Attempt[];
   onNavigate: (v: "bank" | "exam" | "stats" | "practice") => void;
   onQuickPractice: () => void;
 }
 
-export function Dashboard({ questions, records, attempts, onNavigate, onQuickPractice }: Props) {
+export function Dashboard({ questions, records, questionPerformance, attempts, onNavigate, onQuickPractice }: Props) {
   const total = questions.length;
   const gradableTotal = questions.filter((q) => q.type === "mcq").length;
-  const answered = Object.keys(records).length;
-  const correct = Object.values(records).filter((r) => r.correct).length;
-  const accuracy = answered ? Math.round((correct / answered) * 1000) / 100 : 0;
+  const legacyIds = Object.keys(records).filter((id) => !questionPerformance[id]);
+  const responseCount = Object.values(questionPerformance).reduce((sum, p) => sum + p.attempts, 0) + legacyIds.length;
+  const correct = Object.values(questionPerformance).reduce((sum, p) => sum + p.correct, 0) + legacyIds.filter((id) => records[id]?.correct).length;
+  const wrong = Object.values(questionPerformance).reduce((sum, p) => sum + p.wrong, 0) + legacyIds.filter((id) => !records[id]?.correct).length;
+  const answered = new Set([...Object.keys(records), ...Object.keys(questionPerformance)]).size;
+  const accuracy = responseCount ? Math.round((correct / responseCount) * 1000) / 100 : 0;
   const progress = gradableTotal ? (answered / gradableTotal) * 100 : 0;
   const topics = topicStats(questions);
   const graded = questions.filter((q) => q.type === "mcq" && q.correct_answer && q.verified).length;
@@ -35,9 +39,9 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
           <span className="chip"><Target size={14} /> {Math.round(progress)}% câu trắc nghiệm</span>
         </div>
         <div className="card stat">
-          <span className="stat-label">Tỷ lệ đúng</span>
+          <span className="stat-label">Tỷ lệ đúng (mọi lượt)</span>
           <span className="stat-value">{accuracy}%</span>
-          <span className="chip"><CheckCircle2 size={14} /> {correct} câu đúng</span>
+          <span className="chip"><CheckCircle2 size={14} /> {correct}/{responseCount} lượt đúng</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Đã xác minh, có thể chấm</span>
@@ -56,7 +60,7 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
         </div>
         <div className="flex between" style={{ marginTop: 14 }}>
           <span className="small muted">
-            {correct} đúng · {Math.max(0, answered - correct)} chưa đúng/chưa trả lời
+            {correct} lượt đúng · {wrong} lượt sai · {answered} câu đã tiếp cận
           </span>
           <div className="flex">
             <button type="button" className="btn small secondary" onClick={onQuickPractice}>
@@ -74,9 +78,14 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
           <h2>Chương / chủ đề</h2>
           <div className="grid" style={{ marginTop: 12 }}>
             {topics.slice(0, 8).map((t) => {
-              const recs = questions.filter((q) => q.topic === t.topic).filter((q) => records[q.id]);
-              const ok = recs.filter((q) => records[q.id]?.correct).length;
-              const acc = recs.length ? Math.round((ok / recs.length) * 1000) / 100 : 0;
+              const topicQuestions = questions.filter((q) => q.topic === t.topic);
+              const topicStats = topicQuestions.reduce((sum, q) => {
+                const p = questionPerformance[q.id];
+                if (p) return { attempts: sum.attempts + p.attempts, correct: sum.correct + p.correct };
+                const legacy = records[q.id];
+                return legacy ? { attempts: sum.attempts + 1, correct: sum.correct + (legacy.correct ? 1 : 0) } : sum;
+              }, { attempts: 0, correct: 0 });
+              const acc = topicStats.attempts ? Math.round((topicStats.correct / topicStats.attempts) * 1000) / 100 : 0;
               return (
                 <div key={t.topic} className="stat-box" style={{ textAlign: "left" }}>
                   <div className="between">
@@ -87,7 +96,7 @@ export function Dashboard({ questions, records, attempts, onNavigate, onQuickPra
                     <span style={{ width: `${t.total ? (t.graded / t.total) * 100 : 0}%` }} />
                   </div>
                   <div className="small muted" style={{ marginTop: 8 }}>
-                    {recs.length ? `${acc}% chính xác trên ${recs.length} câu đã làm` : "Chưa có dữ liệu làm bài"}
+                    {recs.length ? `${acc}% đúng · ${topicStats.correct}/${topicStats.attempts} lượt trả lời` : "Chưa có dữ liệu làm bài"}
                   </div>
                 </div>
               );
