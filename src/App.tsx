@@ -175,7 +175,7 @@ export default function App() {
   };
 
   const finishExam = (attempt: Attempt, results: { id: string; correct: boolean }[]) => {
-    commit(setAttempts, setRecords, attempt, results);
+    commit(setAttempts, setRecords, setQuestionPerformance, attempt, results);
   };
 
   return (
