@@ -1,6 +1,6 @@
 import { useEffect, useState, type Dispatch, type SetStateAction } from "react";
 import bank from "./data/question_bank.json";
-import type { Attempt, PracticeSession, Question, View } from "./types";
+import type { Attempt, PracticeSession, Question, QuestionPerformance, View } from "./types";
 import { Layout } from "./components/Layout";
 import { Dashboard } from "./pages/Dashboard";
 import { Bank } from "./pages/Bank";
@@ -14,6 +14,7 @@ const QUESTIONS = bank as Question[];
 function commit(
   setAttempts: Dispatch<SetStateAction<Attempt[]>>,
   setRecords: Dispatch<SetStateAction<Record<string, { correct: boolean; date: string }>>>,
+  setQuestionPerformance: Dispatch<SetStateAction<Record<string, QuestionPerformance>>>,
   attempt: Attempt,
   results: { id: string; correct: boolean }[],
 ) {
@@ -21,6 +22,19 @@ function commit(
   setRecords((prev) => {
     const next = { ...prev };
     for (const r of results) next[r.id] = { correct: r.correct, date: attempt.date };
+    return next;
+  });
+  setQuestionPerformance((prev) => {
+    const next = { ...prev };
+    for (const r of results) {
+      const current = next[r.id] ?? { attempts: 0, correct: 0, wrong: 0, lastAnsweredAt: "" };
+      next[r.id] = {
+        attempts: current.attempts + 1,
+        correct: current.correct + (r.correct ? 1 : 0),
+        wrong: current.wrong + (r.correct ? 0 : 1),
+        lastAnsweredAt: attempt.date,
+      };
+    }
     return next;
   });
 }
@@ -31,6 +45,7 @@ export default function App() {
   const [favorites, setFavorites] = useLocalStorage<string[]>("favorites", []);
   const [attempts, setAttempts] = useLocalStorage<Attempt[]>("attempts", []);
   const [records, setRecords] = useLocalStorage<Record<string, { correct: boolean; date: string }>>("records", {});
+  const [questionPerformance, setQuestionPerformance] = useLocalStorage<Record<string, QuestionPerformance>>("questionPerformance", {});
   const [practiceHistory, setPracticeHistory] = useLocalStorage<Record<string, string>>("practiceHistory", {});
   const [practice, setPractice] = useState<PracticeSession | null>(null);
 
@@ -154,7 +169,7 @@ export default function App() {
       date: new Date().toISOString(),
       wrongIds: results.filter((r) => !r.correct && gradedIds.has(r.id)).map((r) => r.id),
     };
-    commit(setAttempts, setRecords, attempt, results);
+    commit(setAttempts, setRecords, setQuestionPerformance, attempt, results);
     setPractice(null);
     setView("dashboard");
   };
@@ -174,6 +189,7 @@ export default function App() {
         <Dashboard
           questions={QUESTIONS}
           records={records}
+          questionPerformance={questionPerformance}
           attempts={attempts}
           onNavigate={setView}
           onQuickPractice={() => navigate("practice")}
@@ -218,7 +234,7 @@ export default function App() {
           onCancel={() => setView("dashboard")}
         />
       )}
-      {view === "stats" && <Stats questions={QUESTIONS} records={records} attempts={attempts} />}
+      {view === "stats" && <Stats questions={QUESTIONS} records={records} questionPerformance={questionPerformance} attempts={attempts} />}
     </Layout>
   );
 }
