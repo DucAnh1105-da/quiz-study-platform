@@ -160,7 +160,8 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
     return (
       <div className="grid">
         <div className="card result-hero">
-          <div className="result-score">{result.score !== null ? `${result.score}/10` : "—"}</div>
+          <div className="result-score">{`${result.correct}/${items.length}`}</div>
+          <p className="small muted">Số câu đúng / tổng số câu trong đề</p>
           <p className="muted">
             {result.graded > 0
               ? `${result.correct} đúng · ${result.wrong} sai · ${result.unanswered} chưa trả lời · ${result.ungraded} chưa được xác minh/không chấm`
