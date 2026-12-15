@@ -75,8 +75,13 @@ export default function App() {
       const cooldown = 7 * 24 * 60 * 60 * 1000;
       const rank = (q: Question) => (mistakeCount.get(q.id) ?? 0) * 100 + (lastWrong.get(q.id) ?? 0) / 1e13;
       const eligible = candidates.filter((q) => now - (new Date(practiceHistory[q.id] ?? 0).getTime() || 0) >= cooldown);
-      const pool = (eligible.length ? eligible : candidates).filter((q) => (mistakeCount.get(q.id) ?? 0) > 0);
-      const sorted = [...pool].sort((a, b) => rank(b) - rank(a) || (new Date(practiceHistory[a.id] ?? 0).getTime() || 0) - (new Date(practiceHistory[b.id] ?? 0).getTime() || 0));
+      const hasFreshQuestions = eligible.length > 0;
+      const pool = (hasFreshQuestions ? eligible : candidates).filter((q) => (mistakeCount.get(q.id) ?? 0) > 0);
+      const sorted = [...pool].sort((a, b) => {
+        const lastA = new Date(practiceHistory[a.id] ?? 0).getTime() || 0;
+        const lastB = new Date(practiceHistory[b.id] ?? 0).getTime() || 0;
+        return hasFreshQuestions ? rank(b) - rank(a) || lastA - lastB : lastA - lastB || rank(b) - rank(a);
+      });
       const buckets = new Map<string, Question[]>();
       for (const q of sorted) buckets.set(q.topic, [...(buckets.get(q.topic) ?? []), q]);
       const topicBuckets = [...buckets.entries()].sort((a, b) => rank(b[1][0]) - rank(a[1][0]));
@@ -168,7 +173,7 @@ export default function App() {
           records={records}
           attempts={attempts}
           onNavigate={setView}
-          onQuickPractice={() => startPractice(QUESTIONS.slice(0, 10).map((q) => q.id))}
+          onQuickPractice={() => navigate("practice")}
         />
       )}
       {view === "bank" && (
