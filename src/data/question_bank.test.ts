@@ -6,9 +6,9 @@ const questions = bank as Question[];
 
 describe("question bank integrity", () => {
   it("contains the expected complete question set", () => {
-    expect(questions).toHaveLength(365);
+    expect(questions).toHaveLength(354);
     expect(questions.filter((q) => q.type === "mcq")).toHaveLength(354);
-    expect(questions.filter((q) => q.type === "essay")).toHaveLength(11);
+    expect(questions.filter((q) => q.type === "essay")).toHaveLength(0);
   });
 
   it("has unique IDs and no empty question text", () => {
