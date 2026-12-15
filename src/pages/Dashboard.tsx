@@ -86,6 +86,7 @@ export function Dashboard({ questions, records, questionPerformance, attempts, o
                 return legacy ? { attempts: sum.attempts + 1, correct: sum.correct + (legacy.correct ? 1 : 0) } : sum;
               }, { attempts: 0, correct: 0 });
               const acc = topicStats.attempts ? Math.round((topicStats.correct / topicStats.attempts) * 1000) / 100 : 0;
+              const topicAnswered = topicQuestions.filter((q) => questionPerformance[q.id] || records[q.id]).length;
               return (
                 <div key={t.topic} className="stat-box" style={{ textAlign: "left" }}>
                   <div className="between">
@@ -93,10 +94,10 @@ export function Dashboard({ questions, records, questionPerformance, attempts, o
                     <span className="chip">{t.total} câu</span>
                   </div>
                   <div className="bar" style={{ marginTop: 10 }}>
-                    <span style={{ width: `${t.total ? (t.graded / t.total) * 100 : 0}%` }} />
+                    <span style={{ width: `${topicQuestions.length ? (topicAnswered / topicQuestions.length) * 100 : 0}%` }} />
                   </div>
                   <div className="small muted" style={{ marginTop: 8 }}>
-                    {recs.length ? `${acc}% đúng · ${topicStats.correct}/${topicStats.attempts} lượt trả lời` : "Chưa có dữ liệu làm bài"}
+                    {topicStats.attempts ? `${acc}% đúng · ${topicStats.correct}/${topicStats.attempts} lượt trả lời` : "Chưa có dữ liệu làm bài"}
                   </div>
                 </div>
               );
