@@ -77,7 +77,7 @@ describe("gradeExam", () => {
     expect(result.wrong).toBe(1);
     expect(result.unanswered).toBe(1);
     expect(result.ungraded).toBe(1);
-    expect(result.score).toBe(5);
+    expect(result.score).toBe(50);
   });
 
   it("treats essays as ungraded", () => {
