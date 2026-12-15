@@ -58,9 +58,9 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
           <span className="chip"><Target size={14} /> / {total}</span>
         </div>
         <div className="card stat">
-          <span className="stat-label">Tỷ lệ chính xác</span>
+          <span className="stat-label">Tỷ lệ đúng (mọi lượt)</span>
           <span className="stat-value">{accuracy}%</span>
-          <span className="chip"><Award size={14} /> {correct} đúng</span>
+          <span className="chip"><Award size={14} /> {correct}/{responseCount} lượt đúng</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Số bài kiểm tra</span>
@@ -79,7 +79,7 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
         <div className="table-wrap" style={{ marginTop: 10 }}>
           <table>
             <thead>
-              <tr><th>Chủ đề</th><th>Tổng</th><th>Đã làm</th><th>Đúng</th><th>Chính xác</th></tr>
+              <tr><th>Chủ đề</th><th>Tổng</th><th>Đã làm</th><th>Đúng</th><th>Lượt trả lời</th><th>Chính xác</th></tr>
             </thead>
             <tbody>
               {topics.map((t) => (
@@ -88,6 +88,7 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
                   <td>{t.total}</td>
                   <td>{t.answered}</td>
                   <td>{t.correct}</td>
+                  <td>{t.attempts}</td>
                   <td>
                     <div className="flex">
                       <div className="bar grow"><span style={{ width: `${t.answered ? (t.accuracy / 100) * 100 : 0}%` }} /></div>
@@ -103,15 +104,16 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
 
       <div className="cols-2">
         <div className="card">
-          <h2>Câu hỏi thường trả lời sai</h2>
+          <h2>Câu hỏi sai nhiều nhất</h2>
           {missed.length === 0 ? (
             <div className="empty" style={{ padding: 24 }}>Chưa có câu nào bị sai.</div>
           ) : (
             <div className="question-list">
               {missed.map((q) => (
-                <div key={q.id} className="review-item" style={{ padding: 12, borderBottom: "1px solid var(--border)" }}>
-                  <div className="small muted">{q.id} · {q.topic}</div>
-                  <p className="small" style={{ margin: "4px 0 0", fontWeight: 600 }}>{q.question}</p>
+                <div key={q.question.id} className="review-item" style={{ padding: 12, borderBottom: "1px solid var(--border)" }}>
+                  <div className="between small muted"><span>{q.question.id} · {q.question.topic}</span><strong>{q.wrongAttempts}/{q.attempts} lượt sai</strong></div>
+                  <p className="small" style={{ margin: "4px 0 0", fontWeight: 600 }}>{q.question.question}</p>
+                  <div className="small muted">{Math.round(q.accuracy * 100)}% đúng</div>
                 </div>
               ))}
             </div>
