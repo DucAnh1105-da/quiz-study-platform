@@ -42,3 +42,11 @@ export interface PracticeSession {
   answers: Record<string, string | null>;
   flagged: string[];
 }
+
+
+export interface QuestionPerformance {
+  attempts: number;
+  correct: number;
+  wrong: number;
+  lastAnsweredAt: string;
+}
