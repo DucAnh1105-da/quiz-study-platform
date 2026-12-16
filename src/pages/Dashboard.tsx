@@ -1,6 +1,5 @@
 import { ArrowRight, BookOpenCheck, CheckCircle2, Clock3, Flame, Target } from "lucide-react";
 import type { Attempt, Question, QuestionPerformance } from "../types";
-import { topicStats } from "../utils/quiz";
 
 interface Props {
   questions: Question[];
