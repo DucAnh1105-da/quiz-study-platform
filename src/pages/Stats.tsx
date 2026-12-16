@@ -1,5 +1,6 @@
 import { Award, Target, TrendingDown, XCircle } from "lucide-react";
 import type { Attempt, Question, QuestionPerformance } from "../types";
+import { summarizePerformance } from "../utils/performance";
 
 interface Props {
   questions: Question[];
@@ -10,29 +11,21 @@ interface Props {
 
 export function Stats({ questions, records, questionPerformance, attempts }: Props) {
   const total = questions.filter((q) => q.type === "mcq").length;
-  const legacyIds = Object.keys(records).filter((id) => !questionPerformance[id]);
-  const responseCount = Object.values(questionPerformance).reduce((sum, p) => sum + p.attempts, 0) + legacyIds.length;
-  const correct = Object.values(questionPerformance).reduce((sum, p) => sum + p.correct, 0) + legacyIds.filter((id) => records[id]?.correct).length;
-  const wrong = Object.values(questionPerformance).reduce((sum, p) => sum + p.wrong, 0) + legacyIds.filter((id) => !records[id]?.correct).length;
-  const answered = new Set([...Object.keys(records), ...Object.keys(questionPerformance)]).size;
-  const accuracy = responseCount ? Math.round((correct / responseCount) * 10000) / 100 : 0;
+  const questionIds = questions.filter((q) => q.type === "mcq").map((q) => q.id);
+  const performance = summarizePerformance(questionIds, records, questionPerformance);
+  const answered = performance.latestAnswered;
 
   const topics = Array.from(new Set(questions.map((q) => q.topic)))
     .map((topic) => {
       const qs = questions.filter((q) => q.topic === topic);
-      const totals = qs.reduce((sum, q) => {
-        const p = questionPerformance[q.id];
-        if (p) return { attempts: sum.attempts + p.attempts, correct: sum.correct + p.correct };
-        const legacy = records[q.id];
-        return legacy ? { attempts: sum.attempts + 1, correct: sum.correct + (legacy.correct ? 1 : 0) } : sum;
-      }, { attempts: 0, correct: 0 });
+      const topicPerformance = summarizePerformance(qs.filter((q) => q.type === "mcq").map((q) => q.id), records, questionPerformance);
       return {
         topic,
         total: qs.length,
-        answered: qs.filter((q) => questionPerformance[q.id] || records[q.id]).length,
-        correct: totals.correct,
-        attempts: totals.attempts,
-        accuracy: totals.attempts ? Math.round((totals.correct / totals.attempts) * 10000) / 100 : 0,
+        answered: topicPerformance.latestAnswered,
+        correct: topicPerformance.latestCorrect,
+        attempts: topicPerformance.latestAnswered,
+        accuracy: topicPerformance.latestAccuracy,
       };
     })
     .sort((a, b) => b.total - a.total);
@@ -55,12 +48,13 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
         <div className="card stat">
           <span className="stat-label">Câu trắc nghiệm đã làm</span>
           <span className="stat-value">{answered}</span>
-          <span className="chip"><Target size={14} /> {answered}/{total} câu · {responseCount} lượt</span>
+          <span className="chip"><Target size={14} /> {answered}/{total} câu đã có kết quả gần nhất</span>
         </div>
         <div className="card stat">
-          <span className="stat-label">Tỷ lệ trả lời đúng</span>
-          <span className="stat-value">{accuracy}%</span>
-          <span className="chip"><Award size={14} /> {correct} đúng · {wrong} sai / {responseCount} lượt trả lời</span>
+          <span className="stat-label">Tỷ lệ đúng (kết quả gần nhất)</span>
+          <span className="stat-value">{performance.latestAccuracy}%</span>
+          <span className="chip"><Award size={14} /> {performance.latestCorrect} đúng · {performance.latestWrong} sai / {performance.latestAnswered} câu đã làm</span>
+          <span className="small muted">Hiệu suất mọi lượt: {performance.attemptAccuracy}% ({performance.correctAttempts}/{performance.attempts} lượt đúng)</span>
         </div>
         <div className="card stat">
           <span className="stat-label">Số bài kiểm tra</span>
@@ -79,7 +73,7 @@ export function Stats({ questions, records, questionPerformance, attempts }: Pro
         <div className="table-wrap" style={{ marginTop: 10 }}>
           <table>
             <thead>
-              <tr><th>Chủ đề</th><th>Tổng</th><th>Đã làm</th><th>Đúng</th><th>Lượt trả lời</th><th>Chính xác</th></tr>
+              <tr><th>Chủ đề</th><th>Tổng</th><th>Đã làm</th><th>Đúng gần nhất</th><th>Câu đã làm</th><th>Tỷ lệ gần nhất</th></tr>
             </thead>
             <tbody>
               {topics.map((t) => (
