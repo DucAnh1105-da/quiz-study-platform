@@ -9,7 +9,7 @@ import { Exam } from "./pages/Exam";
 import { Stats } from "./pages/Stats";
 import { useLocalStorage } from "./utils/storage";
 
-const QUESTIONS = (bank as Question[]).filter((question) => question.type === "mcq");
+const QUESTIONS = (bank as Question[]).filter((question) => question.type === "mcq" && Object.keys(question.options ?? {}).length >= 2 && !!question.correct_answer && Object.prototype.hasOwnProperty.call(question.options, question.correct_answer));
 
 function commit(
   setAttempts: Dispatch<SetStateAction<Attempt[]>>,
