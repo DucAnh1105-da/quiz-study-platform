@@ -31,11 +31,12 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
   const [result, setResult] = useState<ReturnType<typeof gradeExam> | null>(null);
 
   const start = (retryIds?: string[]) => {
+    const mcqQuestions = questions.filter((q) => q.type === "mcq");
     const pool = retryIds?.length
-      ? questions.filter((q) => retryIds.includes(q.id))
+      ? mcqQuestions.filter((q) => retryIds.includes(q.id))
       : topic === "all"
-        ? questions
-        : questions.filter((q) => q.topic === topic);
+        ? mcqQuestions
+        : mcqQuestions.filter((q) => q.topic === topic);
     const n = retryIds?.length ?? (count > 0 && count < pool.length ? count : pool.length);
     const built = buildExam(pool, n, shuffleOptions, retryIds?.length ? true : shuffleQuestions);
     setItems(built);
@@ -102,7 +103,7 @@ export function Exam({ questions, onFinish, onCancel }: Props) {
         </p>
         <div className="feedback neutral" style={{ marginTop: 12 }}>
           <strong>Lưu ý về dữ liệu</strong>
-          Hiện có {verifiedCount} câu trắc nghiệm đã xác minh được chấm tự động và {provisionalCount} câu có đáp án tham khảo chưa xác minh. Câu tự luận vẫn xuất hiện trong đề nhưng không tính vào điểm trắc nghiệm.
+          Hiện có {verifiedCount} câu trắc nghiệm đã xác minh được chấm tự động và {provisionalCount} câu có đáp án tham khảo chưa xác minh. Đề kiểm tra chỉ sử dụng câu hỏi trắc nghiệm.
         </div>
 
         <div className="grid" style={{ marginTop: 18 }}>
