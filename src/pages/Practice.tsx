@@ -36,7 +36,6 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
   const selected = session.answers[q.id] ?? null;
   const total = session.ids.length;
   const isLast = session.index === total - 1;
-  const isEssay = q.type === "essay";
 
   return (
     <div className="grid">
@@ -77,36 +76,12 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
           Nguồn: {q.source} · {q.options ? Object.keys(q.options).length : 0} phương án
         </p>
 
-        {isEssay ? (
-          <div style={{ marginTop: 16 }}>
-            <textarea
-              className="input"
-              rows={6}
-              placeholder="Viết câu trả lời của bạn..."
-              value={typeof selected === "string" ? selected : ""}
-              onChange={(e) => onAnswer(q.id, e.target.value || null)}
-              style={{ width: "100%", font: "inherit", padding: 12, borderRadius: 12, border: "1px solid var(--border)", background: "var(--bg-elevated)", color: "var(--foreground)" }}
-            />
-            <p className="small muted" style={{ marginTop: 8 }}>
-              Câu tự luận không có phương án và không được tự động chấm.
-            </p>
-            {q.correct_answer && (
-              <details style={{ marginTop: 12 }}>
-                <summary style={{ cursor: "pointer" }}>Xem nội dung trả lời tham khảo</summary>
-                <div className="feedback neutral" style={{ marginTop: 10, whiteSpace: "pre-wrap" }}>
-                  {q.correct_answer}
-                </div>
-              </details>
-            )}
-          </div>
-        ) : (
-          <QuestionView
-            question={q}
-            selected={selected}
-            onSelect={(key) => onAnswer(q.id, key)}
-            showFeedback={!!selected && !!q.correct_answer && Object.prototype.hasOwnProperty.call(q.options, q.correct_answer)}
-          />
-        )}
+        <QuestionView
+          question={q}
+          selected={selected}
+          onSelect={(key) => onAnswer(q.id, key)}
+          showFeedback={!!selected && !!q.correct_answer && Object.prototype.hasOwnProperty.call(q.options, q.correct_answer)}
+        />
 
       </div>
 
@@ -118,7 +93,7 @@ export function Practice({ session, questions, onAnswer, onNext, onPrev, onFlag,
           <button type="button" className="btn secondary" onClick={onFinish}>
             <RotateCcw size={16} /> Kết thúc
           </button>
-          <button type="button" className="btn primary" onClick={isLast ? onFinish : onNext} disabled={!isEssay && !selected && !isLast}>
+          <button type="button" className="btn primary" onClick={isLast ? onFinish : onNext} disabled={!selected && !isLast}>
             {isLast ? "Hoàn thành" : "Câu tiếp theo"} <ArrowRight size={16} />
           </button>
         </div>
