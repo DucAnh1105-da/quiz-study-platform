@@ -107,7 +107,6 @@ export function Bank({ questions, records, favorites, onToggleFavorite, onPracti
                     <div className="flex small">
                       <span className="q-badge">{q.id}</span>
                       <span className="q-badge">{q.topic}</span>
-                      {q.type === "essay" && <span className="q-badge">tự luận</span>}
                       {!q.correct_answer && <span className="q-badge pending">chưa có đáp án</span>}
                     </div>
                     <button
