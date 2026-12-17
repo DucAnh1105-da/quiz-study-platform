@@ -92,7 +92,7 @@ export function Dashboard({ questions, records, questionPerformance, attempts, o
                     <span style={{ width: `${topicQuestions.length ? (topicAnswered / topicQuestions.length) * 100 : 0}%` }} />
                   </div>
                   <div className="small muted" style={{ marginTop: 8 }}>
-                    {topicStats.attempts ? `${acc}% đúng · ${topicPerformance.latestCorrect}/${topicAnswered} câu gần nhất` : "Chưa có dữ liệu làm bài"}
+                    {topicAnswered ? `${acc}% đúng · ${topicPerformance.latestCorrect}/${topicAnswered} câu gần nhất` : "Chưa có dữ liệu làm bài"}
                   </div>
                 </div>
               );
