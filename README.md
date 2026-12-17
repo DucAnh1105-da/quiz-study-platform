@@ -2,25 +2,25 @@
 
 Website ôn tập trắc nghiệm được xây dựng từ tài liệu đề thi/bộ câu hỏi môn **Con người và Môi trường (EN1003)**.
 
-- Repository: https://github.com/DucAnh1105-da/quiz-study-platform
-- Website (GitHub Pages): https://ducanh1105-da.github.io/quiz-study-platform/
+- **Repository:** https://github.com/DucAnh1105-da/quiz-study-platform
+- **Website:** https://ducanh1105-da.github.io/quiz-study-platform/
 
 ## Tính năng
 
-- **Tổng quan**: tổng số câu, số đã làm, tỷ lệ đúng, tiến độ, theo dõi theo chủ đề và lịch sử bài làm.
-- **Ngân hàng câu hỏi**: tìm kiếm, lọc theo chủ đề/trạng thái/yêu thích, xem thông tin nguồn, chọn số lượng ôn.
-- **Ôn tập**: một câu/từng lượt, chấm ngay với câu trắc nghiệm có đáp án, đánh dấu xem lại, câu trước/câu sau.
-- **Kiểm tra**: chọn chủ đề/số câu/thời gian, trộn câu hỏi và phương án, nộp bài, xem kết quả và làm lại các câu sai.
-- **Thống kê**: hiệu quả theo chủ đề, câu thường sai, lịch sử bài kiểm tra.
-- **Chế độ sáng/tối**, responsive, dữ liệu lưu bằng `localStorage` (không cần backend).
+- **Tổng quan:** tổng số câu, số đã làm, tỷ lệ đúng, tiến độ và lịch sử bài làm.
+- **Ngân hàng câu hỏi:** tìm kiếm, lọc theo chủ đề/trạng thái/yêu thích, xem nguồn và chọn số lượng ôn.
+- **Ôn tập:** luyện từng câu, chấm ngay, đánh dấu xem lại và chuyển câu.
+- **Kiểm tra:** chọn chủ đề/số câu/thời gian, trộn câu hỏi và phương án, nộp bài, xem kết quả và làm lại câu sai.
+- **Thống kê:** hiệu quả theo chủ đề, câu thường sai và lịch sử kiểm tra.
+- Giao diện sáng/tối, responsive; dữ liệu lưu bằng `localStorage`.
 
 ## Ngân hàng câu hỏi
 
-- **Tổng: 380 câu** — 369 trắc nghiệm và 11 tự luận.
-- **354 câu trắc nghiệm gốc** được giữ nguyên từ bốn nguồn: `Tổng hợp các câu hỏi kiểm tra.docx` (184 câu), `CK EN1003 4.pdf` (70 câu), `CK EN1003 1.pdf` (50 câu) và `CK EN1003 7.pdf` (50 câu).
-- **11 câu tự luận Q0185–Q0195** được khôi phục nguyên bản từ lịch sử Git. Các câu này từng bị xóa trong commit `2b088d3`; bản khôi phục lấy từ commit cha `3dad37b`. Câu tự luận được hiển thị và không tính điểm trắc nghiệm.
-- **15 câu trắc nghiệm bổ sung Q0366–Q0380** được biên soạn từ tài liệu chính thức của IPCC, UNEP và WHO. Mỗi câu có lời giải và liên kết nguồn trong trường `note`.
-- Các câu trùng nội dung được giữ lại, không xóa khỏi ngân hàng. Trạng thái xác minh của câu bổ sung phản ánh việc đáp án đã được đối chiếu với nguồn tham khảo nêu trong từng câu.
+- **369 câu trắc nghiệm**; không đưa câu tự luận vào ngân hàng luyện tập.
+- **354 câu trắc nghiệm gốc** được bảo toàn từ bốn nguồn: `Tổng hợp các câu hỏi kiểm tra.docx` (184 câu), `CK EN1003 4.pdf` (70 câu), `CK EN1003 1.pdf` (50 câu) và `CK EN1003 7.pdf` (50 câu).
+- **15 câu trắc nghiệm bổ sung Q0366–Q0380** được biên soạn từ tài liệu chính thức của IPCC, UNEP và WHO. Mỗi câu có đáp án, giải thích và liên kết nguồn.
+- **11 câu tự luận Q0185–Q0195 không được đưa vào ngân hàng** theo phạm vi ôn tập trắc nghiệm. Việc loại các câu tự luận không làm thay đổi hay xóa bất kỳ câu trắc nghiệm nào.
+- Các câu trùng nội dung được giữ lại; không tự ý xóa câu trùng.
 
 ### Nguồn tham khảo cho 15 câu bổ sung
 
@@ -44,7 +44,7 @@ npm test
 ## Cấu trúc
 
 ```
-src/data/question_bank.json       ngân hàng câu hỏi (nguồn dữ liệu duy nhất)
+src/data/question_bank.json       ngân hàng 369 câu trắc nghiệm
 src/data/question_bank.test.ts    kiểm tra tính toàn vẹn ngân hàng
 src/pages/                         Dashboard, Bank, Practice, Exam, Stats
 src/components/                    Layout, QuestionView
@@ -56,12 +56,8 @@ review_required.json               nguồn còn cần OCR/đối chiếu thủ c
 
 ## Triển khai
 
-GitHub Pages phục vụ thư mục `docs/` trên nhánh `main`. GitHub Actions chạy kiểm thử, build và cập nhật `docs/` sau mỗi thay đổi mã/dữ liệu phù hợp.
+GitHub Pages phục vụ thư mục `docs/` trên nhánh `main`. GitHub Actions kiểm thử, build và cập nhật `docs/`.
 
 ## Nguồn chưa tích hợp
 
-Các tài liệu scan/lỗi mã hóa hoặc chưa có đáp án đáng tin cậy (`CK EN1003 2.pdf`, `CK EN1004 3.pdf`, `CK EN1003 9.pdf`, `CK EN1003 5.pdf`, `CK EN1003 6.pdf`) vẫn được ghi trong `review_required.json`. Không tự tạo nội dung để giả làm câu trích từ các tài liệu này. Khi có bản gốc rõ nét/đáp án chính thức, có thể bổ sung tiếp mà không thay thế các câu hiện có.
-
-## Quy tắc chấm điểm
-
-Hệ thống chỉ tự động chấm câu trắc nghiệm có đáp án hợp lệ và `verified: true`. Câu tự luận hiển thị câu trả lời tham khảo, cho phép người học tự nhập nội dung và không tính vào điểm trắc nghiệm.
+Các tài liệu scan/lỗi mã hóa hoặc chưa có đáp án đáng tin cậy (`CK EN1003 2.pdf`, `CK EN1004 3.pdf`, `CK EN1003 9.pdf`, `CK EN1003 5.pdf`, `CK EN1003 6.pdf`) vẫn được ghi trong `review_required.json`. Chỉ bổ sung khi có nội dung đọc được và đáp án đủ tin cậy.
