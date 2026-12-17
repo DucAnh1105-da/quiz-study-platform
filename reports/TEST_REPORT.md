@@ -10,8 +10,11 @@ Các nhóm kiểm thử:
 - Giới hạn số câu trong đề.
 - Chấm đúng, sai, bỏ trống và câu không đủ điều kiện chấm.
 - Không đưa câu tự luận vào phép chấm trắc nghiệm.
-- Kiểm tra tính toàn vẹn ngân hàng: 365 ID duy nhất, 354 trắc nghiệm, 11 tự luận, đáp án MCQ tồn tại trong danh sách phương án.
-- Kiểm tra 70 câu từ `CK EN1003 4.pdf` đều có đáp án và trạng thái được chấp nhận theo xác nhận của người dùng.
+- Kiểm tra ngân hàng có đúng **380 bản ghi: 369 MCQ và 11 tự luận**.
+- Kiểm tra ID duy nhất, nội dung câu hỏi không rỗng và đáp án MCQ thuộc danh sách phương án.
+- Kiểm tra khôi phục đầy đủ 11 câu tự luận `Q0185–Q0195`.
+- Kiểm tra 15 câu bổ sung `Q0366–Q0380` có đáp án, giải thích và trạng thái xác minh.
+- Kiểm tra 70 câu từ `CK EN1003 4.pdf` còn nguyên trong ngân hàng.
 
 ## 2. Build và triển khai
 
@@ -19,22 +22,24 @@ Các nhóm kiểm thử:
 - GitHub Actions chạy unit tests rồi build thư mục `docs/`.
 - GitHub Pages sử dụng `docs/` trên nhánh `main`.
 
-## 3. Rà soát dữ liệu hiện tại
+## 3. Rà soát dữ liệu
 
 | Hạng mục | Kết quả |
 | --- | ---: |
-| Tổng câu hỏi | 365 |
-| Trắc nghiệm | 354 |
+| Tổng câu hỏi | 380 |
+| Trắc nghiệm | 369 |
 | Tự luận | 11 |
 | MCQ thiếu đáp án | 0 |
 | MCQ có đáp án không thuộc phương án | 0 |
 | ID trùng | 0 |
 | Câu hỏi rỗng | 0 |
-| Câu được đánh dấu đã xác minh/chấp nhận | 365 |
+| Câu trắc nghiệm có lời giải | 369 |
+| Câu tự luận được giữ nguyên | 11 |
+| Câu MCQ bổ sung có nguồn | 15 |
 
-Lưu ý: kiểm tra tự động xác nhận tính nhất quán nội bộ của JSON; việc đối chiếu từng chữ cái trong 70 câu mã đề 2211 với bản PDF gốc cần có lại bản PDF nguồn trong phiên làm việc. Không xem kiểm tra cấu trúc JSON là bằng chứng thay thế cho đối chiếu trực tiếp tài liệu.
+Các con số trên là kết quả kiểm tra cấu trúc dữ liệu trong lần cập nhật. CI sẽ chạy lại unit tests và build thực tế sau khi commit.
 
-## 4. Các kiểm tra giao diện cần thực hiện thực tế
+## 4. Kiểm tra giao diện cần thực hiện
 
 - Kiểm tra responsive trên điện thoại và tablet.
 - Kiểm tra luồng làm lại câu sai trên trình duyệt thật.

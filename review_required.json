@@ -23,5 +23,10 @@
     "item": "CK EN1003 5.pdf, 6.pdf, 10.pdf",
     "issue": "5/6 là bộ câu hỏi ôn tập không có đáp án; 10 trùng nội dung với file DOCX.",
     "action": "5/6 chưa tích hợp để tránh trùng lặp/nội dung không xác định; 10 dùng làm nguồn đối chiếu cho DOCX."
+  },
+  {
+    "item": "Khôi phục và bổ sung ngân hàng (17/12/2026)",
+    "issue": "Đã khôi phục 11 câu tự luận Q0185–Q0195 từ lịch sử Git; bổ sung 15 MCQ Q0366–Q0380 có nguồn IPCC/UNEP/WHO.",
+    "action": "Giữ nguyên toàn bộ 380 bản ghi. Các tài liệu scan/lỗi mã hóa/chưa có đáp án nêu ở các mục bên trên vẫn cần bản gốc để OCR và kiểm chứng trước khi tích hợp."
   }
 ]

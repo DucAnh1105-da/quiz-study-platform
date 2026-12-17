@@ -6,9 +6,24 @@ const questions = bank as Question[];
 
 describe("question bank integrity", () => {
   it("contains the expected complete question set", () => {
-    expect(questions).toHaveLength(354);
-    expect(questions.filter((q) => q.type === "mcq")).toHaveLength(354);
-    expect(questions.filter((q) => q.type === "essay")).toHaveLength(0);
+    expect(questions).toHaveLength(380);
+    expect(questions.filter((q) => q.type === "mcq")).toHaveLength(369);
+    expect(questions.filter((q) => q.type === "essay")).toHaveLength(11);
+  });
+
+
+  it("restores every original essay question Q0185-Q0195", () => {
+    const essays = questions.filter((q) => q.type === "essay");
+    expect(essays.map((q) => q.id).sort()).toEqual([
+      "Q0185", "Q0186", "Q0187", "Q0188", "Q0189", "Q0190",
+      "Q0191", "Q0192", "Q0193", "Q0194", "Q0195",
+    ]);
+  });
+
+  it("includes the 15 source-documented supplemental MCQs", () => {
+    const supplemental = questions.filter((q) => /^Q03(66|67|68|69|70|71|72|73|74|75|76|77|78|79|80)$/.test(q.id));
+    expect(supplemental).toHaveLength(15);
+    expect(supplemental.every((q) => q.type === "mcq" && q.verified && q.correct_answer && q.explanation)).toBe(true);
   });
 
   it("has unique IDs and no empty question text", () => {
