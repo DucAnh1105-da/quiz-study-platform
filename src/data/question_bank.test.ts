@@ -7,7 +7,7 @@ const questions = bank as Question[];
 describe("question bank integrity", () => {
   it("contains only the complete multiple-choice question set", () => {
     expect(questions).toHaveLength(369);
-    expect(questions.every((q) => q.type === "mcq")).toBe(true);
+    expect(questions.every((q) => q.type === "mcq" && Object.keys(q.options ?? {}).length >= 2 && !!q.correct_answer && Object.prototype.hasOwnProperty.call(q.options, q.correct_answer))).toBe(true);
   });
 
   it("includes the 15 source-documented supplemental MCQs", () => {
