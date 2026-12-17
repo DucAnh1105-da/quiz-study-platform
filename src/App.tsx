@@ -9,7 +9,7 @@ import { Exam } from "./pages/Exam";
 import { Stats } from "./pages/Stats";
 import { useLocalStorage } from "./utils/storage";
 
-const QUESTIONS = bank as Question[];
+const QUESTIONS = (bank as Question[]).filter((question) => question.type === "mcq");
 
 function commit(
   setAttempts: Dispatch<SetStateAction<Attempt[]>>,
