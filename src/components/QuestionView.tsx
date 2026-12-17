@@ -62,12 +62,6 @@ export function QuestionView({
           </button>
         );
       })}
-      {keys.length === 0 && (
-        <div className="empty" style={{ padding: 20, textAlign: "left" }}>
-          Câu hỏi tự luận: người học trả lời bằng văn bản. Bài này không có phương án lựa chọn.
-        </div>
-      )}
-
       {showFeedback && (
         <div className="feedback">
           {correct ? (
