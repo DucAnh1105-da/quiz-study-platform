@@ -10,7 +10,7 @@ export interface Question {
   explanation: string | null;
   image: string | null;
   verified: boolean;
-  type: "mcq" | "essay";
+  type: "mcq";
   note?: string;
 }
 
