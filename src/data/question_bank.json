@@ -6323,5 +6323,1025 @@
   "verified": true,
   "type": "mcq",
   "note": "Nguồn: https://www.who.int/news-room/fact-sheets/detail/urban-health"
+ },
+ {
+  "id": "Q0381",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Thông tin nào bên dưới không thuộc chức năng chủ yếu của môi trường:",
+  "options": {
+   "A": "Không gian sống của con người và các loài sinh vật",
+   "B": "Nơi lưu trữ và cung cấp các nguồn nhân lực",
+   "C": "Nơi chứa đựng các nguồn tài nguyên",
+   "D": "Nơi chứa đựng các phế thải do con người tạo ra trong cuộc sống"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0382",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Môi trường tự nhiên bao gồm:",
+  "options": {
+   "A": "Khí quyển, thủy quyển, sinh quyển",
+   "B": "Khí quyển, địa quyển, sinh quyển",
+   "C": "Khí quyển, thạch quyển, thủy quyển, sinh quyển",
+   "D": "Thạch quyển, thủy quyển, sinh quyển"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0383",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Chọn phát biểu đúng về sinh quyển:",
+  "options": {
+   "A": "Sinh quyển bao gồm các cộng đồng sinh vật khác nhau từ đơn giản đến phức tạp",
+   "B": "Sinh quyển là nơi có sự sống tồn tại, có bề dày khoảng 16 km và có phạm vi liên quan đến (nằm trong) các quyển khác",
+   "C": "Sinh quyển bao gồm các cộng đồng sinh vật khác nhau từ vùng xích đạo đến vùng cực",
+   "D": "Sinh quyển tồn tại có giới hạn rõ rệt trong các quyển vật lý"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0384",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Tiêu chí nào không đúng với thước đo bền vững về môi trường?",
+  "options": {
+   "A": "Sử dụng các nguyên liệu thân thiện với môi trường",
+   "B": "Ứng dụng các công nghệ thân thiện với môi trường",
+   "C": "Khai thác các nguồn năng lượng sạch, có khả năng tái tạo",
+   "D": "Tăng lượng chất thải vào môi trường"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0385",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Hệ sinh thái là:",
+  "options": {
+   "A": "Tập hợp các động thực vật và môi trường xung quanh",
+   "B": "Hệ chức năng gồm có quần xã, các cơ thể sống và môi trường của nó dưới tác động của năng lượng mặt trời",
+   "C": "Các mối quan hệ khác nhau giữa các sinh vật đó và các mối tác động tương hỗ giữa chúng với môi trường",
+   "D": "Một nhóm cá thể của cùng một loài sống trong cùng một khu vực"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0386",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Các chất hữu cơ được sử dụng và chuyển hóa thành chất vô cơ, nhờ đó các chất tự nhiên ấy luôn tuần hoàn. Đó là nhờ nhóm sinh vật nào?",
+  "options": {
+   "A": "Sinh vật tiêu thụ",
+   "B": "Sinh vật sản xuất",
+   "C": "Sinh vật phân hủy",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0387",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Vai trò của chu trình Sinh – Địa – Hóa là:",
+  "options": {
+   "A": "Vận động chất vô cơ trong hệ sinh thái",
+   "B": "Trao đổi chất trong môi trường tự nhiên",
+   "C": "Chuyển hóa năng lượng qua các bậc dinh dưỡng",
+   "D": "Duy trì cân bằng vật chất trong sinh quyển"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0388",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Ý nào sau đây là đúng nhất trong lối sống ít thải Carbon?",
+  "options": {
+   "A": "Giảm xả thải khí CFC, giảm khai thác rừng, giảm tiêu dùng nguyên vật liệu",
+   "B": "Tiết kiệm năng lượng và giảm tiêu dùng",
+   "C": "Giảm xả thải khí CO₂, tiêu thụ ít năng lượng, tiêu hao nguyên vật liệu thấp, chi phí thấp",
+   "D": "Giảm xả thải khí CO₂, tiêu thụ ít năng lượng, sử dụng nguyên vật liệu cao cấp"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0389",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Nếu chu trình Carbon trong hệ sinh thái bị mất cân bằng thì điều gì sẽ xảy ra?",
+  "options": {
+   "A": "Mưa nhiều hơn",
+   "B": "Biến đổi khí hậu",
+   "C": "Thủng tầng ozone",
+   "D": "Nắng nóng nhiều hơn"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0390",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Hoạt động nào của con người tác động đến chu trình carbon?",
+  "options": {
+   "A": "Khai thác và sử dụng nhiên liệu hóa thạch",
+   "B": "Chất thải sinh hoạt, công nghiệp",
+   "C": "Chuyển đổi hệ sinh thái tự nhiên sang hệ sinh thái nông nghiệp",
+   "D": "Tất cả câu trên đều đúng"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0391",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Thành phần chính trong sương khói quang hóa bao gồm:",
+  "options": {
+   "A": "Khói và hơi nước",
+   "B": "Khói và bụi",
+   "C": "Khói, sương và chất gây ô nhiễm",
+   "D": "Khói, sương và H₂O"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0392",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Khí Carbon monoxide (CO) gây hại đến người ra sao?",
+  "options": {
+   "A": "Gây đau đầu",
+   "B": "Gây đau lưng",
+   "C": "Gây chết đột ngột",
+   "D": "Nhức mỏi"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0393",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Công ước Ramsar 1971 liên quan đến vấn đề gì?",
+  "options": {
+   "A": "Đa dạng sinh học",
+   "B": "Ô nhiễm tàu biển",
+   "C": "Động vật hoang dã",
+   "D": "Đất ngập nước"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0394",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Công ước nào liên quan đến bảo vệ tầng ozone?",
+  "options": {
+   "A": "Vienna 1985",
+   "B": "CITES 1973",
+   "C": "Montreal 1985",
+   "D": "Marpol 1973"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0395",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Trong các dạng năng lượng, năng lượng nào hiện đang có nguy cơ bị cạn kiệt?",
+  "options": {
+   "A": "Năng lượng mặt trời",
+   "B": "Năng lượng hóa thạch",
+   "C": "Năng lượng địa nhiệt",
+   "D": "Thủy điện"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0396",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Câu nào không đúng về nguyên tắc chung trong khai thác hợp lý tài nguyên thiên nhiên?",
+  "options": {
+   "A": "Tài nguyên có khả năng tái tạo (tài nguyên sinh vật) cần duy trì, bảo vệ nguồn gen",
+   "B": "Tài nguyên có khả năng tái tạo khác (đất, nước, khí quyển) không được làm ô nhiễm và suy thoái",
+   "C": "Tài nguyên tái tạo và không tái tạo cần được khai thác triệt để, phục vụ con người tốt nhất",
+   "D": "Tài nguyên không tái tạo cần tiết kiệm trong khai thác, sử dụng để phát triển bền vững"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0397",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Tài nguyên nào là hệ sinh thái đa dạng, giàu tiềm năng nhất?",
+  "options": {
+   "A": "Tài nguyên nước",
+   "B": "Tài nguyên đất",
+   "C": "Tài nguyên rừng",
+   "D": "Tài nguyên khí"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0398",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Danh sách các loài động vật, thực vật ở Việt Nam thuộc loại quý hiếm, đang bị giảm sút số lượng hoặc đã có nguy cơ tuyệt chủng gọi là gì?",
+  "options": {
+   "A": "Danh sách xanh",
+   "B": "Danh lục động thực vật",
+   "C": "Sách đỏ Việt Nam",
+   "D": "Sách chuyên khảo"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0399",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Hiện tượng phú dưỡng hóa xảy ra khi:",
+  "options": {
+   "A": "Thủy vực kín và có ô nhiễm chất dinh dưỡng",
+   "B": "Thủy vực kín và có ô nhiễm hữu cơ",
+   "C": "Thủy vực hở và có ô nhiễm chất dinh dưỡng",
+   "D": "Thủy vực hở và có ô nhiễm hữu cơ"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0400",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Các khí ô nhiễm sơ cấp là:",
+  "options": {
+   "A": "SO₃, NO₂, CO, HF, NH₃",
+   "B": "NO, SO₂, CO, NO₂, VOCs, bụi",
+   "C": "NO₂, CO, HF, NH₃, MeSO₄",
+   "D": "NO, H₂S, SO₂, HNO₃, CO"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0401",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Nhãn sinh thái là gì?",
+  "options": {
+   "A": "Do người dân bình chọn hằng năm",
+   "B": "Nhãn dán vào hàng hóa theo yêu cầu bắt buộc của nhà nước, khẳng định uy tín của sản phẩm và nhà sản xuất",
+   "C": "Danh hiệu của nhà nước cấp cho các sản phẩm không gây ô nhiễm môi trường trong quá trình sản xuất hoặc sử dụng",
+   "D": "Là nhãn được CFS công nhận"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0402",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Việc thu tiền thu gom rác thải hằng tháng ở các hộ gia đình được gọi là:",
+  "options": {
+   "A": "Phí dịch vụ thu gom rác thải",
+   "B": "Thuế thu gom rác thải",
+   "C": "Ngân sách từ nhà nước để thu gom rác",
+   "D": "Câu A và B đúng"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0403",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "WWF là viết tắt của:",
+  "options": {
+   "A": "Quỹ Môi trường Liên Hiệp Quốc",
+   "B": "Quỹ Quốc tế Bảo vệ Thiên nhiên",
+   "C": "Quỹ Nhi đồng Liên Hiệp Quốc",
+   "D": "Tổ chức Bảo tồn Quốc tế"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0404",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Bảo vệ môi trường là nhiệm vụ của ai?",
+  "options": {
+   "A": "Là sự nghiệp của toàn dân, các tổ chức, cá nhân đều phải có trách nhiệm bảo vệ môi trường",
+   "B": "Là nhiệm vụ của sinh viên, học sinh",
+   "C": "Là nhiệm vụ của các tổ chức",
+   "D": "Là nhiệm vụ không bắt buộc, cần tự giác"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0405",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Trong khu công nghiệp sinh thái, diện tích tối thiểu dành cho cây xanh là:",
+  "options": {
+   "A": "30%",
+   "B": "10%",
+   "C": "25%",
+   "D": "15%"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0406",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Vai trò của pháp luật trong việc bảo vệ môi trường là:",
+  "options": {
+   "A": "Quy định các quy tắc con người phải thực hiện khi khai thác và sử dụng các yếu tố của môi trường",
+   "B": "Quy định các chế tài hành chính, dân sự, hình sự",
+   "C": "Quy định chức năng, nhiệm vụ, quyền hạn của cơ quan quản lý nhà nước",
+   "D": "Tất cả các câu trên"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0407",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Lựa chọn nào dưới đây là cơ sở pháp lý cho việc xác định vi phạm, truy cứu trách nhiệm đối với hành vi vi phạm luật môi trường?",
+  "options": {
+   "A": "Tiêu chuẩn môi trường",
+   "B": "Pháp lệnh",
+   "C": "Luật Bảo vệ Môi trường",
+   "D": "Quy chuẩn môi trường"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0408",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "“... là một loại giấy phép xả thải chất thải có thể chuyển nhượng mà thông qua đó, nhà nước công nhận quyền các nhà máy, xí nghiệp được phép thải các chất gây ô nhiễm vào môi trường”.",
+  "options": {
+   "A": "Cota ô nhiễm",
+   "B": "Ký quỹ – hoàn chi",
+   "C": "Lệ phí ô nhiễm",
+   "D": "Thuế bảo vệ môi trường"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0409",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Việc trả vỏ chai về nơi thu gom và nhận lại một số tiền nhất định là hình thức áp dụng:",
+  "options": {
+   "A": "Lệ phí sản phẩm",
+   "B": "Lệ phí phát thải",
+   "C": "Giấy phép có thể mua bán được",
+   "D": "Đặt cọc – hoàn trả"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0410",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Trên hộp sữa giấy Vinamilk có ký hiệu FSC, cho biết:",
+  "options": {
+   "A": "Sữa Vinamilk có nguồn gốc hữu cơ",
+   "B": "Sữa Vinamilk tốt cho sức khỏe",
+   "C": "Bao bì giấy được sản xuất từ nguồn rừng quản lý bền vững",
+   "D": "Cả 3 câu trên đều đúng"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0411",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Luật Bảo vệ Môi trường được ban hành mới nhất vào năm ..., có hiệu lực thi hành vào năm ...",
+  "options": {
+   "A": "1993, 1994",
+   "B": "2005, 2006",
+   "C": "2014, 2015",
+   "D": "2020, 2022"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0412",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Đối với hoạt động khai thác khoáng sản, nhà nước quy định phải đóng cho quỹ bảo vệ môi trường khoản tiền tối thiểu bằng chi phí thực tế để cải tạo, phục hồi môi trường sau khai thác. Hình thức này được gọi là:",
+  "options": {
+   "A": "Thuế môi trường",
+   "B": "Thuế tài nguyên",
+   "C": "Phí sản phẩm",
+   "D": "Ký quỹ – hoàn chi"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0413",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Tiền phí bảo vệ môi trường phải trả được tính trong hóa đơn tiền nước hằng tháng là loại phí:",
+  "options": {
+   "A": "Phí sử dụng tài nguyên nước",
+   "B": "Phí bảo vệ môi trường đối với nước thải sinh hoạt",
+   "C": "Phí cấp nước sinh hoạt",
+   "D": "Không có đáp án nào đúng"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0414",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Việc xử phạt các vi phạm liên quan tới bảo vệ môi trường là thuộc công cụ quản lý môi trường nào?",
+  "options": {
+   "A": "Công cụ giáo dục – truyền thông môi trường",
+   "B": "Công cụ kinh tế",
+   "C": "Công cụ kỹ thuật",
+   "D": "Công cụ mệnh lệnh – kiểm soát"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0415",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Thực hiện phí bảo vệ môi trường đối với nước thải là dựa trên nguyên tắc nào?",
+  "options": {
+   "A": "Nguyên tắc người sử dụng tài nguyên phải trả tiền",
+   "B": "Nguyên tắc phòng ngừa",
+   "C": "Nguyên tắc người gây ô nhiễm phải trả tiền",
+   "D": "Nguyên tắc hợp tác"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0416",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Thực hiện chính sách ưu đãi, hỗ trợ tài chính đối với doanh nghiệp sản xuất hàng hóa thân thiện môi trường là hình thức áp dụng công cụ nào?",
+  "options": {
+   "A": "Trợ cấp môi trường",
+   "B": "Quỹ môi trường",
+   "C": "Giao trách nhiệm",
+   "D": "Đặt cọc – hoàn trả"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0417",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Bản chất của việc áp dụng công cụ kinh tế trong quản lý môi trường là:",
+  "options": {
+   "A": "Sử dụng lợi ích kinh tế để định hướng hành vi thân thiện, có lợi cho môi trường",
+   "B": "Đầu tư tài chính để bảo vệ môi trường",
+   "C": "Thực hiện biện pháp thu thuế bảo vệ môi trường",
+   "D": "Thực hiện nhà nước và doanh nghiệp cùng bảo vệ môi trường"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0418",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Quy chuẩn kỹ thuật môi trường là:",
+  "options": {
+   "A": "Quy phạm bắt buộc",
+   "B": "Quy phạm kỹ thuật",
+   "C": "Quy phạm tùy nghi",
+   "D": "Không có giá trị áp dụng mà chỉ là căn cứ để đánh giá chất lượng môi trường"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0419",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Xử lý vi phạm pháp luật về môi trường là:",
+  "options": {
+   "A": "Hoạt động của cơ quan nhà nước có thẩm quyền buộc tổ chức, cá nhân thực hiện nghĩa vụ theo quy định của pháp luật môi trường",
+   "B": "Hoạt động của cơ quan nhà nước có thẩm quyền khuyến khích tổ chức, cá nhân thực hiện nghĩa vụ theo quy định của pháp luật môi trường",
+   "C": "Hoạt động của cơ quan nhà nước có thẩm quyền áp dụng các biện pháp pháp lý đối với tổ chức, cá nhân có hành vi vi phạm pháp luật môi trường",
+   "D": "Hoạt động của người bị thiệt hại do hành vi vi phạm pháp luật về môi trường đối với người gây thiệt hại"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0420",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 4: PHÁT TRIỂN BỀN VỮNG VÀ QUẢN LÝ MÔI TRƯỜNG",
+  "question": "Việc áp dụng công cụ kinh tế KHÔNG bao gồm:",
+  "options": {
+   "A": "Chi tiền cho hoạt động bảo vệ môi trường",
+   "B": "Gắn lợi ích kinh tế của doanh nghiệp với lợi ích môi trường của cộng đồng",
+   "C": "Áp dụng hình thức xử phạt bằng tiền đối với hành vi vi phạm pháp luật về môi trường",
+   "D": "Sử dụng lợi ích kinh tế để khuyến khích chủ thể thực hiện những hoạt động có lợi cho môi trường, cho cộng đồng"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0421",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Trong chu trình tuần hoàn carbon, đâu là nơi carbon tồn tại nhiều nhất (theo khối lượng)?",
+  "options": {
+   "A": "Trầm tích biển và đá trầm tích",
+   "B": "Chất hữu cơ trong đất",
+   "C": "Nhiên liệu hóa thạch",
+   "D": "Đại dương"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0422",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Đâu là ảnh hưởng của phương thức sống đến đời sống và sự phát triển của con người?",
+  "options": {
+   "A": "Tăng kích thước, phức tạp hóa cấu trúc và chức năng não bộ",
+   "B": "Thoái hóa hàm răng",
+   "C": "Phát triển thị giác",
+   "D": "Tất cả các đáp án đều đúng"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0423",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Tỷ lệ đóng góp khí nhà kính từ nguồn nào sau đây là cao nhất?",
+  "options": {
+   "A": "CO₂ từ đốt nhiên liệu hóa thạch",
+   "B": "CO₂ từ cháy rừng và phân hủy chất hữu cơ",
+   "C": "CH₄ từ hoạt động sản xuất nông nghiệp",
+   "D": "Tất cả các câu trên đều đúng"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0424",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Đâu KHÔNG là vai trò của tài nguyên thiên nhiên cho phát triển kinh tế – xã hội?",
+  "options": {
+   "A": "Nguồn lực cơ bản để phát triển kinh tế",
+   "B": "Yếu tố thúc đẩy sản xuất phát triển",
+   "C": "Yếu tố quan trọng cho tích lũy để phát triển",
+   "D": "Nguồn lực dồi dào không giới hạn cho phát triển kinh tế – xã hội"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0425",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Những thông số nào cao có thể dẫn đến hiện tượng phú dưỡng hóa?",
+  "options": {
+   "A": "Photpho và kali",
+   "B": "Kali và nitơ",
+   "C": "Nitơ và photpho",
+   "D": "Carbon và nitơ"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0426",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "“Xem thiên tai, dịch bệnh, chiến tranh… là cứu cánh để giải quyết vấn đề dân số” là giải pháp hạn chế mạnh theo quan điểm nào về dân số?",
+  "options": {
+   "A": "Thuyết quá độ dân số",
+   "B": "Học thuyết Mac-Lenin về vấn đề dân số",
+   "C": "Thuyết dân số Malthus",
+   "D": "Tất cả các ý khác đều sai"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0427",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Câu nào sau đây có trình tự đúng nhất?",
+  "options": {
+   "A": "Gia tăng hiện tượng hiệu ứng nhà kính → trái đất nóng lên → biến đổi khí hậu → gia tăng nồng độ khí nhà kính",
+   "B": "Gia tăng nồng độ khí nhà kính → trái đất nóng lên → gia tăng hiện tượng hiệu ứng nhà kính → biến đổi khí hậu",
+   "C": "Gia tăng nồng độ các khí nhà kính → gia tăng hiện tượng hiệu ứng nhà kính → trái đất nóng lên → biến đổi khí hậu",
+   "D": "Gia tăng nồng độ khí nhà kính → biến đổi khí hậu → gia tăng hiện tượng hiệu ứng nhà kính → trái đất nóng lên"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0428",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Khoáng sản phi kim loại là nguồn tài nguyên:",
+  "options": {
+   "A": "Vĩnh cửu",
+   "B": "Có thể tái tạo",
+   "C": "Không thể tái tạo",
+   "D": "Luôn sẵn có"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0429",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Đâu là định nghĩa về môi trường theo Luật Bảo vệ môi trường Việt Nam 2020?",
+  "options": {
+   "A": "Môi trường là tập hợp các vật thể, hoàn cảnh và ảnh hưởng bao quanh một đối tượng nào đó",
+   "B": "Môi trường bao gồm các yếu tố vật chất tự nhiên và nhân tạo quan hệ mật thiết với nhau, bao quanh con người, có ảnh hưởng đến đời sống, kinh tế, xã hội, sự tồn tại, phát triển của con người, sinh vật và tự nhiên",
+   "C": "Câu A và B đều đúng",
+   "D": "Câu A và B đều sai"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0430",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Đâu KHÔNG phải là chức năng của môi trường?",
+  "options": {
+   "A": "Không gian sống của con người và các loài sinh vật",
+   "B": "Nơi chứa đựng các nguồn tài nguyên",
+   "C": "Nơi lưu trữ và cung cấp các nguồn thông tin",
+   "D": "Tất cả các đáp án đều đúng"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0431",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Nhiệt độ thay đổi theo thời gian, ban ngày thường rất cao và ban đêm thấp là đặc điểm của tầng nào?",
+  "options": {
+   "A": "Thermosphere",
+   "B": "Exosphere",
+   "C": "Mesosphere",
+   "D": "Troposphere"
+  },
+  "correct_answer": "A",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0432",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Thành phố A có dân số năm 2006 và dự kiến năm 2034 lần lượt là 8.634.898 và 16.463.880 người. Hãy tính tỷ lệ gia tăng dân số tự nhiên biết mức độ gia tăng dân số cơ học là 9‰.",
+  "options": {
+   "A": "3,45",
+   "B": "1,43",
+   "C": "1,57",
+   "D": "2,45"
+  },
+  "correct_answer": "B",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0433",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Phát triển bền vững là “sự phát triển có thể ... được những nhu cầu hiện tại mà không ..., tổn hại đến những khả năng đáp ứng nhu cầu của các thế hệ tương lai”.",
+  "options": {
+   "A": "Cung cấp, phá hủy",
+   "B": "Cung cấp, xáo trộn",
+   "C": "Đáp ứng, ảnh hưởng",
+   "D": "Không câu nào đúng"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0434",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Tầng ozon bị phá hủy là biểu hiện của:",
+  "options": {
+   "A": "Suy thoái môi trường",
+   "B": "Sự cố môi trường",
+   "C": "Khủng hoảng môi trường",
+   "D": "Tai biến môi trường"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0435",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 1: CON NGƯỜI VÀ MÔI TRƯỜNG",
+  "question": "Giảm chi phí bằng cách nâng cao hiệu suất, giảm tiêu hao năng lượng và nguyên liệu đầu vào là nội dung của thước đo bền vững về:",
+  "options": {
+   "A": "Môi trường",
+   "B": "Xã hội",
+   "C": "Kinh tế",
+   "D": "Tất cả các đáp án đều đúng"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0436",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Hệ sinh thái là “hệ chức năng gồm có ..., các cơ thể sống và môi trường của nó dưới tác động của ...”.",
+  "options": {
+   "A": "Quần thể, năng lượng gió",
+   "B": "Quần thể, năng lượng mặt trời",
+   "C": "Quần xã, năng lượng gió",
+   "D": "Quần xã, năng lượng mặt trời"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0437",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Sinh vật nào có khả năng chuyển hóa quang năng thành hóa năng nhờ quá trình quang hợp?",
+  "options": {
+   "A": "Sinh vật dị dưỡng",
+   "B": "Sinh vật sản xuất",
+   "C": "Sinh vật tự dưỡng",
+   "D": "Sinh vật sản xuất hay tự dưỡng"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0438",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Đâu KHÔNG PHẢI là đặc điểm của năng suất sơ cấp?",
+  "options": {
+   "A": "Là nguồn năng lượng mà sinh vật sản xuất giữ lại được",
+   "B": "Chỉ một phần nguồn năng lượng này chuyển cho sinh vật tiêu thụ",
+   "C": "Năng suất sơ cấp trong hệ sinh thái phụ thuộc vào chất dinh dưỡng",
+   "D": "Các câu còn lại đều là đặc điểm của năng suất sơ cấp"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0439",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 2: HỆ SINH THÁI VÀ CÁC VẤN ĐỀ MÔI TRƯỜNG",
+  "question": "Môi trường bền vững thể hiện ở những điều nào?",
+  "options": {
+   "A": "Thống nhất hệ sinh thái",
+   "B": "Đa dạng sinh học",
+   "C": "Khả năng chuyển hóa vật chất, năng lượng",
+   "D": "Tất cả đều đúng"
+  },
+  "correct_answer": "D",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
+ },
+ {
+  "id": "Q0440",
+  "source": "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)",
+  "topic": "CHƯƠNG 3: TÀI NGUYÊN THIÊN NHIÊN VÀ Ô NHIỄM MÔI TRƯỜNG",
+  "question": "Tìm phát biểu SAI:",
+  "options": {
+   "A": "Mưa axit có pH < 5,6",
+   "B": "Các loại khí thải chính gây mưa axit là SO₂ và NOx",
+   "C": "Mưa axit hoàn toàn có hại",
+   "D": "Khí SO₂ chiếm khoảng 70% nguyên nhân gây mưa axit"
+  },
+  "correct_answer": "C",
+  "explanation": "",
+  "image": null,
+  "verified": true,
+  "type": "mcq"
  }
 ]
