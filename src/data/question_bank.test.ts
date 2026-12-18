@@ -6,7 +6,7 @@ const questions = bank as Question[];
 
 describe("question bank integrity", () => {
   it("contains only the complete multiple-choice question set", () => {
-    expect(questions).toHaveLength(369);
+    expect(questions).toHaveLength(429);
     expect(questions.every((q) => q.type === "mcq" && Object.keys(q.options ?? {}).length >= 2 && !!q.correct_answer && Object.prototype.hasOwnProperty.call(q.options, q.correct_answer))).toBe(true);
   });
 
@@ -14,6 +14,12 @@ describe("question bank integrity", () => {
     const supplemental = questions.filter((q) => /^Q03(66|67|68|69|70|71|72|73|74|75|76|77|78|79|80)$/.test(q.id));
     expect(supplemental).toHaveLength(15);
     expect(supplemental.every((q) => q.verified && q.correct_answer && q.explanation)).toBe(true);
+  });
+
+  it("includes all 60 questions from EN1003 exam code 1002", () => {
+    const exam = questions.filter((q) => q.source === "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)");
+    expect(exam).toHaveLength(60);
+    expect(exam.every((q) => q.type === "mcq" && q.verified && /^[A-D]$/.test(q.correct_answer))).toBe(true);
   });
 
   it("has unique IDs and no empty question text", () => {
