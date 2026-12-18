@@ -19,7 +19,7 @@ describe("question bank integrity", () => {
   it("includes all 60 questions from EN1003 exam code 1002", () => {
     const exam = questions.filter((q) => q.source === "Đề thi cuối kỳ EN1003 mã đề 1002 (09/05/2022)");
     expect(exam).toHaveLength(60);
-    expect(exam.every((q) => q.type === "mcq" && q.verified && /^[A-D]$/.test(q.correct_answer))).toBe(true);
+    expect(exam.every((q) => q.type === "mcq" && q.verified && q.correct_answer !== null && /^[A-D]$/.test(q.correct_answer))).toBe(true);
   });
 
   it("has unique IDs and no empty question text", () => {
